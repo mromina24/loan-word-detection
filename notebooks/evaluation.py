@@ -86,6 +86,8 @@ FEATURE_SETS.update({
     if name != "phon" and not name.startswith("attn_shared")
 })
 
+RF_JOBS = 4  # CPU cores for RandomForest; -1 = all cores (faster, more memory)
+
 SETTINGS = ["zero_shot", "retrained", "czech_only"]
 CLASSIFIERS = ["LR", "SVM", "RF", "XGB", "NN"]
 KEY = ["setting", "split", "features", "classifier", "seed", "pair"]
@@ -185,7 +187,8 @@ def fit_predict(name: str, x_tr, y_tr, x_te, seed: int = 0) -> tuple[np.ndarray,
         s = m.decision_function(x_te)
         return s, s >= 0
     elif name == "RF":
-        m = RandomForestClassifier(n_estimators=1000, max_depth=5, random_state=seed, n_jobs=-1)
+        # n_jobs limited to keep memory use moderate (results do not depend on it)
+        m = RandomForestClassifier(n_estimators=1000, max_depth=5, random_state=seed, n_jobs=RF_JOBS)
     elif name == "XGB":
         import xgboost as xgb
         m = xgb.XGBClassifier(n_estimators=500, max_depth=6, learning_rate=0.05, subsample=0.8,
