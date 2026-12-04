@@ -1,29 +1,30 @@
 error,broken_source,pair,label,loan_word,original_word,loan_word_epitran,original_word_epitran,loan_english,original_english,plain Levenshtein,DNN_logits_shared,cos_mbert_old,cos_xlm_old,cos_bgem3,score[attn+bgem3]
 false positive,False,Czech-German,synonym,cirumspect,cirumspect,tsɪrʊmspɛtst,kiːʀʊmspɛkt,circumspect,Cirumspect,0,-1.931437,1.0,0.99999994,1.0,0.9112874289703202
-missed loan,False,Czech-German,loan,truc,Trotz,trʊts,tʀoːt͡s,♪ I'm pouting ♪ ♪ I'm pouting ♪,Despite,4,-0.030763417,0.6794443,0.6407334,0.39989245,0.315535766808458
+missed loan,False,Czech-German,loan,truc,Trotz,trʊts,tʀoːt͡s,♪ I'm pouting ♪ ♪ I'm pouting ♪,Despite,4,-0.030763417,0.6794443,0.6407334,0.39989245,0.31553576680845813
 false positive,False,Czech-German,synonym,Languid,Languid,lanɡʊɪt,lɑːŋuːiːt,Languide,Languid,0,1.2698511,1.0,1.0000002,0.9999999,0.9785605842702112
 false positive,False,Czech-German,hard_negative,pendler,Pendeluhr,pɛndlɛr,pəndeːluːʀ,Pendler,Pendulum clock,4,0.29203457,0.9084898,0.69653034,0.70932937,0.6533016580371209
-missed loan,False,Czech-German,loan,laple,Lappen,laplɛ,lapən,Laple,Laps,3,-4.1955466,0.9134583,0.66072476,0.6993457,0.10180001548390025
-false positive,False,Czech-German,hard_negative,alpaka,Alpacca,alpaka,alpakkɑː,alpaca,Alpacca,3,3.2960727,0.75884265,0.5577822,0.63993716,0.7345077028818467
-missed loan,True,Czech-German,loan,finta,*fintô,fɪnta,*fɪntoː̂,Trick,*fintô,2,-0.8677983,0.8973721,0.600192,0.6334059,0.16186873227471266
-false positive,False,Czech-German,hard_negative,Engel,Engels,ɛnɡɛl,ənɡɛls,Engel,Engels,1,0.35467267,0.6205934,0.80636674,0.6971971,0.7463948535819578
-false positive,False,Czech-German,hard_negative,finta,Finta,fɪnta,fɪntɑː,Trick,Finta,1,1.5446749,0.9359641,0.84259844,0.7379416,0.8621281715319483
+missed loan,False,Czech-German,loan,laple,Lappen,laplɛ,lapən,Laple,Laps,3,-4.1955466,0.9134583,0.66072476,0.6993457,0.10180001548390026
+false positive,False,Czech-German,hard_negative,alpaka,Alpacca,alpaka,alpakkɑː,alpaca,Alpacca,3,3.2960727,0.75884265,0.5577822,0.63993716,0.7345077028818469
+missed loan,True,Czech-German,loan,finta,*fintô,fɪnta,*fɪntoː̂,Trick,*fintô,2,-0.8677983,0.8973721,0.600192,0.6334059,0.16186873227471263
+false positive,False,Czech-German,hard_negative,Engel,Engels,ɛnɡɛl,ənɡɛls,Engel,Engels,1,0.35467267,0.6205934,0.80636674,0.6971971,0.7463948535819579
+false positive,False,Czech-German,hard_negative,finta,Finta,fɪnta,fɪntɑː,Trick,Finta,1,1.5446749,0.9359641,0.84259844,0.7379416,0.8621281715319482
 missed loan,True,Czech-German,loan,mince,*minnisōn,mɪntsɛ,*mɪniːsoː̄n,Coins,*minnisōn,6,-1.7275019,0.8767331,0.60627,0.6980838,0.11944246818531903
 missed loan,True,Czech-German,loan,pat,*platt,pat,*plat,pat,*platt,3,-4.438841,0.7637801,0.4797605,0.52640235,0.03669789949834967
 missed loan,False,Czech-German,loan,štóla,Stollen,ʃtoːla,ʃtɔlən,Scorpion,Stollen,5,-4.2386346,0.7547226,0.60201114,0.5358037,0.025221765854284563
-missed loan,False,Czech-German,loan,pomeranč,Pomeranze,pomɛrantʃ,poːməʀant͡sə,Orange,Pomerance,3,0.39190406,0.807045,0.73460615,0.5431707,0.3483247932550122
+missed loan,False,Czech-German,loan,pomeranč,Pomeranze,pomɛrantʃ,poːməʀant͡sə,Orange,Pomerance,3,0.39190406,0.807045,0.73460615,0.5431707,0.3483247932550123
 missed loan,False,Czech-German,loan,Wolfram,ram,volfram,ʀɑːm,Wolfram,r m m m m m m m m m m m m m m m m m m m m m m,4,-5.7889023,0.55178815,0.64065796,0.6235876,0.01155001080788353
-false positive,False,Czech-German,hard_negative,klempíř,Compiler,klɛmpiːr̝,kɔmpiːlɐ,Killer,Compilers,7,1.0705576,0.5807481,0.6697198,0.5007635,0.5778862975309342
-missed loan,True,Czech-English,loan,kybernetika,cybernetics,kɪbɛrnɛcɪka,cybernetics*,cybernetics,cybernetics,3,-3.6076815,0.9035757,0.7394211,0.71465874,0.08239288364593773
-missed loan,False,Czech-English,loan,vir,virus,vɪr,ˈvaɪrəs,vir,virus,2,-4.205471,0.47193798,0.71065825,0.70971626,0.1665463442043346
-false positive,False,Czech-English,synonym,Konzistentní,Consistent,konzɪstɛntɲiː,kənˈsɪstənt,Consistant,Consistent,4,-0.10221955,0.8575337,0.44793877,0.9527679,0.7414566986892054
-false positive,False,Czech-English,synonym,Neproduktivní,Unproductive,nɛprodʊkcɪvɲiː,ˌənprəˈdəktɪv,Non-productive,Unproductive,5,-1.2448052,0.84090126,0.8391258,0.96605074,0.5353262632532817
-missed loan,False,Czech-English,loan,bek,back,bɛk,bæk,bek,back,2,-0.19619939,0.6116967,0.5539673,0.5600722,0.1989091640959349
-missed loan,True,Czech-English,loan,slogan,caru,sloɡan,caru*,Slogan,caru,6,-10.905534,0.53078103,0.524353,0.4152528,0.004120305605699308
-missed loan,True,Czech-English,loan,raft,raptr,raft,raptr*,raft,raptr,2,-2.3376734,0.85247505,0.6472492,0.6515881,0.12884033796584976
-missed loan,True,Czech-English,loan,forward,foreward,forvart,foreward*,forward,foreward,1,-3.0167067,0.3945688,0.6249871,0.6764158,0.21031059701464713
-missed loan,True,Czech-English,loan,gay,Gayo,ɡaɪ,gayo*,gay,Gayo,2,-9.022442,0.6753647,0.5491968,0.69343925,0.1960903792620409
-missed loan,False,Czech-English,loan,hokej,hockey,ɦokɛj,ˈhɑki,hockey,hockey,2,-2.7339022,0.82448196,0.5484187,0.8871683,0.3872671555100929
-missed loan,False,Czech-English,loan,bizon,bison,bɪzon,ˈbaɪsən,bisone,bison,1,-3.1240804,0.9199611,0.80107135,0.83503085,0.42238740587871804
-false positive,True,Czech-English,hard_negative,amfetamin,metamfetamine,amfɛtamɪn,metamfetamine*,amphetamine,metamfetamine,4,0.9198173,0.93670905,0.7940979,0.6532924,0.6598573563354344
-missed loan,True,Czech-English,loan,start,stert,start,stert*,start,stert,1,-1.6410162,0.7317618,0.6960963,0.5330573,0.16796984105544216
+false positive,False,Czech-German,hard_negative,klempíř,Compiler,klɛmpiːr̝,kɔmpiːlɐ,Killer,Compilers,7,1.0705576,0.5807481,0.6697198,0.5007635,0.5778862975309341
+false positive,False,Czech-English,hard_negative,party,parti,partɪ,ˈpɑrti,party,parti,1,0.9853395,0.6669877,0.874,0.8938794,0.9304362263719226
+missed loan,False,Czech-English,loan,vir,virus,vɪr,ˈvaɪrəs,vir,virus,2,-1.6164012,0.47193825,0.711,0.70971626,0.22398757873297592
+missed loan,False,Czech-English,loan,bek,back,bɛk,bæk,bek,back,2,-0.040218085,0.6116955,0.554,0.5600722,0.3196020233647323
+missed loan,False,Czech-English,loan,slogan,caru,sloɡan,ˈkɑru,Slogan,caru,6,-6.7496443,0.5307802,0.525,0.4152528,0.004120305605699308
+missed loan,False,Czech-English,loan,kybernetika,cybernetics,kɪbɛrnɛcɪka,ˌsaɪbərˈɛntɪks,cybernetics,cybernetics,3,-2.7412431,0.9035759,0.7334,0.71465874,0.11451062872771763
+missed loan,False,Czech-English,loan,forward,foreward,forvart,ˈfɔrwərd,forward,foreward,1,-0.8099737,0.3945682,0.625,0.6764158,0.2407118531972838
+false positive,False,Czech-English,synonym,evidentní,evident,ɛvɪdɛntɲiː,ˈɛvədənt,Visible,evident,2,-0.29839602,0.7181641,0.511,0.9009802,0.7531290653028361
+missed loan,False,Czech-English,loan,gay,Gayo,ɡaɪ,geɪoʊ,gay,Gayo,2,-4.124153,0.67536426,0.5586,0.69343925,0.1968431100846364
+missed loan,False,Czech-English,loan,hokej,hockey,ɦokɛj,ˈhɑki,hockey,hockey,2,-2.7248633,0.82448226,0.549,0.8871683,0.38812861547869576
+missed loan,False,Czech-English,loan,bizon,bison,bɪzon,ˈbaɪsən,bisone,bison,1,-2.6180432,0.9199614,0.802,0.83503085,0.43542608722231735
+false positive,False,Czech-English,synonym,Energetický,Energetic,ɛnɛrɡɛcɪtskiː,ˌɛnərˈʤɛtɪk,Energy,Energetic,2,-1.0867152,0.93729043,0.7905,0.920551,0.6774813034302795
+missed loan,False,Czech-English,loan,raft,raptr,raft,ˈræptər,raft,raptr,2,-1.3767648,0.8524754,0.6475,0.6515881,0.20753523780722055
+false positive,False,Czech-English,synonym,allude,allude,allʊdɛ,əˈlud,♪ Allude ♪,allude,0,0.4340475,1.0,1.0,1.0,0.9660429818380606
+missed loan,False,Czech-English,loan,start,stert,start,stərt,start,stert,1,-0.39288726,0.7317622,0.697,0.5330573,0.2878570505188143
