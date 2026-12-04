@@ -33,7 +33,7 @@ SHOW = ["pair", "label", "loan_word", "original_word", "loan_word_epitran", "ori
 
 def merged() -> pd.DataFrame:
     """Czech test words with features + predictions of every pipeline stage."""
-    pairs = ["Czech-German", "Czech-English"]  # same order as the saved predictions
+    pairs = sg.fp.load_pairs("czech")  # same order as the saved predictions
     df = pd.concat([ev.frame(p, SPLIT, "test").assign(pair=p) for p in pairs], ignore_index=True)
     df["y"] = df["label_bin"]
     df["broken_source"] = (df["original_word"].astype(str).str.startswith("*")

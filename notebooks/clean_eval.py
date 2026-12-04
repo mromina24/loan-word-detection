@@ -27,7 +27,7 @@ from sklearn.metrics import average_precision_score, f1_score
 import evaluation as ev
 import significance as sg
 
-CZ = ["Czech-German", "Czech-English"]  # same order as the saved predictions
+CZ = sg.fp.load_pairs("czech")  # same order as the saved predictions
 FEATURES = ["paper", "attn_shared", "attn_shared+old", "attn_shared+gte", "attn_shared+bgem3"]
 RETRAIN_FEATURES = ["paper", "attn_shared+bgem3"]
 CLF, SPLIT = "RF", "alldata"
