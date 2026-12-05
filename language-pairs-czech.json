@@ -30,5 +30,21 @@
         },
         "wiki" : "https://en.m.wiktionary.org/wiki/Category:Czech_terms_borrowed_from_English",
         "loan-frac" : ".1"
+    },
+    "Czech-French": {
+        "target": {
+            "name": "Czech",
+            "epi": "ces-Latn",
+            "gtrans": "cs",
+            "unicode": "Latin"
+        },
+        "source": {
+            "name": "French",
+            "epi": "fra-Latn",
+            "gtrans": "fr",
+            "unicode": "Latin"
+        },
+        "wiki": "https://en.m.wiktionary.org/wiki/Category:Czech_terms_borrowed_from_French",
+        "loan-frac": ".1"
     }
 }

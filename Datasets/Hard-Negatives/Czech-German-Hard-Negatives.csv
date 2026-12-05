@@ -70,9 +70,9 @@ gen,Gans,ɡɛn,ɡans,Gen,Goose,0.5,0.25,0.25,0.2708333333333333,2.0,0.2708333333
 Geppert,gebracht,ɡɛppɛrt,ɡɛpʀaxt,Geppert,brought,0.4285714285714285,0.2857142857142857,0.0892857142857142,0.1071428571428571,1.4464285714285714,0.0892857142857142,6,Latin,Latin,hard_negative
 germanium,Geldabfluss,ɡɛrmaɲɪʊm,ɡɛldabflʊs,germanium,Cash outflow,0.6,0.5,0.1979166666666666,0.225,2.725,0.20625,8,Latin,Latin,hard_negative
 glanc,Alland,ɡlants,alant,glanc,Alland,0.3333333333333333,0.3333333333333333,0.2083333333333333,0.2291666666666666,2.6875,0.2222222222222222,3,Latin,Latin,hard_negative
-golf,Golf,ɡolf,ɡɔlf,golf,Gulf,0.25,0.0,0.0104166666666666,0.0104166666666666,0.0625,0.0104166666666666,1,Latin,Latin,hard_negative
 Graf,gay,ɡraf,ɡai,Chart,Gay,0.5,0.5,0.2864583333333333,0.34375,3.5625,0.328125,3,Latin,Latin,hard_negative
 guláš,bullös,ɡʊlaːʃ,bʊløːs,Goulash,Bullish,0.5,0.2,0.0666666666666666,0.0666666666666666,0.75,0.0666666666666666,4,Latin,Latin,hard_negative
+guma,Gams,ɡʊma,ɡams,Rubber,Gams,0.5,0.25,0.1302083333333333,0.1458333333333333,2.5,0.1302083333333333,3,Latin,Latin,hard_negative
 gyps,Grips,ɡɪps,kʀɪps,gypsy,Grips,0.4,0.2,0.1833333333333333,0.2083333333333333,1.5,0.2083333333333333,3,Latin,Latin,hard_negative
 hadr,Baude,ɦadr,baudə,rag,Construction,0.6,0.6,0.2666666666666666,0.3166666666666667,3.45,0.2875,3,Latin,Latin,hard_negative
 halda,waldaus,ɦalda,valdaus,Hundred and a half,Forests,0.4285714285714285,0.4285714285714285,0.2797619047619047,0.3095238095238096,2.517857142857143,0.306547619047619,3,Latin,Latin,hard_negative
@@ -101,7 +101,6 @@ kanón,Kanton,kanoːn,kantoːn,Cannon,Canton,0.1428571428571428,0.16666666666666
 kapuce,Kappes,kapʊtsɛ,kapeːs,Hood,Cap,0.4285714285714285,0.2857142857142857,0.2886904761904762,0.3154761904761904,2.392857142857143,0.3154761904761904,4,Latin,Latin,hard_negative
 karfiol,gleichwohl,karfɪol,klaɪxvoːl,carfiol,"However,",0.5555555555555556,0.5,0.2109375,0.25,2.921875,0.2213541666666666,8,Latin,Latin,hard_negative
 karton,Kanton,karton,kantoːn,carton,Canton,0.2857142857142857,0.1666666666666666,0.0347222222222222,0.0486111111111111,0.5,0.0347222222222222,2,Latin,Latin,hard_negative
-kách,Carte,kaːtsx,kaʀtə,uth,Carte,0.5,0.4,0.125,0.1416666666666666,2.75,0.125,5,Latin,Latin,hard_negative
 kedluben,keltern,kɛdlʊbɛn,kɛltəʀn,Kedlubene,_BAR_ _BAR_ _BAR_ _BAR_ _BAR_ _BAR_ _BAR_ _BAR,0.5,0.5,0.1822916666666666,0.203125,2.53125,0.1953125,4,Latin,Latin,hard_negative
 Kegler,Keller,kɛɡlɛr,kɛlɐ,Kegler,Basement,0.5,0.3333333333333333,0.3020833333333333,0.3472222222222221,2.5416666666666665,0.3472222222222221,1,Latin,Latin,hard_negative
 keks,Klecks,kɛks,klɛks,Coke,Sprinkles,0.2,0.2,0.1833333333333333,0.2,1.45,0.2,3,Latin,Latin,hard_negative
@@ -111,7 +110,7 @@ klempíř,Compiler,klɛmpiːr̝,kɔmpiːlɐ,Killer,Compilers,0.4444444444444444,
 klika,Clique,klɪka,klɪkvə,handle,Clique,0.3333333333333333,0.1666666666666666,0.173611111111111,0.1875,1.4166666666666667,0.1875,4,Latin,Latin,hard_negative
 Klostermann,Klösterlein,klostɛrmann,klœstəʀlain,Klostermann,Monasteries,0.4545454545454545,0.1818181818181818,0.0757575757575757,0.0909090909090909,1.2045454545454546,0.0757575757575757,4,Latin,Latin,hard_negative
 knedlík,knechtisch,knɛdliːk,knɛxtiːʃ,Dumpling,Servant,0.375,0.4285714285714285,0.0892857142857142,0.0952380952380952,1.3928571428571428,0.0892857142857142,7,Latin,Latin,hard_negative
-knecht,Knecht,knɛtsxt,knɛxt,knecht,Servant,0.2857142857142857,0.2857142857142857,0.2619047619047619,0.2857142857142857,2.071428571428572,0.2857142857142857,1,Latin,Latin,hard_negative
+knecht,Knesseth,knɛtsxt,knɛseːt,knecht,Knesseth,0.4285714285714285,0.2857142857142857,0.1785714285714285,0.1964285714285714,2.196428571428572,0.1904761904761904,5,Latin,Latin,hard_negative
 kobalt,Kobold,kobalt,koːbɔlt,cobalt,Goblin,0.2857142857142857,0.0,0.0347222222222222,0.0347222222222222,0.375,0.0347222222222222,3,Latin,Latin,hard_negative
 Kober,Koben,kobɛr,koːbən,Carpet,Cobs,0.5,0.2,0.05,0.0666666666666666,0.7,0.05,1,Latin,Latin,hard_negative
 koks,Klecks,koks,klɛks,coke,Sprinkles,0.4,0.2,0.2083333333333333,0.225,1.7,0.225,4,Latin,Latin,hard_negative
@@ -163,10 +162,10 @@ müsli,muffeln,mʊ̈slɪ,mʊfɛln,Müsli,Mussels,0.5,0.5,0.2222222222222222,0.25
 Najman,Thalmann,najman,talman,Najman,Thalmann,0.3333333333333333,0.1666666666666666,0.0590277777777777,0.0625,1.1458333333333333,0.0590277777777777,4,Latin,Latin,hard_negative
 narcismus,Laizismus,nartsɪsmʊs,lait͡sɪsmuːs,Narcissism,Laicism,0.4166666666666667,0.4,0.1479166666666666,0.1708333333333333,1.7,0.15625,3,Latin,Latin,hard_negative
 náboj,Näber,naːboj,næːbɐ,Ammunition,Neighbors,0.5,0.2,0.1875,0.2083333333333333,1.55,0.2083333333333333,4,Latin,Latin,hard_negative
-nok,Nick,nok,nɪk,nok,Nick,0.3333333333333333,0.0,0.0555555555555555,0.0555555555555555,0.5833333333333334,0.0555555555555555,3,Latin,Latin,hard_negative
 Obst,Absicht,opst,apsɪxt,Obst,Purpose,0.5,0.3333333333333333,0.3194444444444445,0.3541666666666667,2.6666666666666665,0.3541666666666667,4,Latin,Latin,hard_negative
 ofenziva,Unähnlichkeit,ofɛnzɪva,uːnɛnlɪxkait,offensive,Dissimilarity,0.6666666666666666,0.5454545454545454,0.3125,0.3446969696969696,3.011363636363636,0.3390151515151515,11,Latin,Latin,hard_negative
 oliva,Clique,olɪva,klɪkvə,Olive,Clique,0.5,0.3333333333333333,0.2256944444444444,0.25,2.8541666666666665,0.2430555555555555,4,Latin,Latin,hard_negative
+Otmar,Amtmann,otmar,amtman,Otmar,Official,0.5,0.3333333333333333,0.1979166666666667,0.2291666666666666,1.875,0.2152777777777778,4,Latin,Latin,hard_negative
 oxid,Absicht,oksɪt,apsɪxt,oxide,Purpose,0.5,0.3333333333333333,0.1979166666666666,0.2152777777777777,1.7916666666666667,0.2152777777777777,6,Latin,Latin,hard_negative
 pakáž,Pallasch,pakaːʃ,palɑːʃ,Pagogian pagogian pagogian pagogian pagogian pagog,Pallash,0.3333333333333333,0.2,0.0833333333333333,0.0916666666666666,1.325,0.0833333333333333,7,Latin,Latin,hard_negative
 paleta,alt,palɛta,alt,pallet,old,0.5,0.5,0.4479166666666667,0.5,3.625,0.5,3,Latin,Latin,hard_negative
@@ -175,7 +174,7 @@ pant,Brandt,pant,pʀant,"hinge, hinge, hinge, hinge, hinge, hinge",Brandt,0.2,0.
 parlament,Alland,parlamɛnt,alant,Parliament,Alland,0.4444444444444444,0.4444444444444444,0.3912037037037037,0.4444444444444444,3.2222222222222223,0.4444444444444444,6,Latin,Latin,hard_negative
 Parléř,Pallasch,parlɛːr̝,palɑːʃ,Parleet,Pallash,0.5,0.3333333333333333,0.2048611111111111,0.25,2.125,0.2326388888888888,5,Latin,Latin,hard_negative
 pas,Hass,pas,has,passport,Hate,0.3333333333333333,0.3333333333333333,0.0555555555555555,0.0555555555555555,1.3333333333333333,0.0555555555555555,2,Latin,Latin,hard_negative
-pat,patt,pat,pat,pat,Patt,0.0,0.0,0.0,0.0,0.0,0.0,1,Latin,Latin,hard_negative
+pat,Patt,pat,pat,pat,Patt,0.0,0.0,0.0,0.0,0.0,0.0,2,Latin,Latin,hard_negative
 pádlo,Pader,paːdlo,pɑːdɐ,paddle,Pads,0.5,0.2,0.2041666666666666,0.225,1.7,0.2208333333333333,4,Latin,Latin,hard_negative
 pedant,Brandt,pɛdant,pʀant,pedant,Brandt,0.3333333333333333,0.3333333333333333,0.1840277777777777,0.2083333333333333,2.020833333333333,0.1979166666666666,4,Latin,Latin,hard_negative
 pech,Pest,pɛtsx,pɛst,peacock peacock peacock peacock peacock peac,Pest,0.4,0.2,0.1958333333333333,0.2166666666666666,1.85,0.2166666666666666,3,Latin,Latin,hard_negative
@@ -199,7 +198,6 @@ projekt,Präfekt,projɛkt,pʀæːfɛkt,project,Prefect,0.5,0.1428571428571428,0.
 prýgl,piel,priːɡl,piːl,prigl,piel,0.3333333333333333,0.4,0.3458333333333333,0.4,2.9,0.4,3,Latin,Latin,hard_negative
 puč,Butte,pʊtʃ,bʊtə,Cougar,Butt,0.5,0.25,0.0885416666666666,0.1041666666666666,2.0,0.0885416666666666,4,Latin,Latin,hard_negative
 pudl,Prödl,pʊdl,pʀœdl,poodle,Prödl,0.4,0.2,0.1916666666666666,0.2166666666666666,1.65,0.2166666666666666,3,Latin,Latin,hard_negative
-puk,fuck,pʊk,fʊk,Puck,Fuck,0.3333333333333333,0.0,0.0208333333333333,0.0277777777777777,0.375,0.0208333333333333,2,Latin,Latin,hard_negative
 pult,Huld,pʊlt,hʊlt,counter,Bounty,0.25,0.25,0.0416666666666666,0.0416666666666666,1.0,0.0416666666666666,2,Latin,Latin,hard_negative
 puma,Pump,pʊma,pʊmp,Cougar,Pump,0.25,0.25,0.0833333333333333,0.09375,2.15625,0.0833333333333333,2,Latin,Latin,hard_negative
 pusa,ausser,pʊsa,aʊsɐ,Kiss,Other,0.5,0.25,0.1041666666666666,0.1145833333333333,2.40625,0.1041666666666666,4,Latin,Latin,hard_negative
@@ -290,10 +288,9 @@ truc,drittens,trʊts,tʀɪtəns,♪ I'm pouting ♪ ♪ I'm pouting ♪,"third,"
 tucet,Hautfett,tʊtsɛt,haʊtfɛt,A dozen,Skin fat,0.4285714285714285,0.4285714285714285,0.1726190476190476,0.1964285714285714,1.8035714285714288,0.1875,5,Latin,Latin,hard_negative
 tuš,Tuff,tʊʃ,tʊf,"Toothfishes, hawks, hawks, hawks, hawks, haw",Tuff,0.3333333333333333,0.3333333333333333,0.0555555555555555,0.0694444444444444,0.5833333333333334,0.0555555555555555,3,Latin,Latin,hard_negative
 univerzál,Briefwechsel,ʊɲɪvɛrzaːl,pʀɪfvɛkseːl,Universal,Exchange of letters,0.5454545454545454,0.4,0.1916666666666667,0.2166666666666666,2.575,0.2,9,Latin,Latin,hard_negative
-vana,Wanne,vana,vanə,bathtub,Bath tub,0.25,0.0,0.03125,0.03125,0.3125,0.03125,3,Latin,Latin,hard_negative
+vana,Want,vana,vant,bathtub,Want,0.25,0.25,0.0885416666666666,0.1041666666666666,2.1875,0.0885416666666666,2,Latin,Latin,hard_negative
 vata,Weidmann,vata,vaɪtman,"Wadding of wool or fine animal hair, put up in forms or packings for retail sale or as preparations or articles",Weidmann,0.4285714285714285,0.4285714285714285,0.3869047619047619,0.4285714285714285,3.107142857142857,0.4285714285714285,7,Latin,Latin,hard_negative
 Vilma,Wahlmann,vɪlma,valman,Vilma,Elector,0.3333333333333333,0.1666666666666666,0.173611111111111,0.1875,1.4166666666666667,0.1875,5,Latin,Latin,hard_negative
-vir,Wicht,vɪr,vɪxt,vir,Wipe,0.5,0.5,0.2760416666666667,0.3229166666666667,2.875,0.3020833333333333,4,Latin,Latin,hard_negative
 Wolfram,Walfleisch,volfram,valflaiʃ,Wolfram,Whale meat,0.5,0.25,0.1822916666666666,0.2083333333333333,1.953125,0.1927083333333333,7,Latin,Latin,hard_negative
 wolfram,Walfleisch,volfram,valflaiʃ,tungsten,Whale meat,0.5,0.25,0.1822916666666666,0.2083333333333333,1.953125,0.1927083333333333,8,Latin,Latin,hard_negative
 Zipser,Hipster,zɪpsɛr,hɪpstɐ,Zipser,Hipster,0.5,0.5,0.1284722222222222,0.1666666666666666,2.9375,0.1284722222222222,2,Latin,Latin,hard_negative
@@ -395,7 +392,6 @@ kanón,goonen,kanoːn,ɡoːnən,Cannon,Goons,0.8333333333333334,0.0,0.0666666666
 kapuce,Geschwister,kapʊtsɛ,ɡɛʃvɪstɐ,Hood,Siblings,0.875,0.125,0.1744791666666666,0.1875,1.671875,0.1848958333333333,10,Latin,Latin,hard_negative
 karfiol,Kerbel,karfɪol,kəʀbeːl,carfiol,Kerbel,0.7142857142857143,0.1428571428571428,0.2023809523809523,0.2321428571428571,1.8571428571428568,0.2172619047619047,5,Latin,Latin,hard_negative
 karton,Cherson,karton,xəʀsoːn,carton,Cherson,0.7142857142857143,0.0,0.0694444444444444,0.0833333333333333,0.9375,0.0694444444444444,4,Latin,Latin,hard_negative
-kách,chüstig,kaːtsx,xʏstiːk,uth,cuddly,0.8571428571428571,0.1666666666666666,0.2118055555555555,0.2291666666666667,2.25,0.2291666666666667,7,Latin,Latin,hard_negative
 kedluben,zuschrauben,kɛdlʊbɛn,t͡sʊʃʀaubən,Kedlubene,screw-in,0.8181818181818182,0.1111111111111111,0.1944444444444444,0.2129629629629629,1.8888888888888888,0.2060185185185185,7,Latin,Latin,hard_negative
 Kegler,Backrohr,kɛɡlɛr,bakʀoːʀ,Kegler,Baking pipe,1.0,0.1666666666666666,0.1458333333333333,0.1666666666666666,1.5416666666666667,0.1458333333333333,7,Latin,Latin,hard_negative
 keks,Zucht,kɛks,t͡sʊxt,Coke,Breeding,1.0,0.0,0.109375,0.1145833333333333,1.53125,0.109375,5,Latin,Latin,hard_negative
@@ -454,15 +450,15 @@ müsli,Madlen,mʊ̈slɪ,matlən,Müsli,Madlen,0.8333333333333334,0.1666666666666
 Najman,Normanne,najman,nɔʀmanə,Najman,Normanne,0.4285714285714285,0.1428571428571428,0.1726190476190476,0.1904761904761904,1.75,0.1875,4,Latin,Latin,hard_negative
 narcismus,Nordsamisch,nartsɪsmʊs,nɔʀtsɑːmiːʃ,Narcissism,Northern Sami,0.6363636363636364,0.1,0.1729166666666666,0.1916666666666666,1.5875,0.18125,8,Latin,Latin,hard_negative
 náboj,nobel,naːboj,noːbeːl,Ammunition,noble,0.5714285714285714,0.0,0.0958333333333333,0.1,1.425,0.0958333333333333,3,Latin,Latin,hard_negative
-nok,nech,nok,neːx,nok,n.e.c,0.75,0.0,0.0555555555555555,0.0555555555555555,0.8333333333333334,0.0555555555555555,3,Latin,Latin,hard_negative
 Obst,AfD,opst,aft,Obst,AfD,0.75,0.25,0.2760416666666666,0.3020833333333333,2.46875,0.296875,4,Latin,Latin,hard_negative
 ofenziva,Waffendepot,ofɛnzɪva,vafəndeːpoːt,offensive,Weapon depot,0.8333333333333334,0.2,0.24375,0.2625,2.2125,0.2604166666666667,8,Latin,Latin,hard_negative
 oliva,Aleppo,olɪva,ɑːlɛpoː,Olive,Aleppo,0.8571428571428571,0.0,0.0916666666666666,0.1,1.125,0.0916666666666666,5,Latin,Latin,hard_negative
+Otmar,atomar,otmar,ɑːtoːmɑːʀ,Otmar,nuclear,0.7777777777777778,0.1666666666666666,0.21875,0.2569444444444445,2.020833333333333,0.2361111111111111,2,Latin,Latin,hard_negative
 oxid,Exot,oksɪt,ɛksoːt,oxide,Exotic,0.5,0.0,0.0666666666666666,0.0666666666666666,0.7,0.0666666666666666,3,Latin,Latin,hard_negative
 pakáž,Backend,pakaːʃ,bakənt,Pagogian pagogian pagogian pagogian pagogian pagog,Backend,0.6666666666666666,0.1666666666666666,0.2083333333333333,0.2222222222222222,1.8333333333333333,0.2222222222222222,5,Latin,Latin,hard_negative
 paleta,Burrito,palɛta,bʊʀiːtoː,pallet,Burrito,0.875,0.0,0.125,0.1319444444444444,1.3541666666666667,0.125,6,Latin,Latin,hard_negative
 pančovat,Antitypus,pantʃovat,antiːtyːpuːs,Pancze,Antitype,0.8333333333333334,0.2222222222222222,0.2060185185185185,0.2268518518518518,2.625,0.2060185185185185,9,Latin,Latin,hard_negative
-pant,Band,pant,bant,"hinge, hinge, hinge, hinge, hinge, hinge",Volume,0.25,0.0,0.0104166666666666,0.0104166666666666,0.0625,0.0104166666666666,2,Latin,Latin,hard_negative
+pant,bunt,pant,bʊnt,"hinge, hinge, hinge, hinge, hinge, hinge",Coloured,0.5,0.0,0.0625,0.0625,0.625,0.0625,2,Latin,Latin,hard_negative
 parlament,vorliegend,parlamɛnt,fɔʀliːɡənt,Parliament,Present,0.7,0.1111111111111111,0.0902777777777777,0.1018518518518518,1.25,0.0902777777777777,6,Latin,Latin,hard_negative
 Parléř,Vorjahr,parlɛːr̝,fɔʀjɑːʀ,Parleet,Year on year,0.875,0.0,0.15625,0.1944444444444444,2.0416666666666665,0.15625,6,Latin,Latin,hard_negative
 pas,Bes,pas,beːs,passport,Bes,0.75,0.0,0.0416666666666666,0.0416666666666666,0.4166666666666667,0.0416666666666666,2,Latin,Latin,hard_negative
@@ -491,7 +487,6 @@ projekt,Frühschicht,projɛkt,fʀyːʃɪxt,project,Early shift,0.875,0.142857142
 prýgl,Balogh,priːɡl,bɑːloːɡh,prigl,Balogh,0.75,0.1666666666666666,0.2256944444444444,0.2638888888888889,2.0625,0.2465277777777778,5,Latin,Latin,hard_negative
 puč,Fist,pʊtʃ,fɪst,Cougar,Fist,1.0,0.0,0.078125,0.0833333333333333,1.21875,0.078125,4,Latin,Latin,hard_negative
 pudl,Betel,pʊdl,beːteːl,poodle,Betel,0.8571428571428571,0.2,0.2375,0.2583333333333333,2.0,0.2583333333333333,4,Latin,Latin,hard_negative
-puk,Butz,pʊk,buːt͡s,Puck,Butz,1.0,0.0,0.1319444444444444,0.1388888888888888,1.375,0.1319444444444444,3,Latin,Latin,hard_negative
 pult,Baart,pʊlt,baʀt,counter,Baart,0.75,0.0,0.1145833333333333,0.125,1.21875,0.1145833333333333,4,Latin,Latin,hard_negative
 puma,Vehme,pʊma,feːmə,Cougar,Commission,0.8,0.0,0.0989583333333333,0.1041666666666666,1.15625,0.0989583333333333,4,Latin,Latin,hard_negative
 pumpa,Bomber,pʊmpa,bɔmbɐ,pump,Bombers,0.8,0.0,0.0416666666666666,0.0416666666666666,0.4,0.0416666666666666,5,Latin,Latin,hard_negative
@@ -584,7 +579,6 @@ tuš,dat,tʊʃ,dɑːt,"Toothfishes, hawks, hawks, hawks, hawks, haw",Date,1.0,0.
 vana,Banner,vana,banɐ,bathtub,Banners,0.5,0.0,0.0364583333333333,0.0416666666666666,0.53125,0.0364583333333333,4,Latin,Latin,hard_negative
 vata,Badi,vata,bɑːdiː,"Wadding of wool or fine animal hair, put up in forms or packings for retail sale or as preparations or articles",Badi,1.0,0.0,0.0833333333333333,0.09375,1.03125,0.0833333333333333,3,Latin,Latin,hard_negative
 Vilma,Permeß,vɪlma,pəʀmeːs,Vilma,Permeation,0.8571428571428571,0.1666666666666666,0.2326388888888888,0.2569444444444444,2.1666666666666665,0.2465277777777778,5,Latin,Latin,hard_negative
-vir,Bahr,vɪr,bɑːʀ,vir,Bahr,1.0,0.0,0.1527777777777777,0.1944444444444444,1.8333333333333333,0.1527777777777777,3,Latin,Latin,hard_negative
 Wolfram,verblümt,volfram,fəʀplʏmt,Wolfram,Blurred,0.875,0.125,0.2005208333333333,0.2291666666666666,1.875,0.2109375,7,Latin,Latin,hard_negative
 wolfram,verblümt,volfram,fəʀplʏmt,tungsten,Blurred,0.875,0.125,0.2005208333333333,0.2291666666666666,1.875,0.2109375,7,Latin,Latin,hard_negative
 Zipser,Schabsel,zɪpsɛr,ʃapseːl,Zipser,Cabbage,0.7142857142857143,0.0,0.0763888888888888,0.0902777777777777,0.75,0.0763888888888888,6,Latin,Latin,hard_negative
@@ -648,6 +642,7 @@ Geppert,käbbeln,ɡɛppɛrt,kæːpbɛln,Geppert,combs,0.75,0.1428571428571428,0.
 germanium,Nährmedium,ɡɛrmaɲɪʊm,nɛʀmeːdiːuːm,germanium,Nutritional medium,0.75,0.2222222222222222,0.1064814814814814,0.1203703703703703,1.5138888888888888,0.1064814814814814,5,Latin,Latin,hard_negative
 glanc,Kladde,ɡlants,klatdə,glanc,Clad,0.6666666666666666,0.3333333333333333,0.0868055555555555,0.0972222222222222,1.8333333333333333,0.0868055555555555,4,Latin,Latin,hard_negative
 Graf,knapp,ɡraf,knap,Chart,Short,0.75,0.25,0.0677083333333333,0.09375,0.96875,0.0677083333333333,4,Latin,Latin,hard_negative
+guma,Koma,ɡʊma,koːmɑː,Rubber,Coma,0.8333333333333334,0.0,0.0677083333333333,0.0729166666666666,0.6875,0.0677083333333333,2,Latin,Latin,hard_negative
 hadr,Rant,ɦadr,ʀant,rag,Rant,0.75,0.5,0.0885416666666666,0.1145833333333333,1.875,0.0885416666666666,3,Latin,Latin,hard_negative
 Harrer,hartzen,ɦarrɛr,haʀt͡sən,Harrer,harden,0.875,0.3333333333333333,0.1041666666666666,0.1458333333333333,1.5625,0.1041666666666666,4,Latin,Latin,hard_negative
 Hauser,haussen,ɦaʊsɛr,haʊsən,Hauser,Houses,0.5,0.1666666666666666,0.0416666666666666,0.0555555555555555,0.5416666666666666,0.0416666666666666,3,Latin,Latin,hard_negative
@@ -669,7 +664,6 @@ kajuta,Gewitter,kajʊta,ɡeːvɪtɐ,cabin,Thunderstorms,0.8571428571428571,0.166
 kanón,tannen,kanoːn,tanən,Cannon,"(a) in the case of a product or a product or a product, the value of which does not exceed",0.5,0.2,0.0625,0.0666666666666666,0.675,0.0625,3,Latin,Latin,hard_negative
 kapuce,Gepolter,kapʊtsɛ,ɡeːpɔltɐ,Hood,Polished,0.875,0.1428571428571428,0.0654761904761904,0.0654761904761904,1.0357142857142858,0.0654761904761904,6,Latin,Latin,hard_negative
 karfiol,Kasperl,karfɪol,kaspəʀl,carfiol,Kasperl,0.5714285714285714,0.2857142857142857,0.0714285714285714,0.0952380952380952,1.5,0.0714285714285714,5,Latin,Latin,hard_negative
-kách,Kastl,kaːtsx,kastl,uth,Kastl,0.5,0.2,0.0875,0.0916666666666666,1.475,0.0875,5,Latin,Latin,hard_negative
 kedluben,beklimmen,kɛdlʊbɛn,bɛklɪmən,Kedlubene,Climb,0.625,0.375,0.0807291666666666,0.0833333333333333,1.078125,0.0807291666666666,5,Latin,Latin,hard_negative
 Kegler,Kechtel,kɛɡlɛr,kɛxteːl,Kegler,Peaches,0.7142857142857143,0.1666666666666666,0.0763888888888888,0.0902777777777777,1.2083333333333333,0.0763888888888888,4,Latin,Latin,hard_negative
 keks,Hecht,kɛks,hɛxt,Coke,Pike,0.75,0.25,0.0624999999999999,0.0624999999999999,1.5,0.0624999999999999,4,Latin,Latin,hard_negative
@@ -718,13 +712,14 @@ müsli,Büste,mʊ̈slɪ,bʏstə,Müsli,Bust,0.8333333333333334,0.4,0.07499999999
 Najman,leimen,najman,laimən,Najman,"lubricating oils and oils and their fractions, whether or not refined, but not chemically modified",0.5,0.3333333333333333,0.0555555555555555,0.0625,0.9375,0.0555555555555555,4,Latin,Latin,hard_negative
 narcismus,Nordwesten,nartsɪsmʊs,nɔʀtvɛstən,Narcissism,Northwest,0.7,0.3,0.1020833333333333,0.1166666666666666,1.425,0.1020833333333333,8,Latin,Latin,hard_negative
 náboj,Labor,naːboj,lɑːboːʀ,Ammunition,Laboratory,0.5714285714285714,0.2,0.075,0.0833333333333333,1.3,0.075,3,Latin,Latin,hard_negative
-nok,Dock,nok,dɔk,nok,Dock,0.6666666666666666,0.3333333333333333,0.0416666666666666,0.0416666666666666,0.9166666666666666,0.0416666666666666,2,Latin,Latin,hard_negative
 Obst,GfdS,opst,ɡfds,Obst,GfdS,1.0,0.25,0.1197916666666666,0.1354166666666666,2.9375,0.1197916666666666,4,Latin,Latin,hard_negative
 ofenziva,Offenbarer,ofɛnzɪva,ɔfənbɑːʀɐ,offensive,Revealed,0.7777777777777778,0.25,0.09375,0.1041666666666666,1.28125,0.09375,7,Latin,Latin,hard_negative
 oliva,Alibi,olɪva,ɑːliːbiː,Olive,Alibi,0.875,0.0,0.0833333333333333,0.0916666666666666,1.025,0.0833333333333333,3,Latin,Latin,hard_negative
+Otmar,Obmann,otmar,ɔpman,Otmar,Chairman,0.6,0.4,0.0625,0.0833333333333333,0.775,0.0625,3,Latin,Latin,hard_negative
 pakáž,Pegel,pakaːʃ,peːɡeːl,Pagogian pagogian pagogian pagogian pagogian pagog,Level,0.7142857142857143,0.2,0.075,0.075,1.05,0.075,5,Latin,Latin,hard_negative
 paleta,Belizer,palɛta,beːliːt͡sɐ,pallet,Belizer,0.8,0.1666666666666666,0.0625,0.0625,0.6666666666666666,0.0625,6,Latin,Latin,hard_negative
 pančovat,Kontrabass,pantʃovat,kɔntʀɑːbas,Pancze,Double bass,0.7,0.2222222222222222,0.0879629629629629,0.0972222222222222,1.25,0.0879629629629629,8,Latin,Latin,hard_negative
+pant,Want,pant,vant,"hinge, hinge, hinge, hinge, hinge, hinge",Want,0.25,0.0,0.0260416666666666,0.03125,0.34375,0.0260416666666666,1,Latin,Latin,hard_negative
 parlament,Testament,parlamɛnt,tɛstɑːmənt,Parliament,Testament,0.7,0.3333333333333333,0.074074074074074,0.0879629629629629,1.1805555555555556,0.074074074074074,4,Latin,Latin,hard_negative
 Parléř,Bardel,parlɛːr̝,baʀdeːl,Parleet,Barbel,0.75,0.1666666666666666,0.0833333333333333,0.1111111111111111,1.2291666666666667,0.0833333333333333,4,Latin,Latin,hard_negative
 pas,patt,pas,pat,passport,Patt,0.3333333333333333,0.0,0.0138888888888888,0.0138888888888888,0.3333333333333333,0.0138888888888888,2,Latin,Latin,hard_negative
@@ -823,7 +818,6 @@ tucet,Tensid,tʊtsɛt,tənsiːt,A dozen,Surfactant,0.5714285714285714,0.16666666
 tuš,todt,tʊʃ,tɔt,"Toothfishes, hawks, hawks, hawks, hawks, haw",dead,0.6666666666666666,0.0,0.0555555555555555,0.0555555555555555,0.75,0.0555555555555555,3,Latin,Latin,hard_negative
 vata,Wasser,vata,vasɐ,"Wadding of wool or fine animal hair, put up in forms or packings for retail sale or as preparations or articles",Water,0.5,0.0,0.03125,0.03125,0.5,0.03125,5,Latin,Latin,hard_negative
 Vilma,Wallner,vɪlma,valnɐ,Vilma,Wallner,0.6,0.2,0.0625,0.0666666666666666,0.675,0.0625,6,Latin,Latin,hard_negative
-vir,Fell,vɪr,fɛl,vir,Feather,1.0,0.0,0.0694444444444444,0.0972222222222222,0.75,0.0694444444444444,4,Latin,Latin,hard_negative
 Wolfram,duldsam,volfram,dʊltsɑːm,Wolfram,Acceptable,0.75,0.4285714285714285,0.0982142857142857,0.125,1.3928571428571428,0.0982142857142857,4,Latin,Latin,hard_negative
 wolfram,duldsam,volfram,dʊltsɑːm,tungsten,Acceptable,0.75,0.4285714285714285,0.0982142857142857,0.125,1.3928571428571428,0.0982142857142857,4,Latin,Latin,hard_negative
 Zipser,siebzehn,zɪpsɛr,zɪpt͡seːn,Zipser,Seventeen,0.5555555555555556,0.3333333333333333,0.0555555555555555,0.0694444444444444,0.7916666666666666,0.0555555555555555,6,Latin,Latin,hard_negative

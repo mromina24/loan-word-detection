@@ -1,0 +1,24 @@
+error,broken_source,pair,label,loan_word,original_word,loan_word_epitran,original_word_epitran,loan_english,original_english,plain Levenshtein,DNN_logits_shared,cos_mbert_old,cos_xlm_old,cos_bgem3,score[attn+bgem3]
+false positive,False,Czech-German,synonym,cirumspect,cirumspect,tsɪrʊmspɛtst,kiːʀʊmspɛkt,circumspect,Cirumspect,0,-2.2412188,1.0,1.0,1.0,0.904383271701175
+missed loan,False,Czech-German,loan,kruchta,Kruft,krʊtsxta,kʀʊft,Currant,Crawl,4,-2.46493,0.89960045,0.7,0.6864215,0.09836476939728879
+missed loan,False,Czech-German,loan,dort,Torte,dort,tɔʀtə,cake,Cake,2,-0.7417643,0.64122355,0.5264,0.48821658,0.2808928834528239
+false positive,False,Czech-German,synonym,Languid,Languid,lanɡʊɪt,lɑːŋuːiːt,Languide,Languid,0,0.18594024,1.0,1.0,0.9999999,0.9632756351856437
+missed loan,False,Czech-German,loan,hoboj,Oboe,ɦoboj,oːboːə,Oboe,Oboe,3,-1.1282616,0.7971159,0.6724,0.523866,0.12923429203404097
+missed loan,False,Czech-German,loan,narcismus,Narzissmus,nartsɪsmʊs,naʀt͡sɪsmuːs,Narcissism,Narcissus,3,-1.6522388,0.8954873,0.8184,0.6478639,0.07854841069387111
+missed loan,False,Czech-German,loan,štóla,Stollen,ʃtoːla,ʃtɔlən,Scorpion,Stollen,5,-4.632694,0.75472254,0.602,0.5358037,0.025163148953566764
+missed loan,False,Czech-German,loan,rumrejch,ruhmreich,rʊmrɛjtsx,ʀʊmʀaix,Red-necked white-necked white-necked red-necked red-necked red-neck,glorious,2,-2.775076,0.8051379,0.685,0.5843726,0.10683184197425846
+missed loan,False,Czech-German,loan,pozoun,Posaune,pozoʊn,poːsaunə,Trombone,Trombone,4,-0.99959886,0.92388105,0.628,0.62944615,0.16687804017185434
+false positive,False,Czech-German,hard_negative,finta,Finta,fɪnta,fɪntɑː,Trick,Finta,1,0.8743156,0.9359642,0.843,0.7379416,0.8092383963776426
+false positive,False,Czech-German,hard_negative,alpaka,Alpacca,alpaka,alpakkɑː,alpaca,Alpacca,3,1.9606946,0.75884277,0.5576,0.63993716,0.7306166254228217
+false positive,False,Czech-English,synonym,Konzistentní,Consistent,konzɪstɛntɲiː,kənˈsɪstənt,Consistant,Consistent,4,-1.2316331,0.85753417,0.4473,0.9527679,0.5532051242169406
+missed loan,False,Czech-English,loan,bek,back,bɛk,bæk,bek,back,2,-0.040218085,0.6116955,0.554,0.5600722,0.3196020233647323
+missed loan,False,Czech-English,loan,smeč,smash,smɛtʃ,smæʃ,Smash,smash,3,-2.3122635,0.7558748,0.6865,0.61022234,0.05805056244864627
+missed loan,False,Czech-English,loan,hokej,hockey,ɦokɛj,ˈhɑki,hockey,hockey,2,-2.7248633,0.82448226,0.549,0.8871683,0.38812861547869576
+missed loan,False,Czech-English,loan,bizon,bison,bɪzon,ˈbaɪsən,bisone,bison,1,-2.6180432,0.9199614,0.803,0.83503085,0.43537592613100934
+missed loan,False,Czech-English,loan,vir,virus,vɪr,ˈvaɪrəs,vir,virus,2,-1.6164012,0.47193825,0.7104,0.70971626,0.2234205709914777
+false positive,False,Czech-English,synonym,Neproduktivní,Unproductive,nɛprodʊkcɪvɲiː,ˌənprəˈdəktɪv,Non-productive,Unproductive,5,-0.2843434,0.84090173,0.8394,0.96605074,0.607676947242438
+false positive,False,Czech-French,synonym,Apposit,Apposite,apposɪt,apɔzit,Apposit,Appositis,1,0.057343572,0.97337055,0.8027,0.67176217,0.647820361261606
+false positive,False,Czech-French,hard_negative,basa,balsa,basa,balsa,bass,balsa,1,0.027969092,0.7100309,0.69,0.63152784,0.5882082693925157
+false positive,False,Czech-French,hard_negative,Loira,Laura,loɪra,loʀa,Loire,Laura,2,0.6351345,0.7379764,0.7656,0.36296594,0.5178690496872723
+false positive,False,Czech-French,synonym,Murky,Murky,mʊrkɪ,myʀki,"Of a thickness exceeding 0,2 mm but not exceeding 0,2 mm",Murky,0,0.28878084,0.9999999,1.0,1.0,0.9498962002889547
+missed loan,False,Czech-French,loan,bulvár,boulevard,bʊlvaːr,buləvaʀ,Boulevard,boulevard,4,0.8208376,0.7019553,0.6733,0.56894726,0.4629708273365745

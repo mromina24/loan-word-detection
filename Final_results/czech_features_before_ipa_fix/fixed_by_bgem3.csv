@@ -1,0 +1,6 @@
+pair,label,loan_word,original_word,loan_word_epitran,original_word_epitran,loan_english,original_english,plain Levenshtein,DNN_logits_shared,cos_mbert_old,cos_xlm_old,cos_bgem3,score[attn+old],score[attn+bgem3]
+Czech-German,loan,sortiment,Sortiment,sorcɪmɛnt,zɔʀtiːmənt,product range,Product range,1,-1.0253662,0.8472103,0.8330741,0.89959764,0.27957306104659085,0.7366601693849406
+Czech-German,loan,rentgen,Röntgen,rɛndɡɛn,ʀœntɡən,X-ray,X-ray,2,-0.47764578,0.8801968,0.6949873,0.7663551,0.23025541928425355,0.5253616951924932
+Czech-English,loan,detektiv,detective,dɛtɛkcɪf,dɪˈtɛktɪv,Detective,detective,2,-0.179876,0.5976229,0.7707795,0.9702756,0.35668309837682866,0.7488595264186018
+Czech-English,loan,galon,gallon,ɡalon,ˈgælən,gallon,gallon,1,-2.0788066,0.9259741,0.8773904,0.8823167,0.43522882436815685,0.574905166424114
+Czech-English,loan,basketbal,basketball,baskɛdbal,ˈbæskətˌbɔl,basketball,basketball,1,-0.32422712,0.601058,0.82126504,0.963501,0.425666688362742,0.8108087408973272

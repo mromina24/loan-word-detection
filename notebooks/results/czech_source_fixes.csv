@@ -1,0 +1,98 @@
+pair,loan_word,old_source,new_source,action,sure,reason
+Czech-English,anoda,another,anode,fix,yes,wrong word
+Czech-English,back,bak,back,fix,yes,Middle English form
+Czech-English,bar,Bavarian,bar,fix,yes,language name instead of word
+Czech-English,barista,bar,barista,fix,yes,wrong word
+Czech-English,bookmaker,bokmakere,bookmaker,fix,yes,Middle English form
+Czech-English,Cornwall,Cornwaile,Cornwall,fix,yes,old form
+Czech-English,debl,devil,double,fix,yes,wrong word (debl = double in tennis)
+Czech-English,design,designen,design,fix,yes,Middle English form
+Czech-English,dip,Dinka,dip,fix,yes,language name instead of word
+Czech-English,drink,drynken,drink,fix,yes,Middle English form
+Czech-English,drop,droppe,drop,fix,yes,Middle English form
+Czech-English,fantasy,fantasie,fantasy,fix,yes,Middle English form
+Czech-English,film,filme,film,fix,yes,Old/Middle English form
+Czech-English,fit,Finnish Tornedalian,fit,fix,yes,language name instead of word
+Czech-English,forward,foreward,forward,fix,yes,old form
+Czech-English,gay,Gayo,gay,fix,yes,language name instead of word
+Czech-English,gin,Ginukh,gin,fix,yes,language name instead of word
+Czech-English,golf,clopp,golf,fix,yes,wrong word
+Czech-English,hacker,hackere,hacker,fix,yes,Middle English form
+Czech-English,hit,Hittite,hit,fix,yes,language name instead of word
+Czech-English,house,hous,house,fix,yes,Old English form
+Czech-English,import,importen,import,fix,yes,Middle English form
+Czech-English,kurt,hearth,court,fix,yes,wrong word (kurt = tennis court)
+Czech-English,Newfoundland,new found lande,Newfoundland,fix,yes,old form
+Czech-English,partner,partener,partner,fix,yes,Middle English form
+Czech-English,poker,puck,poker,fix,yes,wrong word
+Czech-English,pólo,field,polo,fix,yes,wrong word
+Czech-English,puk,Pu Ko,puck,fix,yes,wrong word
+Czech-English,puzzle,puslian,puzzle,fix,yes,Old English form
+Czech-English,raft,raptr,raft,fix,yes,Old Norse form
+Czech-English,ratan,rǣdan,rattan,fix,yes,Old English form of a different word
+Czech-English,relax,relaxen,relax,fix,yes,Middle English form
+Czech-English,rock,rocke,rock,fix,yes,Middle English form
+Czech-English,rugby,Rocheberie,rugby,fix,yes,old place-name form
+Czech-English,slogan,caru,slogan,fix,yes,wrong word
+Czech-English,soft,softe,soft,fix,yes,Middle English form
+Czech-English,sprint,sprenten,sprint,fix,yes,Middle English form
+Czech-English,squash,squachen,squash,fix,yes,Middle English form
+Czech-English,stalker,stalkere,stalker,fix,yes,Middle English form
+Czech-English,start,stert,start,fix,yes,Middle English form
+Czech-English,step,steppen,step,fix,yes,Middle English form
+Czech-English,super,super-,super,fix,yes,prefix form
+Czech-English,trip,trippen,trip,fix,yes,Middle English form
+Czech-English,veranda,varanda,veranda,fix,yes,Portuguese/Hindi form
+Czech-English,Washington,Hwæssingatūn,Washington,fix,yes,Old English form
+Czech-English,website,web site,website,fix,yes,spelling
+Czech-English,wellness,welnes,wellness,fix,yes,Middle English form
+Czech-English,id,identity,,drop,check,unclear (psychoanalytic 'id' is Latin; ID card is English ID)
+Czech-English,mul,multiple languages,,drop,check,language label instead of word; source unclear
+Czech-English,tellan,talu,,drop,check,unknown Czech word and source
+Czech-German,bál,*bēlą,Ball,fix,yes,Proto-Germanic form
+Czech-German,cop,*kopp,Zopf,fix,yes,Proto-Germanic form
+Czech-German,čep,zapfe,Zapfen,fix,yes,Middle High German form
+Czech-German,dort,dort,Torte,fix,yes,wrong word (dort = 'there')
+Czech-German,fara,*faraną,Pfarre,fix,yes,Proto-Germanic form
+Czech-German,finta,*fintô,Finte,fix,yes,Proto-Germanic form
+Czech-German,flundra,*flunþrijǭ,Flunder,fix,yes,Proto-Germanic form
+Czech-German,Freund,vriunt,Freund,fix,yes,Middle High German form
+Czech-German,furt,vort,fort,fix,yes,Middle High German form
+Czech-German,Fürst,vürste,Fürst,fix,yes,Middle High German form
+Czech-German,Geier,gīr,Geier,fix,yes,Middle High German form
+Czech-German,guma,*gumō,Gummi,fix,yes,Proto-Germanic form
+Czech-German,halda,*haldaną,Halde,fix,yes,Proto-Germanic form
+Czech-German,hamr,*hamô,Hammer,fix,yes,Proto-Germanic form
+Czech-German,helma,*helmaz,Helm,fix,yes,Proto-Germanic form
+Czech-German,holt,*holt,halt,fix,yes,Proto-Germanic form (holt = 'simply')
+Czech-German,hrubián,Grobian(us),Grobian,fix,yes,parenthesis in word
+Czech-German,hunt,*huntōn,Hunt,fix,yes,Proto-Germanic form (mining cart)
+Czech-German,intrika,Intrigue,Intrige,fix,yes,French spelling
+Czech-German,knecht,*kneht,Knecht,fix,yes,Proto-Germanic form
+Czech-German,lágr,*lēgaz,Lager,fix,yes,Proto-Germanic form
+Czech-German,los,*luhs,Los,fix,yes,Proto-Germanic form
+Czech-German,lump,*limpaną,Lump,fix,yes,Proto-Germanic form
+Czech-German,lupa,*lubą,Lupe,fix,yes,Proto-Germanic form
+Czech-German,mince,*minnisōn,Münze,fix,yes,Proto-Germanic form
+Czech-German,mord,*murþą,Mord,fix,yes,Proto-Germanic form
+Czech-German,muzika,mùzika,Musik,fix,yes,not German
+Czech-German,Müller,mülnære,Müller,fix,yes,Middle High German form
+Czech-German,Obst,obeȥ,Obst,fix,yes,Middle High German form
+Czech-German,Otmar,Ōtmar,Otmar,fix,yes,Old High German form
+Czech-German,pant,pant,Band,fix,check,pant (hinge) from German Band
+Czech-German,pat,*platt,patt,fix,yes,Proto-Germanic form (chess stalemate)
+Czech-German,prejz,prejz,Preis,fix,yes,source copied from loan word
+Czech-German,radiátor,radiator,Radiator,fix,yes,capitalisation
+Czech-German,recht,*reht,Recht,fix,yes,Proto-Germanic form
+Czech-German,Sauer,sur,sauer,fix,yes,Middle High German form
+Czech-German,sál,Schal,Saal,fix,yes,wrong word (sál = hall)
+Czech-German,sonda,*sundą,Sonde,fix,yes,Proto-Germanic form
+Czech-German,sulc,*swalīkaz,Sulz,fix,check,Proto-Germanic form
+Czech-German,šlechtic,Geschlechtlich,Geschlecht,fix,yes,wrong word form
+Czech-German,vana,*wanōną,Wanne,fix,yes,Proto-Germanic form
+Czech-German,Wolfram,ram,Wolfram,fix,yes,wrong word
+Czech-German,golf,*kulbaz,,drop,check,Proto-Germanic form; source of Czech golf unclear
+Czech-German,kách,indeclinable,,drop,yes,grammar label instead of word
+Czech-German,nok,*hnukkaz,,drop,check,Proto-Germanic form; Czech word unclear
+Czech-German,puk,Bug,,drop,check,puck comes from English
+Czech-German,vir,für,,drop,check,wrong word; Czech vír/vir are not from German für
