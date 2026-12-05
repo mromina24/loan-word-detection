@@ -1,7 +1,10 @@
 pair,label,loan_word,original_word,loan_word_epitran,original_word_epitran,loan_english,original_english,plain Levenshtein,DNN_logits_shared,cos_mbert_old,cos_xlm_old,cos_bgem3,score[attn+old],score[attn+bgem3]
-Czech-German,loan,sortiment,Sortiment,sorcɪmɛnt,zɔʀtiːmənt,product range,Product range,1,-1.0253662,0.8472103,0.8330741,0.89959764,0.2795730610465909,0.7366601693849406
-Czech-German,loan,rentgen,Röntgen,rɛndɡɛn,ʀœntɡən,X-ray,X-ray,2,-0.47764578,0.8801968,0.6949873,0.7663551,0.23025541928425355,0.5253616951924933
-Czech-English,loan,ableismus,ableism,ablɛɪsmʊs,ˈeɪbəˌlɪzəm,ableism,ableism,2,-2.3022094,0.9098038,0.926,0.9678503,0.3485373683652181,0.5335539258852429
-Czech-English,loan,detektiv,detective,dɛtɛkcɪf,dɪˈtɛktɪv,Detective,detective,2,-0.38101175,0.59762216,0.7705,0.9702756,0.31764988356073187,0.7361214090266369
-Czech-English,loan,basketbal,basketball,baskɛdbal,ˈbæskətˌbɔl,basketball,basketball,1,-0.7138474,0.60105723,0.8213,0.963501,0.3531661158361726,0.778118819639856
-Czech-English,loan,galon,gallon,ɡalon,ˈgælən,gallon,gallon,1,-2.3333237,0.925974,0.8765,0.8823167,0.3968245940756768,0.5598844269060403
+Czech-German,loan,pech,Pech,pɛtsx,peːx,peacock peacock peacock peacock peacock peac,Unlucky,1,-1.2771496,0.9534867,0.7134,0.9354894,0.4680473532989914,0.7953788288414083
+Czech-German,loan,pervitin,Pervitin,pɛrvɪcɪn,pəʀfiːtiːn,pervitine,Pervitin,1,-3.0582762,0.9716644,0.7354,0.9690225,0.24568714466998479,0.670013827352177
+Czech-German,loan,semafor,Semaphor,sɛmafor,zeːmɑːfoːʀ,traffic light,Semaphora,3,-0.12007573,0.8286288,0.758,0.78001124,0.28533849130140493,0.6308008221536243
+Czech-English,loan,detektiv,detective,dɛtɛkcɪf,dɪˈtɛktɪv,Detective,detective,2,-0.38101175,0.59762216,0.7705,0.9702756,0.3176498835607319,0.736121409026637
+Czech-English,loan,basketbal,basketball,baskɛdbal,ˈbæskətˌbɔl,basketball,basketball,1,-0.7138474,0.60105723,0.8213,0.963501,0.35316611583617263,0.778118819639856
+Czech-English,loan,galon,gallon,ɡalon,ˈgælən,gallon,gallon,1,-2.3333237,0.925974,0.877,0.8823167,0.39584629878403843,0.559261077833451
+Czech-English,loan,ableismus,ableism,ablɛɪsmʊs,ˈeɪbəˌlɪzəm,ableism,ableism,2,-2.3022094,0.9098038,0.9253,0.9678503,0.3375174212224127,0.5321651148437546
+Czech-French,loan,sekretář,secrétaire,sɛkrɛtaːr̝,sɛkʀetɛʀ,Secretary,Secretary,6,0.32510608,0.8005348,0.8184,0.86494124,0.4727592398795731,0.7404813335180049
+Czech-French,loan,prezervativ,préservatif,prɛzɛrvacɪf,pʀezɛʀvatif,preconservative,condom,3,-0.43754795,0.9450295,0.7065,0.91058743,0.12182339496916617,0.6107838830306276
