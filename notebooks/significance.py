@@ -39,6 +39,8 @@ COMPARISONS = [
     ("BGE-M3 vs mmBERT+GTE (current)", ("attn_shared+bgem3", "RF"),  ("attn_shared+mmbert_gte", "RF")),
     ("XGB vs RF",                      ("attn_shared+bgem3", "XGB"), ("attn_shared+bgem3", "RF")),
     ("RF vs LR (paper classifier)",    ("attn_shared+bgem3", "RF"),  ("attn_shared+bgem3", "LR")),
+    ("new pipeline vs paper (NN)",     ("attn_shared+bgem3", "RF"),  ("paper", "NN")),
+    ("RF vs NN",                       ("attn_shared+bgem3", "RF"),  ("attn_shared+bgem3", "NN")),
 ]
 
 METRICS = {

@@ -1,0 +1,2382 @@
+pair,loan_word,original_word,label,y,score,pred
+Czech-German,Nestydím se,Unsachgemäß,synonym,0,1.605051e-05,0
+Czech-German,cirumspect,cirumspect,synonym,0,0.006166259,0
+Czech-German,Expresivní,Lebendig,synonym,0,2.0802029e-06,0
+Czech-German,Geier,Geier,loan,1,0.98735005,1
+Czech-German,Nedostatek,Unzureichend,synonym,0,1.739541e-05,0
+Czech-German,Apposit,Richtig,synonym,0,0.00036240654,0
+Czech-German,Augsburg,Ausbund,hard_negative,0,0.0014049294,0
+Czech-German,Ambiguous,Unklar,synonym,0,0.00016622982,0
+Czech-German,Oslaveni,Blickfang,synonym,0,0.00013739878,0
+Czech-German,Sekundární,Ersatz,synonym,0,1.2626932e-05,0
+Czech-German,bor,Bor,loan,1,0.020037735,0
+Czech-German,Důležité,Bemerkenswert,synonym,0,3.0125436e-06,0
+Czech-German,Chudoba,Ill luck,synonym,0,0.00020538646,0
+Czech-German,kruchta,Kruft,loan,1,0.011273857,0
+Czech-German,Hnojiva,Fruchtbar,synonym,0,0.0003624428,0
+Czech-German,Velkorysé,Stabil,synonym,0,4.9234997e-05,0
+Czech-German,odklonění,ablenken,synonym,0,0.0002459194,0
+Czech-German,Hravý,Comic,synonym,0,0.00020421698,0
+Czech-German,karfiol,Karfiol,loan,1,0.22782472,0
+Czech-German,Refulgent,Erfreut,synonym,0,0.0028096307,0
+Czech-German,rekalcitant,Aufständischer,synonym,0,1.7318887e-05,0
+Czech-German,Past,Beschäftigung,synonym,0,1.4798762e-06,0
+Czech-German,Old Fashioned,Altertümlich,synonym,0,1.9883988e-05,0
+Czech-German,Futilní,Basis,synonym,0,0.0015867008,0
+Czech-German,dort,Torte,loan,1,0.076470464,0
+Czech-German,Trest,Schrumpfung,synonym,0,0.0006297484,0
+Czech-German,Vezmi si to,Schnecke,synonym,0,9.7694065e-05,0
+Czech-German,Odmítnout,Renown,synonym,0,0.000117546704,0
+Czech-German,Bez ovoce,Unwirksam,synonym,0,0.00011153667,0
+Czech-German,müsli,Büste,hard_negative,0,0.0027705808,0
+Czech-German,Třpytivé,Brillant,synonym,0,0.00028431756,0
+Czech-German,Znervózněl,zögerlich,synonym,0,0.00020617952,0
+Czech-German,vana,Want,hard_negative,0,0.0082394555,0
+Czech-German,Wicked,Beschädigt,synonym,0,0.0019608906,0
+Czech-German,přitahovat,Anziehungskraft,synonym,0,0.00018622522,0
+Czech-German,Soutěž,Rational,synonym,0,0.00044566402,0
+Czech-German,Stabilní,Stationär,synonym,0,0.0034419647,0
+Czech-German,cizinec,Außenstehender,synonym,0,5.783601e-06,0
+Czech-German,HarrierCity in Ontario Canada,Beschränkung,synonym,0,8.310466e-11,0
+Czech-German,laskavost,Gebet,synonym,0,0.0005628574,0
+Czech-German,Languid,Languid,synonym,0,0.8836127,1
+Czech-German,pakáž,Pallasch,hard_negative,0,0.017103696,0
+Czech-German,poctěn,geschätzt,synonym,0,0.0007741396,0
+Czech-German,karton,Cherson,hard_negative,0,0.2747629,0
+Czech-German,Chladné,Apathisch,synonym,0,0.00063462515,0
+Czech-German,Plethora,Überschuß,synonym,0,0.00050470483,0
+Czech-German,Prosperita,Real,synonym,0,9.51428e-05,0
+Czech-German,Získávat,Fang,synonym,0,6.1010363e-05,0
+Czech-German,Netrpělivý,Voreilig,synonym,0,1.4264852e-05,0
+Czech-German,Stacionární,Unternehmen,synonym,0,1.9659685e-06,0
+Czech-German,Odmítnout,Reputation,synonym,0,7.266042e-05,0
+Czech-German,Náhradní,Überschuß,synonym,0,0.0001094593,0
+Czech-German,Oddaní,Unermüdlich,synonym,0,1.5403533e-05,0
+Czech-German,Tvrdý,Schwer,synonym,0,0.0038642315,0
+Czech-German,Důležité,Herausragend,synonym,0,4.4373013e-05,0
+Czech-German,únava,müde,synonym,0,0.000489954,0
+Czech-German,Odměna,Begünstigte,synonym,0,1.6273749e-05,0
+Czech-German,Válka,Begegnung,synonym,0,0.00022167388,0
+Czech-German,Štěstí,Vergnügen,synonym,0,5.528895e-05,0
+Czech-German,Vášeň,Ergebnis,synonym,0,1.898384e-05,0
+Czech-German,Mládí,Unbedenklichkeit,synonym,0,2.2327055e-07,0
+Czech-German,Nejasné,Ambiguös,synonym,0,2.5715746e-05,0
+Czech-German,Zlo,Unsterblich,synonym,0,7.666784e-07,0
+Czech-German,reflex,Reflex,loan,1,0.47234073,0
+Czech-German,Schodek,Nur wenige,synonym,0,1.8255132e-05,0
+Czech-German,Zadržen,Fang,synonym,0,0.0002553356,0
+Czech-German,Prohlášení,Zirkulieren,synonym,0,0.00012831518,0
+Czech-German,Hrdinství,Mut,synonym,0,1.3186758e-05,0
+Czech-German,Kordiální,Freundlich,synonym,0,5.9485454e-05,0
+Czech-German,Prigl,Balogh,hard_negative,0,0.0054133427,0
+Czech-German,pech,Pech,loan,1,0.46358123,0
+Czech-German,Víra,Vertrauen,synonym,0,0.00018838783,0
+Czech-German,helma,Herme,hard_negative,0,0.41471732,0
+Czech-German,diferent,Feigling,synonym,0,9.4234536e-05,0
+Czech-German,Obsazení,Besitz,synonym,0,0.00028993268,0
+Czech-German,Destruktivní,Tödlich,synonym,0,7.285274e-05,0
+Czech-German,Dominance,Eroberung,synonym,0,0.0003467197,0
+Czech-German,hoboj,Oboe,loan,1,0.0085851075,0
+Czech-German,havárie,Reederei,hard_negative,0,0.00028392288,0
+Czech-German,DenounceCity in California USA,Beschuldigung,synonym,0,2.28726e-11,0
+Czech-German,Dosáhnout,Schnecke,synonym,0,4.4961253e-05,0
+Czech-German,Vyčistit,Löschen,synonym,0,0.000461012,0
+Czech-German,Rezistant,Unwillig,synonym,0,0.00023647715,0
+Czech-German,nejistá,zweifelhaft,synonym,0,2.808193e-05,0
+Czech-German,potomek,Nachkommen,synonym,0,0.00091545936,0
+Czech-German,pech,Festtag,hard_negative,0,0.007040972,0
+Czech-German,ObscureCity in California USA,Zweifelhaft,synonym,0,1.1131419e-09,0
+Czech-German,fantastické,phantasievoll,synonym,0,0.0002304566,0
+Czech-German,pendrek,Wandlitz,hard_negative,0,0.0025900183,0
+Czech-German,Bedlam,Erkrankungen des Gastrointestinaltrakts,synonym,0,2.641708e-12,0
+Czech-German,kajak,Kajak,loan,1,0.14829163,0
+Czech-German,Tvrdost,Armut,synonym,0,0.0011608071,0
+Czech-German,Zpětný chod,Kontradiktorisch,synonym,0,2.2997367e-06,0
+Czech-German,šrafa,Klapper,hard_negative,0,0.0032463432,0
+Czech-German,Zábava,Unterhaltung,synonym,0,2.5287447e-06,0
+Czech-German,Výhoda,Ergebnis,synonym,0,0.00010299423,0
+Czech-German,Franku,Nur,synonym,0,8.376176e-05,0
+Czech-German,Vtipné,Comic,synonym,0,7.3502546e-05,0
+Czech-German,Potlesk,Eulogie,synonym,0,0.00070839765,0
+Czech-German,Důkladné,Verzinst,synonym,0,2.791963e-05,0
+Czech-German,Abominát,Abweichen,synonym,0,0.00082691887,0
+Czech-German,Nestranné,Wahrhaftig,synonym,0,0.00018408692,0
+Czech-German,PolluteCity in California USA,Ablehnen,synonym,0,2.526755e-10,0
+Czech-German,Plynné,Leicht,synonym,0,0.0005147684,0
+Czech-German,Sláva,Reputation,synonym,0,7.2003177e-06,0
+Czech-German,Benison,Taufe,synonym,0,0.0030793299,0
+Czech-German,Bezdětný,Wüste,synonym,0,0.0046381727,0
+Czech-German,Kurt,Blutig,synonym,0,0.000406708,0
+Czech-German,vana,Banner,hard_negative,0,0.03439805,0
+Czech-German,Znervózněl,Gestört,synonym,0,0.00047686556,0
+Czech-German,Renomovaný,Herausragend,synonym,0,0.00023040609,0
+Czech-German,Tvrdý,Kälte,synonym,0,0.0035641037,0
+Czech-German,Vtipné,Neugierig,synonym,0,0.0005872169,0
+Czech-German,Porucha,Messgröße,synonym,0,0.0015685705,0
+Czech-German,Ubohé,heiter und heiter,synonym,0,1.09199796e-07,0
+Czech-German,Hnusný,Schlecht,synonym,0,7.995363e-05,0
+Czech-German,kramflek,Komplex,hard_negative,0,0.008077075,0
+Czech-German,BraggartCity in California USA,Hochmütig,synonym,0,4.7597565e-10,0
+Czech-German,reklama,Wegnahme,hard_negative,0,0.07181529,0
+Czech-German,Vodítka,Bekannt,synonym,0,0.006442588,0
+Czech-German,harmonie,Vereinbarung,synonym,0,7.900782e-05,0
+Czech-German,Náhradní,Untergeordnet,synonym,0,2.8098136e-06,0
+Czech-German,Dosáhnout,Erhalten,synonym,0,0.00018224858,0
+Czech-German,kravata,Grasnatter,hard_negative,0,0.010053773,0
+Czech-German,Obst,Obst,loan,1,0.8431877,1
+Czech-German,následné,folgend,synonym,0,0.00061532937,0
+Czech-German,neelegantní,unelegant,synonym,0,0.00030935774,0
+Czech-German,Záhadné,Dim,synonym,0,9.080568e-05,0
+Czech-German,Shromažďování,Menge,synonym,0,9.121285e-07,0
+Czech-German,narcismus,Narzissmus,loan,1,0.007988864,0
+Czech-German,Engel,Engels,hard_negative,0,0.021405261,0
+Czech-German,Afinita,Amenität,synonym,0,0.002146272,0
+Czech-German,durch,Bürste,hard_negative,0,0.0040486944,0
+Czech-German,Glee,Okularität,synonym,0,1.0173509e-05,0
+Czech-German,müsli,muffeln,hard_negative,0,0.009186482,0
+Czech-German,MirthCity in California USA,Glück,synonym,0,3.8144604e-10,0
+Czech-German,Vyčistit,Offensichtlich,synonym,0,0.00015948828,0
+Czech-German,Přátelský,Vergnügen,synonym,0,0.00017675827,0
+Czech-German,šalmaj,Schalkau,hard_negative,0,0.011876618,0
+Czech-German,Okamžik,Veränderbar,synonym,0,7.41421e-05,0
+Czech-German,Efektivní,Zwingend,synonym,0,0.00167125,0
+Czech-German,Geppert,gebracht,hard_negative,0,0.040875822,0
+Czech-German,Slavný,Blickfang,synonym,0,0.0017267608,0
+Czech-German,Falešné,Gehackt,synonym,0,0.00028267852,0
+Czech-German,Publikovat,Kommunizieren,synonym,0,5.2519634e-05,0
+Czech-German,Bezohledné,Ausschlag,synonym,0,0.00014858056,0
+Czech-German,Zákaz,Zurückhaltung,synonym,0,1.0651008e-05,0
+Czech-German,Zkorumpovaný,Foul,synonym,0,2.7523993e-06,0
+Czech-German,Proti,Langsam,synonym,0,8.499167e-05,0
+Czech-German,Bezdětný,Dulle,synonym,0,0.0005465174,0
+Czech-German,aspergion,Verdrängung,synonym,0,1.6529926e-05,0
+Czech-German,Pravda,Glaube,synonym,0,0.0055251266,0
+Czech-German,zdvořilé,zuvorkommend,synonym,0,0.00012199404,0
+Czech-German,Obvyklé,Konventionell,synonym,0,1.0640287e-05,0
+Czech-German,Akademický,Alphabetisierung,synonym,0,4.1398853e-06,0
+Czech-German,Chyť se,Holen Sie sich,synonym,0,5.6493504e-06,0
+Czech-German,trotl,Prödl,hard_negative,0,0.003823112,0
+Czech-German,Pochybuji,Ambiguös,synonym,0,2.580672e-05,0
+Czech-German,Nešťastný,Erbärmlich,synonym,0,2.147489e-05,0
+Czech-German,trotl,Tantal,hard_negative,0,0.008057558,0
+Czech-German,nedobytné,unüberwindbar,synonym,0,8.952118e-06,0
+Czech-German,Eulogie,Beifall,synonym,0,0.00055001315,0
+Czech-German,akorát,Akteur,hard_negative,0,0.003446425,0
+Czech-German,Nekonečná,Abstoßung,synonym,0,0.00014387027,0
+Czech-German,automat,Autodieb,hard_negative,0,0.010806254,0
+Czech-German,mord,Mord,loan,1,0.0930737,0
+Czech-German,Pomalu,zögerlich,synonym,0,0.0044781715,0
+Czech-German,konstrukce,konstruieren,synonym,0,0.00027176258,0
+Czech-German,Hrdinství,Gallantrie,synonym,0,0.0010262864,0
+Czech-German,dismal,trübe,synonym,0,0.0013526542,0
+Czech-German,Dosáhnout,Erwerb,synonym,0,0.0003589025,0
+Czech-German,PuerileCity in California USA,kindisch,synonym,0,1.5604638e-10,0
+Czech-German,Rozrušený,Aufgewühlt,synonym,0,2.639542e-05,0
+Czech-German,majzlík,weisslich,hard_negative,0,0.0022298319,0
+Czech-German,Otmar,Otmar,loan,1,0.99550724,1
+Czech-German,Třpytivé,Resplendent,synonym,0,1.2560396e-05,0
+Czech-German,Puzzle,Fixieren,synonym,0,0.0044102953,0
+Czech-German,Křupavé,Unflexibel,synonym,0,0.00022658512,0
+Czech-German,Zisk,Besitz,synonym,0,0.0063312375,0
+Czech-German,kovboj,Corbach,hard_negative,0,0.01146028,0
+Czech-German,Timid,Unbehagen,synonym,0,0.00018688658,0
+Czech-German,Vynikající,Würdevoll,synonym,0,8.1624414e-05,0
+Czech-German,Dittmann,bestaunen,hard_negative,0,0.014053926,0
+Czech-German,Smutné,Oppressiv,synonym,0,0.00013727503,0
+Czech-German,Deprese,Unterlage,synonym,0,0.0010335614,0
+Czech-German,štóla,Stollen,loan,1,0.0077491514,0
+Czech-German,Dál,unzugänglich,synonym,0,1.7926437e-06,0
+Czech-German,Ofenzíva,Schamlos,synonym,0,0.0008796142,0
+Czech-German,Odpusť mi,Entschuldigung,synonym,0,1.0914325e-05,0
+Czech-German,odpor,Verabscheuung,synonym,0,6.13166e-06,0
+Czech-German,Graceful,Politisch,synonym,0,0.00034748987,0
+Czech-German,Důležité,bemerkenswert,synonym,0,2.1896078e-06,0
+Czech-German,irksom,mühevoll,synonym,0,7.486843e-05,0
+Czech-German,Vágní,Obskure,synonym,0,0.00022353759,0
+Czech-German,rumrejch,Parlament,random,0,0.00062900485,0
+Czech-German,Trochu,Kleinigkeiten,synonym,0,7.0864985e-07,0
+Czech-German,Outsproken,Frank,synonym,0,5.1552808e-05,0
+Czech-German,Rash,Gedankenlos,synonym,0,1.0423657e-05,0
+Czech-German,Apposit,Anwendbar,synonym,0,0.002113179,0
+Czech-German,Obsazení,Erwerb,synonym,0,0.00031315393,0
+Czech-German,Nevhodné,Foul,synonym,0,2.448688e-05,0
+Czech-German,štědrost,Mensch,synonym,0,8.194487e-05,0
+Czech-German,arest,Pest,hard_negative,0,0.0020889998,0
+Czech-German,Vzrušený,Intensiv,synonym,0,6.093849e-06,0
+Czech-German,infarkt,Sockel,random,0,0.0028231884,0
+Czech-German,defamace,Verdrängung,synonym,0,5.3973417e-06,0
+Czech-German,Záhadné,Getrübt,synonym,0,9.5991054e-05,0
+Czech-German,Kritizovat,Beschuldigung,synonym,0,9.065924e-08,0
+Czech-German,překážka,HINWEIS,synonym,0,0.0005998374,0
+Czech-German,Pevné,Unverändert,synonym,0,1.0221647e-05,0
+Czech-German,Získávat,Einverstanden,synonym,0,2.9102223e-06,0
+Czech-German,perverzní,sullen,synonym,0,0.0005031471,0
+Czech-German,Přívětivý,Gesellig,synonym,0,0.00014219967,0
+Czech-German,Oční chytání,Blickfang,synonym,0,4.676429e-06,0
+Czech-German,radiátor,regional,hard_negative,0,0.0039841677,0
+Czech-German,ascribe,Beschriftung,synonym,0,0.0002799191,0
+Czech-German,kruchta,Brotsuppe,hard_negative,0,0.001797082,0
+Czech-German,znečišťovat,verschmutzen,synonym,0,0.00023439717,0
+Czech-German,Renomovaný,Bemerkenswert,synonym,0,4.4898775e-06,0
+Czech-German,Zamítnout,Erniedrigung,synonym,0,1.4525333e-05,0
+Czech-German,kajak,Rosine,random,0,0.0048403633,0
+Czech-German,Zipser,Schnecke,random,0,0.0008880845,0
+Czech-German,Franku,Offensichtlich,synonym,0,1.0357613e-05,0
+Czech-German,přechodné,Vorübergehend,synonym,0,0.00010451089,0
+Czech-German,nepříroda,Unzuverlässig,synonym,0,5.2898733e-05,0
+Czech-German,enormní,groß,synonym,0,0.00011041369,0
+Czech-German,Faul,Putrid,synonym,0,0.0010507251,0
+Czech-German,Vilma,Wahlmann,hard_negative,0,0.04987544,0
+Czech-German,flundra,Flottille,hard_negative,0,0.103309385,0
+Czech-German,Zlo,Leerlauf,synonym,0,8.5085325e-05,0
+Czech-German,štokrle,stöckeln,hard_negative,0,0.14960073,0
+Czech-German,WastrelCity in Quebec Canada,Leichtsinnig,synonym,0,4.3872525e-10,0
+Czech-German,Dočasná,Momentan,synonym,0,0.000101998085,0
+Czech-German,Vilma,Permeß,hard_negative,0,0.013525372,0
+Czech-German,Žárlivý,Leidenschaftlich,synonym,0,3.1868115e-06,0
+Czech-German,MeagreCity in California USA,Mangelhaft,synonym,0,2.1725655e-09,0
+Czech-German,Stávající,Großzügig,synonym,0,2.5592002e-05,0
+Czech-German,Hněv,Vexation,synonym,0,1.2082112e-05,0
+Czech-German,homosexuál,queer,synonym,0,5.599382e-06,0
+Czech-German,Přívětivý,Charmant,synonym,0,7.1271104e-05,0
+Czech-German,Výhoda,Erwerb,synonym,0,0.00058515277,0
+Czech-German,Zneuctění,Profane,synonym,0,0.00052723585,0
+Czech-German,Na druhou stranu,Gegenüber,synonym,0,2.8164077e-06,0
+Czech-German,hrozinka,Joint,hard_negative,0,0.0049556596,0
+Czech-German,Příslušná,Signifikant,synonym,0,1.158561e-07,0
+Czech-German,poplatek,Erhebung,synonym,0,0.0017781435,0
+Czech-German,Krátké,unzureichend,synonym,0,4.0950076e-06,0
+Czech-German,Křehké,Steif,synonym,0,0.00032156927,0
+Czech-German,Pravdivé,Ausgesprochen,synonym,0,4.6996456e-06,0
+Czech-German,Shromažďování,Sperre,synonym,0,3.9882067e-07,0
+Czech-German,Debase,Verleumdung,synonym,0,1.6754e-05,0
+Czech-German,Laskavost,Barmherzigkeit,synonym,0,6.0941748e-06,0
+Czech-German,Pravdivé,Frank,synonym,0,0.0006405211,0
+Czech-German,Slabý,Gebrechlich,synonym,0,0.00011480215,0
+Czech-German,nepříroda,Sauer,synonym,0,0.0003901794,0
+Czech-German,Vezmi si to,Nutznießen,synonym,0,0.0004871139,0
+Czech-German,Nenávist,Verachten,synonym,0,0.00049732655,0
+Czech-German,Očividně,Löschen,synonym,0,3.884459e-05,0
+Czech-German,Kárat,reprove reprove,synonym,0,2.63266e-07,0
+Czech-German,Riskantní,Kritisch,synonym,0,0.00020923291,0
+Czech-German,Rychle,Scharf,synonym,0,0.0013461513,0
+Czech-German,Nepřátelství,Misere,synonym,0,4.2152602e-05,0
+Czech-German,Debata,Steinbruch,synonym,0,0.0001699158,0
+Czech-German,Trápení,Mishap,synonym,0,0.0003722418,0
+Czech-German,Gigantické,Dämon,synonym,0,1.0622524e-05,0
+Czech-German,Vztek,Unzufriedenheit,synonym,0,4.2906972e-08,0
+Czech-German,karfiol,Kerbel,hard_negative,0,0.030934943,0
+Czech-German,HaughtyCity in New York USA,Stolz,synonym,0,6.267905e-10,0
+Czech-German,Hrdinství,Mischen,synonym,0,5.9175578e-05,0
+Czech-German,Chtít,Fehlend,synonym,0,5.1992116e-05,0
+Czech-German,sourozenec,Nachkommen,synonym,0,6.168624e-05,0
+Czech-German,Nedostatečné,Nur wenige,synonym,0,7.594118e-05,0
+Czech-German,Zmírnit,Linderung,synonym,0,5.041035e-05,0
+Czech-German,Vodítka,Bemerkenswert,synonym,0,3.2417663e-06,0
+Czech-German,šimpanz,Pinnwand,hard_negative,0,0.0019233212,0
+Czech-German,Slušný,Unparteiisch,synonym,0,9.030834e-06,0
+Czech-German,Deceit,Täuschung,synonym,0,0.0006197542,0
+Czech-German,Roztomilé,Bemerkenswert,synonym,0,4.414681e-07,0
+Czech-German,fólie,Reform,random,0,0.0015458799,0
+Czech-German,Kafka,Reserve,random,0,0.0002871767,0
+Czech-German,Literáty,Gelernt,synonym,0,0.008080632,0
+Czech-German,Kontradiktivita,Widerspruch,synonym,0,1.6821984e-06,0
+Czech-German,bor,Bahr,hard_negative,0,0.008479721,0
+Czech-German,pomíjivý,zeitlich,synonym,0,7.868406e-05,0
+Czech-German,Ponižování,Beichte-Removerse,synonym,0,3.3365309e-06,0
+Czech-German,Grace,Dankbarkeit,synonym,0,2.9099394e-05,0
+Czech-German,Appease,Beschwichtigung,synonym,0,1.2915741e-06,0
+Czech-German,Pravdivé,Nur,synonym,0,8.078807e-06,0
+Czech-German,Zkorumpovaný,Unclean,synonym,0,3.0061386e-05,0
+Czech-German,Malevolent,Verbrecher,synonym,0,0.00014152454,0
+Czech-German,Mladý,Jugendliche,synonym,0,1.6787988e-05,0
+Czech-German,Segment,Bruch,synonym,0,0.00011912998,0
+Czech-German,Popiratelné,Nicht fruchtbar,synonym,0,1.1163136e-06,0
+Czech-German,fraj,Frack,hard_negative,0,0.5676791,1
+Czech-German,Augsburg,Augsburg,loan,1,0.83462816,1
+Czech-German,Hříšné,Gefährlich,synonym,0,5.105938e-05,0
+Czech-German,Čisté,Unbefleckt,synonym,0,4.6163215e-05,0
+Czech-German,Ofenzíva,Klauenseuche,synonym,0,0.0017306034,0
+Czech-German,Základna,Nicht fruchtbar,synonym,0,1.0721898e-05,0
+Czech-German,Připraveni,Eloquent,synonym,0,0.00069904764,0
+Czech-German,Dohoda,Konkordierung,synonym,0,1.2575306e-05,0
+Czech-German,Okamžik,Momentan,synonym,0,0.00055722985,0
+Czech-German,Meager,Gestrichen,synonym,0,0.0017026577,0
+Czech-German,Bláznivý,Sinnlos,synonym,0,0.0002028701,0
+Czech-German,produkty,konstruieren,synonym,0,6.936774e-06,0
+Czech-German,Viditelné,Unterscheidet,synonym,0,1.14051145e-05,0
+Czech-German,pistole,Pistole,loan,1,0.18377155,0
+Czech-German,ofenziva,Dreck,random,0,0.00018580683,0
+Czech-German,opatrný,diskret,synonym,0,7.28676e-05,0
+Czech-German,Nemorální,Unsterblich,synonym,0,1.4521582e-05,0
+Czech-German,Velkolepé,Glänzend,synonym,0,0.000111142464,0
+Czech-German,Komiks,Lustig,synonym,0,0.00044022358,0
+Czech-German,Chrabrost,Beeindruckend,synonym,0,2.3302215e-05,0
+Czech-German,Zavazování@ info: whatsthis,Mitmachen,synonym,0,9.707551e-10,0
+Czech-German,magacín,Mainzerin,hard_negative,0,0.005647157,0
+Czech-German,Konflikt,Begegnung,synonym,0,7.4563904e-05,0
+Czech-German,Melancholie,"L 347 vom 20.12.2013, S. 671",synonym,0,8.3551065e-08,0
+Czech-German,rozinka,Judicke,hard_negative,0,0.1225918,0
+Czech-German,Impede,Verhindern,synonym,0,0.00010525047,0
+Czech-German,mangan,fein,random,0,0.014049426,0
+Czech-German,Negligentní,Voreilig,synonym,0,1.4633758e-05,0
+Czech-German,Odhalit,Informieren,synonym,0,0.0001191869,0
+Czech-German,Zábava,Freude,synonym,0,0.0022861375,0
+Czech-German,Neproduktivní,Unproduktiv,synonym,0,0.002175876,0
+Czech-German,pozoruhodné,Bekannt,synonym,0,3.006104e-05,0
+Czech-German,BraggartCity in California USA,Schlagen,synonym,0,4.0349557e-10,0
+Czech-German,ruksak,Hochdruck,hard_negative,0,0.00458493,0
+Czech-German,Adamantgreat- britain_ counties. kgm,Starr,synonym,0,1.241929e-10,0
+Czech-German,Debata,Zögern,synonym,0,0.0146049885,0
+Czech-German,Významné,Anmutig,synonym,0,1.6970656e-05,0
+Czech-German,uvážlivý,vorsichtig,synonym,0,0.00016326173,0
+Czech-German,Krupp,Krupp,loan,1,0.912302,1
+Czech-German,drzý,Unverschämt,synonym,0,1.985055e-05,0
+Czech-German,Strach,Hässlich,synonym,0,0.0014004137,0
+Czech-German,Nečestný,Falsch,synonym,0,9.75276e-06,0
+Czech-German,Neskutečné,Fantastisch,synonym,0,4.1406332e-05,0
+Czech-German,Pod,Unterlegene,synonym,0,1.5741215e-07,0
+Czech-German,keks,Finte,random,0,0.0024307023,0
+Czech-German,Stručné,Scharf,synonym,0,5.949323e-05,0
+Czech-German,Příjemné,Vorläufig,synonym,0,0.0003921149,0
+Czech-German,Poušť,Dulle,synonym,0,0.00091427774,0
+Czech-German,Schodek,Mangelhaft,synonym,0,2.1347985e-05,0
+Czech-German,Dospívající,kindisch,synonym,0,4.7782405e-06,0
+Czech-German,Zapnout,Behalten,synonym,0,0.00010040802,0
+Czech-German,republika,Republik,loan,1,0.012126988,0
+Czech-German,AmityCity in California USA,Vereinbarung,synonym,0,9.809138e-10,0
+Czech-German,Extáze,Glänzend,synonym,0,8.9730405e-05,0
+Czech-German,Získat,Besitz,synonym,0,0.002589192,0
+Czech-German,ShiningCity in California USA,Beamen,synonym,0,1.9861762e-10,0
+Czech-German,Úzký,Begrenzt,synonym,0,1.5520538e-05,0
+Czech-German,pacify,Beruhigung,synonym,0,0.000846287,0
+Czech-German,rozrušený,aufgewühlt,synonym,0,1.2571253e-05,0
+Czech-German,admirál,Adolar,hard_negative,0,0.010775409,0
+Czech-German,Stručné,Kurzbeschreibung,synonym,0,1.4268579e-06,0
+Czech-German,Graf,Referat,random,0,0.00032575772,0
+Czech-German,Dobýt,Erhalten,synonym,0,0.00011370679,0
+Czech-German,Úžasné,Wunderbar,synonym,0,0.000110734654,0
+Czech-German,Pevné,"Festgestellt,",synonym,0,9.670111e-06,0
+Czech-German,Impediment,Obstacle,synonym,0,0.00029149704,0
+Czech-German,pendrek,Stockerl,random,0,0.0017238912,0
+Czech-German,Tradiční,dogmatisch,synonym,0,0.0002750181,0
+Czech-German,Skvělé,Glänzend,synonym,0,3.5200414e-05,0
+Czech-German,Profitovatelné,Begünstigt,synonym,0,2.0483587e-06,0
+Czech-German,Zkorumpovaný,Schmutzig,synonym,0,2.0133533e-05,0
+Czech-German,devastate,Verwüstung,synonym,0,0.0006891674,0
+Czech-German,dissolute,aufrüttelnd,synonym,0,4.8256054e-05,0
+Czech-German,Závažné,Harsch,synonym,0,0.00018749968,0
+Czech-German,Falešné,Treumütig,synonym,0,0.0001906175,0
+Czech-German,Důkladné,Schwer arbeitend,synonym,0,7.7273273e-07,0
+Czech-German,Nemilosrdný,Schwer,synonym,0,6.8461054e-07,0
+Czech-German,strašné,schockierend,synonym,0,0.00048349655,0
+Czech-German,Tragédie,Bedrängnis,synonym,0,2.6167623e-05,0
+Czech-German,Neměnné,Konstant@item:inmenu:inmenu:inmenu:inmenu:,synonym,0,6.56578e-13,0
+Czech-German,republika,Blick,hard_negative,0,0.00016320197,0
+Czech-German,Tvrdá,Kälte,synonym,0,0.004916047,0
+Czech-German,výsměch,Schwuchtel,synonym,0,0.0001992652,0
+Czech-German,Hnojiva,Begünstigt,synonym,0,1.4367095e-05,0
+Czech-German,Divné,Merkwürdig,synonym,0,1.5624582e-05,0
+Czech-German,Vychloubání,Arrogant,synonym,0,0.00024264982,0
+Czech-German,Schodek,Eng,synonym,0,0.000216087,0
+Czech-German,smaragd,Smaragd,loan,1,0.0030436707,0
+Czech-German,BurstCity in California USA,Swagger,synonym,0,3.4667386e-10,0
+Czech-German,Chladné,Gleichgültig,synonym,0,4.0895513e-05,0
+Czech-German,metoda,Automat,random,0,0.20643564,0
+Czech-German,Boastful,Pompös,synonym,0,0.0018800668,0
+Czech-German,Získat,Schnecke,synonym,0,0.0026351947,0
+Czech-German,Nemorální,Schlecht,synonym,0,1.5749692e-05,0
+Czech-German,Gaiety,Mirth,synonym,0,0.0013472756,0
+Czech-German,Fortitude,Mischen,synonym,0,0.00011885063,0
+Czech-German,Nežádoucí,Widersprüchlich,synonym,0,3.0035217e-06,0
+Czech-German,projekt,Projekt,loan,1,0.31632045,0
+Czech-German,Graceful,Sinnvoll,synonym,0,0.0038665428,0
+Czech-German,Zastaralé,Altmodisch,synonym,0,0.00017143876,0
+Czech-German,kajuta,Gewitter,hard_negative,0,0.0006367365,0
+Czech-German,Nečestný,Gehackt,synonym,0,4.6767156e-05,0
+Czech-German,Uproar,Bedlam,synonym,0,0.00059701694,0
+Czech-German,pervitin,Pervitin,loan,1,0.008091728,0
+Czech-German,mizera,Habsüchtig,synonym,0,0.00019006144,0
+Czech-German,Obsazení,Verhaftung,synonym,0,4.4303204e-05,0
+Czech-German,Hladké,Fertig,synonym,0,0.00015316959,0
+Czech-German,Stejně,Gleich,synonym,0,0.00026116168,0
+Czech-German,Luger,Pfarre,random,0,0.025495429,0
+Czech-German,Grace,Gnade,synonym,0,0.33448628,0
+Czech-German,čisté,rein,synonym,0,0.0001393024,0
+Czech-German,Skryté,Zweifelhaft,synonym,0,7.3498195e-06,0
+Czech-German,špek,Stock,hard_negative,0,0.7106285,1
+Czech-German,Měřítko,Fort itude,synonym,0,0.0013244584,0
+Czech-German,Negligentní,Nachlässig,synonym,0,0.00033795155,0
+Czech-German,Kredit,Ehre,synonym,0,0.0015529972,0
+Czech-German,Přiznat,Einverstanden,synonym,0,2.5844793e-06,0
+Czech-German,Úspěch,Ergebnis,synonym,0,0.0001588534,0
+Czech-German,rumrejch,ruhmreich,loan,1,0.016932422,0
+Czech-German,Vytrvalost,Mischen,synonym,0,0.0001974646,0
+Czech-German,Vydržte,Mitmachen,synonym,0,0.0011309066,0
+Czech-German,Neočekávané,Plötzlich,synonym,0,2.5939786e-05,0
+Czech-German,Wicked,Unglücklich,synonym,0,8.6457265e-05,0
+Czech-German,Despot,Autokrat,synonym,0,0.0012951862,0
+Czech-German,Mír,Übereinstimmung,synonym,0,2.912432e-08,0
+Czech-German,Špinavý,Beschädigt,synonym,0,0.00014071567,0
+Czech-German,Produktivní,Fruchtbar,synonym,0,0.0001875326,0
+Czech-German,Chyť se,Einverstanden,synonym,0,1.9297246e-07,0
+Czech-German,Připojen,zusammengeschlossen,synonym,0,4.8951974e-06,0
+Czech-German,baneful,schädigend,synonym,0,0.00012324359,0
+Czech-German,Držení,Einverstanden,synonym,0,2.5921483e-07,0
+Czech-German,Splnění,Ergebnis,synonym,0,0.00010320088,0
+Czech-German,cop,Stapfer,hard_negative,0,0.019209111,0
+Czech-German,Zipser,Zipser,loan,1,0.99892884,1
+Czech-German,Nešťastné,unfruchtbar,synonym,0,2.751729e-05,0
+Czech-German,zřícenina,zerstören,synonym,0,0.0070901983,0
+Czech-German,Směšné,Irrationell,synonym,0,0.00013992639,0
+Czech-German,tetovat,Sisyphus,hard_negative,0,0.0003513999,0
+Czech-German,Trest,Bestrafen,synonym,0,0.00031997627,0
+Czech-German,Sterilní,Unwirksam,synonym,0,0.00027436545,0
+Czech-German,Chudák,Mangelhaft,synonym,0,0.000100467776,0
+Czech-German,Důkladné,Energetisch,synonym,0,2.5560881e-05,0
+Czech-German,Přístav,Portion,synonym,0,0.0014357584,0
+Czech-German,taška,Smaragd,random,0,0.00085591694,0
+Czech-German,Odvolání,zurückziehen,synonym,0,0.00017591087,0
+Czech-German,Smůla,Armut,synonym,0,0.00020476388,0
+Czech-German,Přiznej se,Zustimmung,synonym,0,3.8435282e-05,0
+Czech-German,Záhadné,Ambivalent,synonym,0,0.00010436061,0
+Czech-German,Neopatrný,Ungeduldig,synonym,0,3.533754e-05,0
+Czech-German,Dittmann,Schakal,random,0,0.00076669233,0
+Czech-German,laskavost,Gnade,synonym,0,8.2994266e-05,0
+Czech-German,Vynikající,Gefeiert,synonym,0,0.00029862334,0
+Czech-German,reziduum,Rückstände,synonym,0,0.0005882156,0
+Czech-German,subjugát,Unterwerfung,synonym,0,1.0363273e-05,0
+Czech-German,nejednoznačné,zweideutig,synonym,0,3.0473566e-06,0
+Czech-German,Rychle,Schnell,synonym,0,0.00020792114,0
+Czech-German,Smutné,Miserabel,synonym,0,3.7379094e-05,0
+Czech-German,Depresivní,Unheimlich,synonym,0,0.00011856538,0
+Czech-German,Odměňování,Fruchtvoll,synonym,0,5.411061e-06,0
+Czech-German,Otevřít,Geradlinig,synonym,0,0.00012839033,0
+Czech-German,Okouzlující,Lieblich,synonym,0,7.187338e-06,0
+Czech-German,Bezohledné,"mit einer Dicke von mehr als 2 mm, jedoch nicht mehr als 2 mm,",synonym,0,1.5888422e-14,0
+Czech-German,Úlovek,Grasbesen,synonym,0,0.0009097448,0
+Czech-German,Boon,Gunst,synonym,0,0.0004488595,0
+Czech-German,wrest,Beschlagnahme,synonym,0,2.812634e-06,0
+Czech-German,semafor,Semaphor,loan,1,0.0019399462,0
+Czech-German,fraj,Karton,random,0,0.0005321177,0
+Czech-German,Obst,AfD,hard_negative,0,0.016455576,0
+Czech-German,Neoblíbené,Stürmisch,synonym,0,0.0001697241,0
+Czech-German,Chňap,Einverstanden,synonym,0,8.799826e-08,0
+Czech-German,Šrot,Wenig,synonym,0,0.00020723832,0
+Czech-German,Nepříjemné,Feindselig,synonym,0,1.1639638e-06,0
+Czech-German,OrisonCity in California USA,Segen,synonym,0,7.956491e-11,0
+Czech-German,Podráždění,Unzufriedenheit,synonym,0,3.1307914e-07,0
+Czech-German,Svár,Streit,synonym,0,0.0013528777,0
+Czech-German,Ponořte se,Untertauchen,synonym,0,9.4165225e-06,0
+Czech-German,obdurát,Gefühlslosigkeit,synonym,0,4.852135e-06,0
+Czech-German,"Určeno,",Unternehmen,synonym,0,0.00021078254,0
+Czech-German,nepozorný,gleichgültig,synonym,0,2.1619158e-05,0
+Czech-German,nereverence,Unehrlichkeit,synonym,0,1.8913546e-05,0
+Czech-German,Tráva,Fang,synonym,0,0.00038422176,0
+Czech-German,Racionální,Intelligent,synonym,0,8.097326e-06,0
+Czech-German,Ambiguous,Unsicher,synonym,0,0.0004895154,0
+Czech-German,Odvaha,Gallantrie,synonym,0,0.00020384326,0
+Czech-German,Glee,Lachen,synonym,0,0.00049598934,0
+Czech-German,Kegler,Stock,random,0,0.00016488045,0
+Czech-German,Vydržte,Bind,synonym,0,0.0023248354,0
+Czech-German,Šťastný,Vorläufig,synonym,0,6.3628554e-06,0
+Czech-German,nepoškozená,schwach,synonym,0,5.067972e-07,0
+Czech-German,Výborně,Strahlend,synonym,0,0.00015461321,0
+Czech-German,magazín,Malaiin,hard_negative,0,0.018677507,0
+Czech-German,SorrowCity in California USA,Trauer,synonym,0,2.3414662e-10,0
+Czech-German,Tvrdé srdce,Herzlos,synonym,0,5.9616246e-05,0
+Czech-German,ofenziva,Waffendepot,hard_negative,0,0.00043494152,0
+Czech-German,Dosažení,Gewinn,synonym,0,0.00023421911,0
+Czech-German,pendlovky,Zentrifuge,hard_negative,0,0.007834311,0
+Czech-German,katastrofa,Unglück,synonym,0,7.616012e-05,0
+Czech-German,minuta,Binnen-I,hard_negative,0,0.0014546873,0
+Czech-German,Zipser,siebzehn,hard_negative,0,0.0046865935,0
+Czech-German,Posměch,Zuckermais,synonym,0,2.4982452e-05,0
+Czech-German,Neklid,Aufgewühlt,synonym,0,0.00046072775,0
+Czech-German,Chytit,Befestigen,synonym,0,2.5031317e-05,0
+Czech-German,Faul,Grobgewicht,synonym,0,5.353174e-06,0
+Czech-German,recept,Pech,random,0,0.0006843823,0
+Czech-German,Eminentní,von herausragender Bedeutung ist,synonym,0,2.5648328e-10,0
+Czech-German,Tvrdohlavý,Starr,synonym,0,3.381511e-05,0
+Czech-German,Sjednoťte se,Kombinieren,synonym,0,5.4025686e-06,0
+Czech-German,Vtipné,Aufgewühlt,synonym,0,0.000105050225,0
+Czech-German,šalmaj,Schalmei,loan,1,0.20758045,0
+Czech-German,Nesouhlasím,Unzuverlässig,synonym,0,1.4549193e-05,0
+Czech-German,oblik,schräg,synonym,0,0.011016687,0
+Czech-German,Otevřít,Sichtbar,synonym,0,0.00033156486,0
+Czech-German,Povinný@ info: whatsthis,Bekannt,synonym,0,2.6794478e-08,0
+Czech-German,garderobiér,Pendler,random,0,2.699063e-05,0
+Czech-German,pozoun,Posaune,loan,1,0.004945634,0
+Czech-German,Získat,Einverstanden,synonym,0,1.6430299e-06,0
+Czech-German,Konstantní,Behoben,synonym,0,0.00012859286,0
+Czech-German,Nemilosrdný,Kälte,synonym,0,3.06803e-05,0
+Czech-German,Problémy,Tragödie,synonym,0,0.0031073652,0
+Czech-German,Eminentní,Gefeiert,synonym,0,0.00031920694,0
+Czech-German,Nudné,Kinderlos,synonym,0,0.000102527,0
+Czech-German,Nepřítomné,Voreilig,synonym,0,0.00015654498,0
+Czech-German,Treacherous,Falsch,synonym,0,1.2339787e-05,0
+Czech-German,puma,Dimmer,hard_negative,0,0.0029176483,0
+Czech-German,trafika,Schlafmütze,hard_negative,0,0.0060219746,0
+Czech-German,allude,Hinweis,synonym,0,1.2638907e-05,0
+Czech-German,civil,Schlieffen,hard_negative,0,0.001781177,0
+Czech-German,sója,Soja,loan,1,0.10432295,0
+Czech-German,majzlík,gallig,hard_negative,0,0.011185565,0
+Czech-German,Modlitba,Taufe,synonym,0,0.0010085616,0
+Czech-German,Zkorumpovaný,Böse,synonym,0,9.388352e-07,0
+Czech-German,nápověda,Anspielung,synonym,0,8.50489e-05,0
+Czech-German,Shromažďování,Montage,synonym,0,2.3630816e-06,0
+Czech-German,bor,Dur,random,0,0.0126764625,0
+Czech-German,ShiningCity in California USA,Ausgezeichnet,synonym,0,1.9013888e-10,0
+Czech-German,Pevné,RECHTSSACHE 28/63 — RECHTSSACHE 28/63 — URTEIL,synonym,0,8.53097e-12,0
+Czech-German,Bez ovoce,Unfruchtbar,synonym,0,3.5911446e-06,0
+Czech-German,Shromažďování,Schwarm,synonym,0,7.4040986e-07,0
+Czech-German,Směšné,Lustig,synonym,0,8.1311875e-05,0
+Czech-German,puč,Post,hard_negative,0,0.0015229617,0
+Czech-German,Renomovaný,Bekannt,synonym,0,0.00013388006,0
+Czech-German,šakal,Schäckel,hard_negative,0,0.45118657,0
+Czech-German,Grace,Gebet,synonym,0,0.00080338743,0
+Czech-German,Pomalu,glatt,synonym,0,0.00028942508,0
+Czech-German,Delikátní,Krümmung,synonym,0,0.0006502616,0
+Czech-German,Past,Fallen,synonym,0,0.018783895,0
+Czech-German,Prestige,Reputieren,synonym,0,4.045333e-05,0
+Czech-German,Zastaralé,Unheimlich,synonym,0,0.00012323348,0
+Czech-German,vázáno,rechenschaftspflichtig,synonym,0,1.6945156e-08,0
+Czech-German,Posměch,Abweichen,synonym,0,0.00012655974,0
+Czech-German,Vágní,Versteckt,synonym,0,7.791842e-05,0
+Czech-German,Neskutečné,phantasievoll,synonym,0,4.42875e-06,0
+Czech-German,Pomalu,Leicht,synonym,0,0.0007652058,0
+Czech-German,Bojím se,Zeitlich,synonym,0,7.4548974e-05,0
+Czech-German,pádlo,frei,random,0,0.004168041,0
+Czech-German,InferiorCity in California USA,Unterlegene,synonym,0,3.1590672e-10,0
+Czech-German,Vítězství,Charmant,synonym,0,3.5244488e-05,0
+Czech-German,durch,dantesk,hard_negative,0,0.00083015463,0
+Czech-German,krach,Speck,random,0,0.0015258002,0
+Czech-German,Rozptyl,Zorn,synonym,0,0.00070903625,0
+Czech-German,Refulgent,Brillant,synonym,0,0.003286289,0
+Czech-German,Podřízené závazky,Sekundarbereich,synonym,0,6.285918e-08,0
+Czech-German,Průměr,Beschädigt,synonym,0,5.8941405e-05,0
+Czech-German,vata,Wetter,hard_negative,0,0.004392691,0
+Czech-German,Konstraint,Obstacle,synonym,0,0.0034460137,0
+Czech-German,Bezcenný,Fruchtlos,synonym,0,0.00013325001,0
+Czech-German,havárie,Schwachsinn,hard_negative,0,0.00021780322,0
+Czech-German,Proti,Beständig,synonym,0,3.4329263e-05,0
+Czech-German,Luxusní,Verfeinert,synonym,0,3.280284e-05,0
+Czech-German,Jumble,Agitation,synonym,0,0.00011377913,0
+Czech-German,Směšné,Amüsant,synonym,0,0.00019447591,0
+Czech-German,nabídkové řízení,Jung,synonym,0,8.872058e-08,0
+Czech-German,Křest,Gnade,synonym,0,0.030075802,0
+Czech-German,Benison,Boon,synonym,0,0.010268147,0
+Czech-German,Úmluva,Menge,synonym,0,0.0010255871,0
+Czech-German,sicflajš,Intrige,random,0,0.0019117009,0
+Czech-German,Zkřivené,Abscheulich,synonym,0,2.4860838e-05,0
+Czech-German,Folly,Torheit,synonym,0,0.0031618252,0
+Czech-German,šakal,Schalkau,hard_negative,0,0.009658068,0
+Czech-German,pitavé,ergreifend,synonym,0,5.828304e-05,0
+Czech-German,Smějte se,Amüsant,synonym,0,2.924347e-06,0
+Czech-German,Dilema,Puzzle,synonym,0,0.00050905533,0
+Czech-German,Odměňování,Rentabilität,synonym,0,3.4499453e-07,0
+Czech-German,finta,Finta,hard_negative,0,0.91994673,1
+Czech-German,Skvělé,Wundervoll,synonym,0,0.00023891524,0
+Czech-German,Sommer,Koma,hard_negative,0,0.120584965,0
+Czech-German,Obviňovat,Kritik,synonym,0,3.1753487e-05,0
+Czech-German,klavír,Kleben,hard_negative,0,0.0033579217,0
+Czech-German,Důvěryhodný,Geradlinig,synonym,0,5.1321917e-06,0
+Czech-German,Konflikt,Streit,synonym,0,0.0010756704,0
+Czech-German,Smrtelně,Zerstörerisch,synonym,0,0.0023890543,0
+Czech-German,Válka,Schlacht,synonym,0,8.35095e-05,0
+Czech-German,Adamantgreat- britain_ counties. kgm,Kopfstrong,synonym,0,4.828427e-10,0
+Czech-German,Napjaté,zögerlich,synonym,0,0.00023637144,0
+Czech-German,lokna,Lügner,hard_negative,0,0.031849843,0
+Czech-German,ForlornCity in California USA,Dismal,synonym,0,4.2997295e-10,0
+Czech-German,Čiňte pokání,Angst,synonym,0,3.3824625e-07,0
+Czech-German,HaughtyCity in New York USA,Gestopft,synonym,0,3.1424106e-09,0
+Czech-German,Debase,Profane,synonym,0,0.005594603,0
+Czech-German,Smažitelné,Friesig,synonym,0,8.497789e-05,0
+Czech-German,Démon,Ehrfürchtig,synonym,0,1.6128055e-05,0
+Czech-German,Informovat,Profess,synonym,0,0.00042886572,0
+Czech-German,Tvrdohlavý,RECHTSSACHE 28/63 — RECHTSSACHE 28/63 — URTEIL,synonym,0,7.864151e-12,0
+Czech-German,příslušný,"in der Lage sein,",synonym,0,9.48862e-08,0
+Czech-German,Soutěž,Schlacht,synonym,0,0.00039678093,0
+Czech-German,fabrika,beflecken,hard_negative,0,0.0014733045,0
+Czech-German,Úspěch,Primat,synonym,0,0.000748622,0
+Czech-German,SavageCity in California USA,Menschlich,synonym,0,1.3535223e-10,0
+Czech-German,drsnost,Härte,synonym,0,0.00022176541,0
+Czech-German,Ošklivá,Großartig,synonym,0,0.00015088632,0
+Czech-German,Obsazení,Schnecke,synonym,0,0.00039890912,0
+Czech-German,Výstražnost@ info: whatsthis,Glück,synonym,0,4.0817869e-10,0
+Czech-German,Paprsek,Ekstatisch,synonym,0,8.18457e-05,0
+Czech-German,Matoucí,Unbefristet,synonym,0,5.910334e-05,0
+Czech-German,Vyhlásit,Erklärung,synonym,0,0.0002725545,0
+Czech-German,Slavný,Bemerkenswert,synonym,0,2.6360465e-07,0
+Czech-German,Úžasné,Brillant,synonym,0,0.00017277013,0
+Czech-German,protichůdné,unähnlich,synonym,0,1.094166e-05,0
+Czech-German,Timid,Stärke,synonym,0,0.0001492909,0
+Czech-German,Tragédie,Katastrophen,synonym,0,1.37646675e-05,0
+Czech-German,Tráva,Holen Sie sich,synonym,0,9.099912e-07,0
+Czech-German,Profesore,Zustimmen,synonym,0,0.00027337193,0
+Czech-German,Meč,Erkrankungen des Gastrointestinaltrakts,synonym,0,4.766427e-13,0
+Czech-German,Nechtěný,Unwillig,synonym,0,4.222168e-05,0
+Czech-German,Špinavý,Kontaminiert,synonym,0,5.6805813e-05,0
+Czech-German,Diskord@ info: whatsthis,Argument,synonym,0,1.291341e-07,0
+Czech-German,Důvěra,Sicherheit,synonym,0,0.0016779589,0
+Czech-German,špek,Dreck,hard_negative,0,0.08276484,0
+Czech-German,Žáruvzdorné,Großartig,synonym,0,3.3015844e-05,0
+Czech-German,Meager,"Sie wollen, dass ich sie kriege",synonym,0,1.2238863e-09,0
+Czech-German,Nekonečná,Geheimnisvoll,synonym,0,6.0530388e-06,0
+Czech-German,Mournful,Melancholie,synonym,0,0.00022498755,0
+Czech-German,vyhladit,zerstören,synonym,0,0.00045828515,0
+Czech-German,echt,Effect,hard_negative,0,0.0030585683,0
+Czech-German,Napjaté,Zeitlich,synonym,0,0.0001136358,0
+Czech-German,protichůdné,kollidierend,synonym,0,4.267916e-05,0
+Czech-German,Meč,Turmöl,synonym,0,0.0016896921,0
+Czech-German,Tvrdost,Schweres Schiff,synonym,0,0.0005467646,0
+Czech-German,Zdánlivě,Offensichtlich,synonym,0,9.807191e-05,0
+Czech-German,Grace,"Benison (S), Mitglied der Kommission. - (EN) Herr Präsident, meine Damen und Herren",synonym,0,1.5578821e-18,0
+Czech-German,Povstání,Eruption,synonym,0,0.00018882104,0
+Czech-German,Závažné,Hart,synonym,0,0.00014631852,0
+Czech-German,Okamžik,Vorübergehend,synonym,0,2.1025202e-05,0
+Czech-German,blamáž,klinisch,hard_negative,0,0.004837614,0
+Czech-German,Důvěryhodný,Frank,synonym,0,3.1067611e-06,0
+Czech-German,egoistický,Stolz,synonym,0,9.827142e-06,0
+Czech-German,Kyselá,Sauer,synonym,0,0.016601022,0
+Czech-German,Osvícené,Ausgebildet,synonym,0,7.385892e-05,0
+Czech-German,divoch,Wild,synonym,0,0.0014457033,0
+Czech-German,Concede,Erklärung,synonym,0,1.4657948e-05,0
+Czech-German,Zlý,Abscheulich,synonym,0,2.30781e-05,0
+Czech-German,mlhavý,undurchsichtig,synonym,0,2.0755817e-06,0
+Czech-German,taška,Schadchan,hard_negative,0,0.005640686,0
+Czech-German,Mladý,Jugend,synonym,0,0.0002162422,0
+Czech-German,štamgast,Ballgast,hard_negative,0,0.0021217382,0
+Czech-German,BareCity in California USA,Dulle,synonym,0,4.898789e-10,0
+Czech-German,Beznaděj,Enttäuschung,synonym,0,5.443893e-05,0
+Czech-German,Rafinované,Politisch,synonym,0,0.00013491607,0
+Czech-German,Spor,Zögern,synonym,0,0.0017440785,0
+Czech-German,Kůra,Zusammenfassung,synonym,0,7.5938414e-07,0
+Czech-German,krach,Grabtuch,hard_negative,0,0.011962574,0
+Czech-German,Roztomilé,Lieblich,synonym,0,7.622856e-05,0
+Czech-German,transparentní,Trifling,synonym,0,0.00012268838,0
+Czech-German,Zvláštní,Merkwürdig,synonym,0,1.0692287e-05,0
+Czech-German,Autokrat,Unterdrücker,synonym,0,0.002363234,0
+Czech-German,Křehké,Impotent,synonym,0,1.0589924e-05,0
+Czech-German,Riziko,Unternehmen,synonym,0,1.2131251e-05,0
+Czech-German,Průměr,Basis,synonym,0,0.00091871904,0
+Czech-German,Habitual,Üblich,synonym,0,0.0004621157,0
+Czech-German,Zataženo,Schwänze,synonym,0,0.00024707805,0
+Czech-German,Známý,bemerkenswert,synonym,0,1.2759958e-07,0
+Czech-German,Přiznej se,Profess,synonym,0,0.0028726358,0
+Czech-German,Bez skvrn,Spottlos,synonym,0,0.00014349092,0
+Czech-German,Jednotné,Einheitlich,synonym,0,0.00015861912,0
+Czech-German,Ďábel,Gigantisch,synonym,0,0.00022752357,0
+Czech-German,Náhradní,Plethora,synonym,0,0.00033841064,0
+Czech-German,Odměňování,Begünstigt,synonym,0,7.3493806e-07,0
+Czech-German,Odhalit,Zustimmen,synonym,0,0.0010137178,0
+Czech-German,Sterilní,Sinnlos,synonym,0,0.0009079164,0
+Czech-German,Chladné,Grausam,synonym,0,0.009229027,0
+Czech-German,Chňap,Befestigen,synonym,0,4.776992e-07,0
+Czech-German,Stručné,Curt,synonym,0,6.2125335e-05,0
+Czech-German,bez poskvrny,makellos,synonym,0,2.2071361e-05,0
+Czech-German,Dobýt,Besitz,synonym,0,0.0010558632,0
+Czech-German,nelibost,Missfallen,synonym,0,0.000101524456,0
+Czech-German,alpaka,Alpacca,hard_negative,0,0.03286014,0
+Czech-German,Nevyhrazeno,Geradlinig,synonym,0,6.2399486e-06,0
+Czech-German,základní,echt,synonym,0,3.10175e-05,0
+Czech-German,diskrétní,diskret,synonym,0,0.0065949834,0
+Czech-German,Připraveni,Fließfähig,synonym,0,0.0021126855,0
+Czech-German,Pochybuji,Getrübt,synonym,0,6.955029e-05,0
+Czech-German,Dobýt,Erwerb,synonym,0,0.0012137381,0
+Czech-German,Zrada,Täuschung,synonym,0,0.0009109349,0
+Czech-German,Nádherné,prachtvoll,synonym,0,4.025349e-05,0
+Czech-German,kýl,Gel,hard_negative,0,0.7325503,1
+Czech-German,Soutěž,Konflikt,synonym,0,0.00017753257,0
+Czech-German,abonent,Karfiol,random,0,0.00059053506,0
+Czech-German,Oddaní,Ergebnis,synonym,0,0.00050436985,0
+Czech-German,lhostejnost,Unbedenklichkeit,synonym,0,1.2192967e-06,0
+Czech-German,Neefektivní,Nutzlos,synonym,0,7.647678e-05,0
+Czech-German,Děsivé,Ominös,synonym,0,0.00049502205,0
+Czech-German,Gellner,Colonel,hard_negative,0,0.03193656,0
+Czech-German,arest,Buss,random,0,0.0009771674,0
+Czech-German,Stinný,schattig,synonym,0,0.00084586215,0
+Czech-German,Resplendent,Ausgezeichnet,synonym,0,0.00012584229,0
+Czech-German,interpretovat,offenlegen,synonym,0,4.3628275e-05,0
+Czech-German,TrifleCity in California USA,Mindestgehalt,synonym,0,2.668354e-09,0
+Czech-German,garderobiér,Destination,hard_negative,0,4.3774417e-06,0
+Czech-German,Běžné místo,Langweilen,synonym,0,6.7231545e-06,0
+Czech-German,Odvolání,zurückbleibend,synonym,0,2.3115721e-05,0
+Czech-German,fušer,Fussel,hard_negative,0,0.092674285,0
+Czech-German,klika,Clique,hard_negative,0,0.021645062,0
+Czech-German,Volné,Großzügig,synonym,0,2.9808456e-05,0
+Czech-German,Ephemeral,Kurzbeschreibung,synonym,0,3.020979e-06,0
+Czech-German,flundra,Plünderer,hard_negative,0,0.06519697,0
+Czech-German,Zadržen,Grasbesen,synonym,0,0.0069254064,0
+Czech-German,respekt,Ludwig,hard_negative,0,0.005935603,0
+Czech-German,Expresivní,Sinnvoll,synonym,0,6.0879706e-06,0
+Czech-German,Měřítko,Kühnheit,synonym,0,0.0002521865,0
+Czech-German,Smích,Mirth,synonym,0,0.0035648914,0
+Czech-German,Starobylé,Veraltet,synonym,0,3.4189234e-05,0
+Czech-German,ponurý,Zwerchfell,synonym,0,0.00014479527,0
+Czech-German,kravál,Hader,random,0,0.0027327244,0
+Czech-German,Klostermann,Klostermann,loan,1,0.0052252808,0
+Czech-German,AnguishCity in California USA,Trauer,synonym,0,1.766845e-10,0
+Czech-German,hojné,übermäßig,synonym,0,8.737493e-05,0
+Czech-German,Zatčení,Nehmen Sie,synonym,0,0.00074853963,0
+Czech-German,dur,Marzipan,random,0,4.8427086e-05,0
+Czech-German,Ukvapeně,Plötzlich,synonym,0,8.151749e-06,0
+Czech-German,Určeno,Unternehmen,synonym,0,0.00043856032,0
+Czech-German,praxe,Jaguar,random,0,0.00024044266,0
+Czech-German,Pevné,Zart,synonym,0,0.0013344124,0
+Czech-German,Delikátní,Bruchbar,synonym,0,0.00067965954,0
+Czech-German,keks,Zucht,hard_negative,0,0.017083725,0
+Czech-German,Vzdání se,Wüste,synonym,0,0.000656452,0
+Czech-German,takeláž,Takelage,loan,1,0.00979035,0
+Czech-German,šluk,Schlag,hard_negative,0,0.23147863,0
+Czech-German,šlechtic,Blechschmied,hard_negative,0,0.0041717635,0
+Czech-German,povolení,Ertrag,synonym,0,6.054172e-05,0
+Czech-German,mělké,flach,synonym,0,0.0016534879,0
+Czech-German,Zkorumpovaný,Verschmutzt,synonym,0,3.061968e-05,0
+Czech-German,Oslaveni,Eminent,synonym,0,0.00041688635,0
+Czech-German,Arogantní,Pompös,synonym,0,2.8761178e-05,0
+Czech-German,Boon,"Benison (S), Mitglied der Kommission. - (EN) Herr Präsident, meine Damen und Herren",synonym,0,5.0040255e-19,0
+Czech-German,Aspire,sich zu verpflichten,synonym,0,1.5016117e-07,0
+Czech-German,Vadné,Unzureichend,synonym,0,1.2026172e-06,0
+Czech-German,Zkorumpovaný,Verunreinigung,synonym,0,1.3772251e-06,0
+Czech-German,Okouzlující,Behaglich,synonym,0,1.6814745e-05,0
+Czech-German,tapeta,Teebutter,hard_negative,0,0.0032175286,0
+Czech-German,Barbarské,Menschlich,synonym,0,0.00035475765,0
+Czech-German,Dominance,Einstellung,synonym,0,3.3875542e-06,0
+Czech-German,Okamžik,Kurzbeschreibung,synonym,0,2.546025e-06,0
+Czech-German,Závažné,Schwer,synonym,0,7.287838e-05,0
+Czech-German,Komické,Lustig,synonym,0,0.00063198904,0
+Czech-German,Jistota,Glaube,synonym,0,0.001588952,0
+Czech-German,kšírovat,xenophil,hard_negative,0,0.0004846594,0
+Czech-German,Nenápadné,Schwindler,synonym,0,4.481661e-05,0
+Czech-German,Nevyhrazeno,Frank,synonym,0,1.007864e-05,0
+Czech-German,Dominance,Erfüllung,synonym,0,6.348161e-05,0
+Czech-German,ticho,reserviert,synonym,0,3.4049714e-05,0
+Czech-German,Vyčistit,Sichtbar,synonym,0,0.00078366173,0
+Czech-German,Hubené,Miserabel,synonym,0,0.00015193853,0
+Czech-German,cop,Slop,hard_negative,0,0.19480172,0
+Czech-German,flolicosmus,fröhlich,synonym,0,0.00012496494,0
+Czech-German,Povinný@ info: whatsthis,Herausragend,synonym,0,1.8831281e-08,0
+Czech-German,Odčinění,Bereut,synonym,0,1.0770712e-05,0
+Czech-German,Degradovat,Ablehnen,synonym,0,0.00035018544,0
+Czech-German,Připojit,Anhalten,synonym,0,5.200451e-05,0
+Czech-German,Zoufalství,Hass,synonym,0,8.563985e-06,0
+Czech-German,Nestoudný,Mutig,synonym,0,0.00011493173,0
+Czech-German,Lakonické,Kurzbeschreibung,synonym,0,3.5264105e-07,0
+Czech-German,Reputace,Einnahmen,synonym,0,0.0005001468,0
+Czech-German,Jen,Nur,synonym,0,0.013784918,0
+Czech-German,"Problémy, Affliction",Armut,synonym,0,7.7916795e-08,0
+Czech-German,Společenský,Vergnügen,synonym,0,4.968975e-05,0
+Czech-German,Jednoduché,Fertig,synonym,0,0.00027286808,0
+Czech-German,halda,Halter,hard_negative,0,0.03892108,0
+Czech-German,Chlad,Kritik,synonym,0,0.022413377,0
+Czech-German,Vyhlásit,Informieren,synonym,0,0.00012541331,0
+Czech-German,Extravagantní,"mit einer Dicke von mehr als 2 mm, jedoch nicht mehr als 2 mm,",synonym,0,2.0281911e-14,0
+Czech-German,Wolfram,Weltruhm,hard_negative,0,0.010427472,0
+Czech-German,Chrabrost,Fort itude,synonym,0,0.00033095598,0
+Czech-German,Problémy,Schweres Schiff,synonym,0,0.00022873512,0
+Czech-German,Níže,Nach unten,synonym,0,0.00040005698,0
+Czech-German,Nepřítomné,Gleichgültig,synonym,0,6.7906526e-06,0
+Czech-German,lump,dumpf,hard_negative,0,0.32502383,0
+Czech-German,Plnostní,Großzügig,synonym,0,0.00029093647,0
+Czech-German,krach,Christtag,hard_negative,0,0.002051663,0
+Czech-German,oliva,Alibi,hard_negative,0,0.01058226,0
+Czech-German,PutridCity in California USA,Beschädigt,synonym,0,3.3133274e-10,0
+Czech-German,Zakazování,Zurückhaltung,synonym,0,1.1783014e-05,0
+Czech-German,Nepřátelé,Schrecklich,synonym,0,1.8547431e-05,0
+Czech-German,Abstrus,Zweifelhaft,synonym,0,8.78648e-05,0
+Czech-German,Pozorné,Aktiv,synonym,0,7.5927856e-05,0
+Czech-German,Degradovat,Verleumdung,synonym,0,2.8678904e-05,0
+Czech-German,Chrabrost,Tapferkeit,synonym,0,0.0005215269,0
+Czech-German,Puntičkářský,Auffällig,synonym,0,0.000119827455,0
+Czech-German,Uneasy,zögerlich,synonym,0,0.00044608567,0
+Czech-German,Získávat,Besitz,synonym,0,0.0008439432,0
+Czech-German,Zkorumpovaný,Verwüstung,synonym,0,1.4226011e-05,0
+Czech-German,pistole,Frisur,random,0,0.004096325,0
+Czech-German,Esteem,Prestige,synonym,0,0.00028759261,0
+Czech-German,Naštvaná,unnatürlich,synonym,0,0.0003034466,0
+Czech-German,AmityCity in California USA,Affinität,synonym,0,2.699622e-09,0
+Czech-German,Franku,Scheinbar,synonym,0,0.0026736902,0
+Czech-German,Zlý,Beschädigt,synonym,0,6.462353e-06,0
+Czech-German,kabel,Gebühr,hard_negative,0,0.05454884,0
+Czech-German,Důležité,Berühmt,synonym,0,0.0009730337,0
+Czech-German,Děsí mě to,Schrecklich,synonym,0,1.2689354e-05,0
+Czech-German,Překážka,Behinderung,synonym,0,0.00012555534,0
+Czech-German,summit,apex,synonym,0,0.00030550908,0
+Czech-German,divné,abnorm,synonym,0,0.00039387192,0
+Czech-German,Děsí mě to,Großartig,synonym,0,2.6209505e-05,0
+Czech-German,Sterilní,Kinderlos,synonym,0,0.0007487218,0
+Czech-German,podání,Verwendung,synonym,0,2.4985762e-05,0
+Czech-German,Rozptýlené,zerstreut,synonym,0,0.00067440997,0
+Czech-German,Otevřít,Scheinbar,synonym,0,0.00080897927,0
+Czech-German,Štíhlé,Nur wenige,synonym,0,3.325622e-05,0
+Czech-German,AbaseCity in California USA,Verfeinern,synonym,0,1.3554294e-09,0
+Czech-German,náhodně,stichprobenweise,synonym,0,1.259959e-07,0
+Czech-German,Abstraktní,Verringern,synonym,0,9.132707e-05,0
+Czech-German,Zataženo,Zweifelhaft,synonym,0,1.3038077e-05,0
+Czech-German,Konflikt,Diskordieren,synonym,0,3.1441705e-05,0
+Czech-German,Slitování,Zärtlichkeit,synonym,0,6.4128035e-05,0
+Czech-English,Štíhlé,Few,synonym,0,0.00022273086,0
+Czech-English,Očividně,Evident,synonym,0,0.0004549281,0
+Czech-English,Audacity,Heroism,synonym,0,0.0044654496,0
+Czech-English,palistinát,petulant,synonym,0,0.0043310127,0
+Czech-English,Rozumné,Judicious,synonym,0,0.00022940934,0
+Czech-English,divné,strange,synonym,0,5.812613e-05,0
+Czech-English,Nekonečná,Confusing,synonym,0,5.4909953e-05,0
+Czech-English,Špinavý,Degraded,synonym,0,0.00040516417,0
+Czech-English,Velkorysé,Free,synonym,0,1.713038e-05,0
+Czech-English,Refulgent,Brilliant,synonym,0,0.0054891338,0
+Czech-English,Nepříjemné,Severe,synonym,0,5.5955097e-05,0
+Czech-English,Průměr,Corrupt,synonym,0,7.342318e-05,0
+Czech-English,Pochybuji,Hidden,synonym,0,0.0002091288,0
+Czech-English,Naštvaná,Bad-tempered,synonym,0,0.0004353995,0
+Czech-English,OrisonCity in California USA,Blessing,synonym,0,2.186357e-10,0
+Czech-English,Ďábel,Huge,synonym,0,0.060091954,0
+Czech-English,hippie,nip point,hard_negative,0,0.006225289,0
+Czech-English,Trapné,Curious,synonym,0,0.0014310662,0
+Czech-English,Ubohé,Pitiful,synonym,0,0.00039160703,0
+Czech-English,Publikovat,Communicate,synonym,0,0.0019241524,0
+Czech-English,Dosažení,Gain,synonym,0,1.1461955e-05,0
+Czech-English,Podvádění,Hypocrisy,synonym,0,0.0011411933,0
+Czech-English,Tvrdá,Apathetic,synonym,0,9.00406e-05,0
+Czech-English,Chytit,Acquire,synonym,0,0.002240314,0
+Czech-English,pozorné,prudent,synonym,0,0.0010549412,0
+Czech-English,volej,Salay,hard_negative,0,0.0021628714,0
+Czech-English,supermarket,supermajor,hard_negative,0,0.6505339,1
+Czech-English,Zastaralé,Obsolete,synonym,0,0.004532795,0
+Czech-English,Běž,Get,synonym,0,0.004727837,0
+Czech-English,Měnitelné,Changeable,synonym,0,0.00015932611,0
+Czech-English,Bezohledné,Impatient,synonym,0,0.000110348956,0
+Czech-English,Neproduktivní,Arid,synonym,0,1.6132774e-06,0
+Czech-English,konstrukce,produce,synonym,0,1.28377305e-05,0
+Czech-English,Alabama,lime,hard_negative,0,0.0049078804,0
+Czech-English,Ukončit,Reject,synonym,0,0.00020900102,0
+Czech-English,Plnostní,Free,synonym,0,3.088232e-05,0
+Czech-English,Matoucí,Murky,synonym,0,0.0007671576,0
+Czech-English,Úlovek,Grasp,synonym,0,0.00079003844,0
+Czech-English,Odchozí,Lovable,synonym,0,0.00010728213,0
+Czech-English,Běda,"Trouble ,Affliction",synonym,0,3.64044e-07,0
+Czech-English,Maligní,Deadly,synonym,0,0.0012774081,0
+Czech-English,dioda,cady,hard_negative,0,0.0027117415,0
+Czech-English,Skryté,Gloomy,synonym,0,0.0014225683,0
+Czech-English,katastrofa,misfortune,synonym,0,0.0006586146,0
+Czech-English,charleston,charleston,loan,1,0.019016191,0
+Czech-English,Omezeno,Few,synonym,0,6.35908e-05,0
+Czech-English,Náhradní,Subordinate,synonym,0,5.950725e-05,0
+Czech-English,Veritable,Genuine,synonym,0,0.0014790826,0
+Czech-English,zášť,resentment,synonym,0,1.0614757e-05,0
+Czech-English,Hojnost,Excess,synonym,0,0.0015714585,0
+Czech-English,volt,Boldt,hard_negative,0,0.85916615,1
+Czech-English,Čiňte pokání,Atonement,synonym,0,3.1721157e-07,0
+Czech-English,Odhalit,Profess,synonym,0,0.00021304512,0
+Czech-English,Rovně,Truthful,synonym,0,0.00016782532,0
+Czech-English,Ohromné,Huge,synonym,0,0.00012606724,0
+Czech-English,Komiks,Sportive,synonym,0,0.00012065862,0
+Czech-English,Běž,Possession,synonym,0,0.000515193,0
+Czech-English,Hravý,Comic,synonym,0,4.469714e-05,0
+Czech-English,Pozorné,Active,synonym,0,3.2109034e-05,0
+Czech-English,Zastaralý,Quaint,synonym,0,0.00010783156,0
+Czech-English,Tvrdost,Woe,synonym,0,0.00084961916,0
+Czech-English,Zlo,Criminal,synonym,0,1.2264186e-05,0
+Czech-English,Reputace,Glory,synonym,0,7.3359144e-05,0
+Czech-English,Benison,Orison,synonym,0,0.062050838,0
+Czech-English,Odčinění,Grief,synonym,0,1.3501016e-06,0
+Czech-English,Odpovědná,accountable,synonym,0,7.809235e-06,0
+Czech-English,Konflikt,Encounter,synonym,0,0.0006102712,0
+Czech-English,Kurt,Sudden,synonym,0,0.0021103004,0
+Czech-English,Gloomy,Cloudy,synonym,0,0.0027087077,0
+Czech-English,Provident,Careful,synonym,0,8.897184e-05,0
+Czech-English,Netrpělivý,Thoughtless,synonym,0,3.053995e-05,0
+Czech-English,Languid,Weak,synonym,0,0.0037074503,0
+Czech-English,Neskutečné,Eccentric,synonym,0,0.00078757963,0
+Czech-English,consekrat,consecrate,synonym,0,0.005842162,0
+Czech-English,Benign,Fortunate,synonym,0,0.0050684675,0
+Czech-English,mango,manteau,hard_negative,0,0.1846451,0
+Czech-English,Averse,Unwilling,synonym,0,0.0016455881,0
+Czech-English,Zapomeň na to,Reject,synonym,0,1.1076919e-05,0
+Czech-English,Zavazování@ info: whatsthis,Keep,synonym,0,1.8407312e-11,0
+Czech-English,ShiningCity in California USA,Sparkling,synonym,0,5.390055e-10,0
+Czech-English,Deprese,Abase,synonym,0,0.0020952257,0
+Czech-English,Odvaha,Fortitude,synonym,0,0.00014455605,0
+Czech-English,Apatie,Hard,synonym,0,5.538647e-05,0
+Czech-English,Fantastické,Exceptional,synonym,0,3.917e-05,0
+Czech-English,Konzistentní,Consistent,synonym,0,0.00041428686,0
+Czech-English,Bezcitný,Merciless,synonym,0,0.00032725622,0
+Czech-English,Běž,Seize,synonym,0,0.004360775,0
+Czech-English,PutridCity in California USA,Dirty,synonym,0,3.855848e-10,0
+Czech-English,Děsivé,Frightful,synonym,0,0.00046841626,0
+Czech-English,squash,badminton,random,0,0.00019346905,0
+Czech-English,web,grep,hard_negative,0,0.7646808,1
+Czech-English,Pochybuji,Vague,synonym,0,4.5256995e-05,0
+Czech-English,Pomalu,Eloquent,synonym,0,0.00029888883,0
+Czech-English,Skot,Scmidt,hard_negative,0,0.13231207,0
+Czech-English,Vezmi si to,Possession,synonym,0,0.0012373745,0
+Czech-English,Zákaz,Disallow,synonym,0,0.005968677,0
+Czech-English,Tvrdost,Adversity,synonym,0,0.006622657,0
+Czech-English,hojné,profuse,synonym,0,0.00039629196,0
+Czech-English,Tíseň,Adversity,synonym,0,9.791604e-05,0
+Czech-English,Okouzlující,Pleasing,synonym,0,2.116206e-06,0
+Czech-English,Kontradiktivita,Opposed,synonym,0,5.862746e-07,0
+Czech-English,Matoucí,Unclear,synonym,0,3.860573e-05,0
+Czech-English,šokující,frightful,synonym,0,8.154545e-05,0
+Czech-English,Chrabrost,Audacity,synonym,0,0.0005313729,0
+Czech-English,fit,Fess,hard_negative,0,0.24531622,0
+Czech-English,Přátelský,Pleasing,synonym,0,0.0004749419,0
+Czech-English,Vynikající,Notable,synonym,0,8.9135693e-07,0
+Czech-English,Náhlé,Hasty,synonym,0,0.00032579096,0
+Czech-English,Získání,Achievement,synonym,0,1.2940415e-05,0
+Czech-English,Zoufalství,Hate,synonym,0,2.2022605e-05,0
+Czech-English,Nešťastný,Cheerless,synonym,0,1.4708877e-05,0
+Czech-English,kontejner,converter,hard_negative,0,0.59538645,1
+Czech-English,Jeopardy,Venture,synonym,0,0.0009557842,0
+Czech-English,Racionální,Provident,synonym,0,4.549408e-05,0
+Czech-English,Neobvyklé,Uncommon,synonym,0,0.00010710111,0
+Czech-English,náhodně,random,synonym,0,0.00045413815,0
+Czech-English,Pomalu,Slow,synonym,0,0.0034336383,0
+Czech-English,Důstojný,Dignified,synonym,0,0.000116795105,0
+Czech-English,SaneCity in California USA,Sensible,synonym,0,1.7722062e-08,0
+Czech-English,phishing,flosslike,hard_negative,0,0.002205668,0
+Czech-English,Nedostatečné,"Small ,",synonym,0,4.2386756e-07,0
+Czech-English,Neproduktivní,Pointless,synonym,0,1.090495e-05,0
+Czech-English,Souhlas,Confess,synonym,0,0.003992836,0
+Czech-English,Vášeň,Intense,synonym,0,0.0021473526,0
+Czech-English,Melancholie,Forlorn,synonym,0,0.000387042,0
+Czech-English,vágní,cryptic,synonym,0,7.17442e-05,0
+Czech-English,Krátké,Inadequate,synonym,0,6.0764352e-05,0
+Czech-English,Chamtivost,Selfish,synonym,0,0.00082484557,0
+Czech-English,Nečestný,Fake,synonym,0,7.492494e-06,0
+Czech-English,Podpora,Helping,synonym,0,0.00054240105,0
+Czech-English,Venture,Jeopardy,synonym,0,0.0030793224,0
+Czech-English,Vítězství,Sociable,synonym,0,0.0001944301,0
+Czech-English,OrisonCity in California USA,Prayer,synonym,0,7.555098e-11,0
+Czech-English,Křehké,Crisp,synonym,0,0.00076985103,0
+Czech-English,Worthwhile,Rewarding,synonym,0,0.0006183957,0
+Czech-English,Hrůza,Threatening,synonym,0,0.00035537966,0
+Czech-English,Swaggere,Anger,synonym,0,0.00076911884,0
+Czech-English,Futilní,Impotent,synonym,0,0.00035831996,0
+Czech-English,BarrenCity in California USA,Unproductive,synonym,0,1.0689881e-09,0
+Czech-English,Nelíbí se mi,Scorn,synonym,0,1.833481e-06,0
+Czech-English,Upřímné,Sincere,synonym,0,3.9642633e-05,0
+Czech-English,bek,back,loan,1,0.33133605,0
+Czech-English,bookmaker,bouquetin,hard_negative,0,0.5744587,1
+Czech-English,trolejbus,discount,random,0,0.0022254358,0
+Czech-English,Míchat,Blend,synonym,0,5.958839e-05,0
+Czech-English,Přesně,Alike,synonym,0,0.0003833952,0
+Czech-English,smeč,smash,loan,1,0.03355742,0
+Czech-English,Odchozí,Agreeable,synonym,0,0.00036183777,0
+Czech-English,Sobecká,Corrupt,synonym,0,0.00063916616,0
+Czech-English,Mír,Amity,synonym,0,0.0021886409,0
+Czech-English,malware,Belfairs,hard_negative,0,0.00096136593,0
+Czech-English,Ambiguous,Indefinite,synonym,0,0.00011130569,0
+Czech-English,maxim,truth,synonym,0,0.00017310173,0
+Czech-English,pozoruhodný,eventful,synonym,0,4.151988e-06,0
+Czech-English,LenientCity in California USA,Free,synonym,0,1.5611448e-11,0
+Czech-English,Zkřivené,False,synonym,0,1.6477325e-05,0
+Czech-English,Konstraint,Obstacle,synonym,0,0.0011195674,0
+Czech-English,brisk@ info: whatsthis,prompt,synonym,0,1.1440483e-07,0
+Czech-English,Uproar,Turmoil,synonym,0,0.005402391,0
+Czech-English,Fantastické,Astonishing,synonym,0,0.00021380497,0
+Czech-English,Kapusta kadeřavá a kapusta hlávková,Immature,synonym,0,3.180668e-11,0
+Czech-English,Běda,Distress,synonym,0,0.00028719314,0
+Czech-English,Trochu,Bit,synonym,0,0.00016895939,0
+Czech-English,Smažitelné,Breakable,synonym,0,0.000109358,0
+Czech-English,Throng,Flock,synonym,0,0.004699485,0
+Czech-English,Určeno,Firm,synonym,0,5.5433604e-05,0
+Czech-English,Bez roztleskávaček,Cheerless,synonym,0,9.9400054e-08,0
+Czech-English,Rezistence,Rage,synonym,0,2.8188558e-06,0
+Czech-English,Níže,Under,synonym,0,0.00051390287,0
+Czech-English,Odměňování,Fruitful,synonym,0,6.3755265e-06,0
+Czech-English,Murky,Confusing,synonym,0,0.00020577713,0
+Czech-English,Ukončit,terminate,synonym,0,0.0010050334,0
+Czech-English,Kredit,Prestige,synonym,0,0.0010406044,0
+Czech-English,Graceful,Polite,synonym,0,0.0009884711,0
+Czech-English,eskalace,discalceated,hard_negative,0,0.0023423121,0
+Czech-English,Viditelné,Conspicuous,synonym,0,0.00011090488,0
+Czech-English,Tvrdá,Heartless,synonym,0,0.0005670257,0
+Czech-English,Zkorumpovaný,Disgrace,synonym,0,1.9984745e-05,0
+Czech-English,"Určeno,",Stubborn,synonym,0,0.00011876193,0
+Czech-English,Okouzlující,Agreeable,synonym,0,1.3428796e-05,0
+Czech-English,drzost,flippancy,synonym,0,0.0008017497,0
+Czech-English,Slavný,Important,synonym,0,6.604086e-06,0
+Czech-English,Geniální,Friendly,synonym,0,0.00025937674,0
+Czech-English,Hněv,Fury,synonym,0,0.00046047306,0
+Czech-English,skateboard,baseball,random,0,0.0011669196,0
+Czech-English,Vynikající,Well-known,synonym,0,9.569026e-06,0
+Czech-English,Úspěch,Conquest,synonym,0,0.0005701475,0
+Czech-English,DogmaticCity in California USA,Customary,synonym,0,3.1556527e-10,0
+Czech-English,Pod,Below,synonym,0,0.004140282,0
+Czech-English,Škodlivé,Sinister,synonym,0,0.0001689225,0
+Czech-English,Strife,Dispute,synonym,0,0.001342537,0
+Czech-English,Hmotnost,Convention,synonym,0,1.924586e-05,0
+Czech-English,džin,hate,random,0,0.0040188367,0
+Czech-English,SaneCity in California USA,Reasonable,synonym,0,5.9164933e-08,0
+Czech-English,Pochybuji,Unsure,synonym,0,0.00019190153,0
+Czech-English,Méně časté,Amazing,synonym,0,0.0004683377,0
+Czech-English,překážky,prevent,synonym,0,4.244646e-05,0
+Czech-English,Zdánlivě,Obvious,synonym,0,6.4732485e-05,0
+Czech-English,Výborně,Marvellous,synonym,0,0.00039376153,0
+Czech-English,lhostejnost,unconcern,synonym,0,0.00030092287,0
+Czech-English,Zavázat se,aspire,synonym,0,0.00055638974,0
+Czech-English,Hnusný,Pitiful,synonym,0,0.00015972204,0
+Czech-English,Stabilní,Steady,synonym,0,0.0026153119,0
+Czech-English,Extáze,Beaming,synonym,0,9.3692724e-05,0
+Czech-English,Zkorumpovaný,Wicked,synonym,0,4.200926e-06,0
+Czech-English,hloubka,depression,synonym,0,8.45612e-06,0
+Czech-English,Měřítko,Daring,synonym,0,0.0008846843,0
+Czech-English,Krutý,Merciless,synonym,0,7.980417e-05,0
+Czech-English,Popiratelné,Base,synonym,0,5.908154e-06,0
+Czech-English,Roztomilé,Sociable,synonym,0,0.0007193866,0
+Czech-English,dubleta,DiBlasi,hard_negative,0,0.0030579127,0
+Czech-English,Depresivní,Gloomy,synonym,0,2.0049745e-05,0
+Czech-English,Dětinské,Young,synonym,0,5.9675454e-05,0
+Czech-English,Vášeň,Earnest,synonym,0,7.291668e-05,0
+Czech-English,nudné,tedious,synonym,0,0.009115583,0
+Czech-English,Váhový,wayward,synonym,0,0.00014740646,0
+Czech-English,Dohoda,Unison,synonym,0,0.002351355,0
+Czech-English,Úžasné,extraordinary,synonym,0,1.6260607e-06,0
+Czech-English,podrážděnost,irritate,synonym,0,0.0001374039,0
+Czech-English,kyberpunk,cyberpunk,loan,1,0.36668715,0
+Czech-English,Opatrně,Diligent,synonym,0,7.154137e-05,0
+Czech-English,Poslední rána,last blow,synonym,0,6.360311e-05,0
+Czech-English,Zkrácení,Reduce,synonym,0,0.0001974874,0
+Czech-English,laskavost,Benison,synonym,0,0.00088354666,0
+Czech-English,Sekundární,Supporting,synonym,0,0.0038942432,0
+Czech-English,Pohrdání,Scorn,synonym,0,5.7464807e-05,0
+Czech-English,fantasy,fistily,hard_negative,0,0.00040171304,0
+Czech-English,Schodek,"Small ,",synonym,0,0.008898035,0
+Czech-English,nehumánní,remorseless,synonym,0,3.885786e-05,0
+Czech-English,Fantastické,Amazing,synonym,0,7.5560856e-05,0
+Czech-English,Neplodné,Futile,synonym,0,0.0003305218,0
+Czech-English,husky,disky,hard_negative,0,0.3369525,0
+Czech-English,fascinující,charm,synonym,0,1.0768023e-07,0
+Czech-English,Mocné,Effective,synonym,0,4.5510526e-05,0
+Czech-English,Vyhlásit,Reveal,synonym,0,0.0009420602,0
+Czech-English,Pravidelné,Habitual,synonym,0,0.0011759833,0
+Czech-English,Porucha,Clutter,synonym,0,0.0006896598,0
+Czech-English,nekonečno,endless,synonym,0,8.906589e-05,0
+Czech-English,Naštvaná,Restless,synonym,0,5.5511315e-05,0
+Czech-English,NebulousCity in California USA,Obscure,synonym,0,2.4373742e-10,0
+Czech-English,malátná léčba,offence,synonym,0,5.607091e-07,0
+Czech-English,kokpit,compinge,hard_negative,0,0.010021269,0
+Czech-English,Neopatrný,Thoughtless,synonym,0,0.00015895964,0
+Czech-English,Tučné,Insolent,synonym,0,0.00030399012,0
+Czech-English,Dilema,Quandary,synonym,0,0.0033860316,0
+Czech-English,Shromažďování,Swarm,synonym,0,4.8316934e-07,0
+Czech-English,Dobrodružné,Bold,synonym,0,6.907881e-05,0
+Czech-English,Jistota,Reliance,synonym,0,0.05183798,0
+Czech-English,Riskantní,Uncertain,synonym,0,0.0005066106,0
+Czech-English,Obsazení,Occupy,synonym,0,0.00012782864,0
+Czech-English,Poškozeno,Depress,synonym,0,0.0003974775,0
+Czech-English,Schodek,Slender,synonym,0,0.008328423,0
+Czech-English,copywriter,travelator,hard_negative,0,0.00023661587,0
+Czech-English,Nežádoucí,Contradictory,synonym,0,5.4443244e-05,0
+Czech-English,forward,forward,loan,1,0.96622145,1
+Czech-English,Omise,Error,synonym,0,0.0033199608,0
+Czech-English,Folly,Omission,synonym,0,0.0004371706,0
+Czech-English,Blbče,Stupid,synonym,0,0.00024044566,0
+Czech-English,Nestydím se,Improper,synonym,0,3.666457e-05,0
+Czech-English,demižon,symmedian,hard_negative,0,0.005367543,0
+Czech-English,Iracionální,Senseless,synonym,0,1.9025798e-05,0
+Czech-English,EarnestCity in California USA,Zealous,synonym,0,2.441436e-10,0
+Czech-English,trapné,ungraceful,synonym,0,4.6625333e-05,0
+Czech-English,HaughtyCity in New York USA,Vain,synonym,0,2.8638328e-10,0
+Czech-English,Nechtěný,Opposed,synonym,0,3.711291e-05,0
+Czech-English,Rychle,Smooth,synonym,0,5.8435748e-05,0
+Czech-English,squash,invoicee,hard_negative,0,0.00027679896,0
+Czech-English,velevrub,loiter,synonym,0,0.0066877967,0
+Czech-English,Hnusný,Putrid,synonym,0,0.00068631663,0
+Czech-English,Ambiguous,Doubtful,synonym,0,0.00015353545,0
+Czech-English,Deprese,Disgrace,synonym,0,0.0021177733,0
+Czech-English,nudné,irksome,synonym,0,5.953154e-05,0
+Czech-English,Franku,Blunt,synonym,0,0.0068604443,0
+Czech-English,Chudý,destitute,synonym,0,6.197397e-05,0
+Czech-English,Ukončit,Forgo,synonym,0,0.00020101931,0
+Czech-English,nedostatečné,Short,synonym,0,5.747575e-07,0
+Czech-English,Nebezpečné,Menacing,synonym,0,0.0006616306,0
+Czech-English,Chrabrost,Boldness,synonym,0,4.6388057e-05,0
+Czech-English,Obrovský,Tremendous,synonym,0,2.1156258e-05,0
+Czech-English,detektiv,detective,loan,1,0.0030144192,0
+Czech-English,Ephemeral,Spasmodic,synonym,0,0.00030020505,0
+Czech-English,Trest,Censure,synonym,0,0.0005489361,0
+Czech-English,Špatné,Heinous,synonym,0,0.00039815315,0
+Czech-English,Rovně,Fair,synonym,0,7.471138e-05,0
+Czech-English,Agitované,Tense,synonym,0,1.9501247e-05,0
+Czech-English,WastrelCity in Quebec Canada,Abundant,synonym,0,2.0864277e-10,0
+Czech-English,náhodně,unsorted,synonym,0,0.0002221781,0
+Czech-English,gay,gay,loan,1,0.99525225,1
+Czech-English,Opatrně,Provident,synonym,0,0.0003340174,0
+Czech-English,Vyškrtnout@ info: whatsthis,Concede,synonym,0,1.7528553e-09,0
+Czech-English,hokej,hockey,loan,1,0.8559424,1
+Czech-English,Kriminálník,Corrupt,synonym,0,2.8313914e-05,0
+Czech-English,Hodiny,Swarm,synonym,0,0.00043971965,0
+Czech-English,Arogantní,Haughty,synonym,0,0.00027297813,0
+Czech-English,Sterilní,Ineffective,synonym,0,6.633437e-05,0
+Czech-English,Jednoduché,Fluent,synonym,0,0.000112966154,0
+Czech-English,Drsné,Stormy,synonym,0,0.00048636782,0
+Czech-English,Glee,Happiness,synonym,0,0.00022188896,0
+Czech-English,Sportovní,Jocular,synonym,0,0.00014372726,0
+Czech-English,Skupina,Swarm,synonym,0,0.0075636846,0
+Czech-English,Výstražnost@ info: whatsthis,Mirth,synonym,0,1.9605742e-10,0
+Czech-English,Hrdý,Haughty,synonym,0,0.0020432568,0
+Czech-English,Sobecká,Mean,synonym,0,1.0426828e-05,0
+Czech-English,posílit,solidify,synonym,0,0.0032880718,0
+Czech-English,Konstraint,Impediment,synonym,0,0.0016718721,0
+Czech-English,Dosažení,Benefit,synonym,0,7.930333e-05,0
+Czech-English,Zataženo,Hidden,synonym,0,0.0012725755,0
+Czech-English,Zatčení,Grasp,synonym,0,9.8924276e-05,0
+Czech-English,Racionální,Potent,synonym,0,0.00013264318,0
+Czech-English,Bez skvrn,Spotless,synonym,0,0.00044485464,0
+Czech-English,Agitované,Upset,synonym,0,0.00015091697,0
+Czech-English,Vítězství,Cordial,synonym,0,1.2496307e-05,0
+Czech-English,Stanovení,Courage,synonym,0,8.68334e-06,0
+Czech-English,Glee,Laughter,synonym,0,0.00064978184,0
+Czech-English,Vyhrožování,Frightful,synonym,0,5.5009637e-05,0
+Czech-English,Fikce,Deceit,synonym,0,0.06730613,0
+Czech-English,step,stat,hard_negative,0,0.25179154,0
+Czech-English,Základna,Valueless,synonym,0,0.00022512466,0
+Czech-English,Zkřivené,Fake,synonym,0,2.7650261e-05,0
+Czech-English,bookmaker,bareknuckle,hard_negative,0,0.0005319113,0
+Czech-English,ahoj,Kiow,hard_negative,0,0.006531309,0
+Czech-English,Slušný,Frank,synonym,0,0.0023851015,0
+Czech-English,bridž,Braatz,hard_negative,0,0.5075506,1
+Czech-English,Jásání,exultation,synonym,0,4.455373e-05,0
+Czech-English,Síla,Valor,synonym,0,0.008492255,0
+Czech-English,forward,formeret,hard_negative,0,0.02223991,0
+Czech-English,Extra,Excessive,synonym,0,0.00736434,0
+Czech-English,Děsí mě to,Frightful,synonym,0,2.2252738e-05,0
+Czech-English,Souhlas,Charming,synonym,0,0.00045331768,0
+Czech-English,Obsah,Conflict,synonym,0,0.0002579063,0
+Czech-English,Inteligentní,Provident,synonym,0,0.00033733802,0
+Czech-English,Jen,Frank,synonym,0,0.014014409,0
+Czech-English,Nejistá,Doubtful,synonym,0,0.00079361605,0
+Czech-English,Nepřítomné,Rash,synonym,0,5.3906083e-06,0
+Czech-English,hormon,Hirschman,hard_negative,0,0.003189824,0
+Czech-English,Nejasné,Obscure,synonym,0,5.1062452e-05,0
+Czech-English,tenis,software,random,0,0.015337945,0
+Czech-English,nepoškozená,weak,synonym,0,2.537306e-06,0
+Czech-English,snowboarding,B-drink,hard_negative,0,0.007449832,0
+Czech-English,Konflikt,Argument,synonym,0,0.00015323753,0
+Czech-English,Literáty,Wise,synonym,0,2.6074063e-05,0
+Czech-English,Šrot,Portion,synonym,0,0.0010759174,0
+Czech-English,Bitva,Contest,synonym,0,0.000378865,0
+Czech-English,Lež,Fiction,synonym,0,0.00035322786,0
+Czech-English,AmityCity in California USA,Affinity,synonym,0,1.77923e-09,0
+Czech-English,Upřímně,Sincere,synonym,0,3.271724e-05,0
+Czech-English,Komické,Ludicrous,synonym,0,0.00010889878,0
+Czech-English,různé,profuse,synonym,0,0.00051333127,0
+Czech-English,Použitelné,Proper,synonym,0,0.00015812337,0
+Czech-English,zodiak,rout,random,0,0.027033176,0
+Czech-English,Sterilní,Fruitless,synonym,0,0.00019725761,0
+Czech-English,Soutěž,Effective,synonym,0,0.00013363811,0
+Czech-English,tramvaj,squash,random,0,0.00028392178,0
+Czech-English,Získat,Trap,synonym,0,0.00077720307,0
+Czech-English,Meager,Short,synonym,0,0.00026441703,0
+Czech-English,Zkorumpovaný,Defile,synonym,0,4.495701e-05,0
+Czech-English,basketbal,basketball,loan,1,0.019149944,0
+Czech-English,Profan,Depreciate,synonym,0,0.00019400458,0
+Czech-English,Ohromující,Astonishing,synonym,0,2.6196685e-05,0
+Czech-English,nepříroda,Disagreeable,synonym,0,0.00044768467,0
+Czech-English,bizon,bison,loan,1,0.11968838,0
+Czech-English,Trápení,Distress,synonym,0,7.976933e-05,0
+Czech-English,Arogantní,Egotistic,synonym,0,0.00012912133,0
+Czech-English,Netrpělivý,Reckless,synonym,0,6.675878e-05,0
+Czech-English,Ubohé,Fatal,synonym,0,0.00010358776,0
+Czech-English,Dodatečné,Secondary,synonym,0,0.00013148387,0
+Czech-English,Úžasné,Shining,synonym,0,0.0007839899,0
+Czech-English,kurt,boxer,random,0,0.0033909432,0
+Czech-English,evidentní,apparent,synonym,0,2.7541837e-05,0
+Czech-English,Treacherous,Bogus,synonym,0,3.106682e-05,0
+Czech-English,Malý,Minimum,synonym,0,0.0007283141,0
+Czech-English,Otevřít,Clear,synonym,0,0.00023723234,0
+Czech-English,Výjimečný,Amazing,synonym,0,0.00028374506,0
+Czech-English,Padělání,Dilemma,synonym,0,0.0009900843,0
+Czech-English,Kus,Segment,synonym,0,0.00057388376,0
+Czech-English,copywriter,copywriter,loan,1,0.28632435,0
+Czech-English,BarrenCity in California USA,Futile,synonym,0,8.2255036e-10,0
+Czech-English,Washington,paspalicine,hard_negative,0,0.00019209797,0
+Czech-English,grizzly,fizzly,hard_negative,0,0.49729425,0
+Czech-English,Nepřátelství,Disaster,synonym,0,4.6133293e-05,0
+Czech-English,Omezení,Obstacle,synonym,0,0.00026989158,0
+Czech-English,Delikátní,Breakable,synonym,0,0.00031430039,0
+Czech-English,Vezmi si to,Attain,synonym,0,0.0001803701,0
+Czech-English,Plodné,Productive,synonym,0,0.0004749111,0
+Czech-English,zvuk,rational,synonym,0,0.00012928419,0
+Czech-English,Lakonické,Concise,synonym,0,8.139629e-05,0
+Czech-English,zamotané,complicated,synonym,0,0.00094188075,0
+Czech-English,Zádržný systém,Prohibit,synonym,0,6.0116407e-05,0
+Czech-English,Boon,Blessing,synonym,0,0.0044090208,0
+Czech-English,Souhlas,Outgoing,synonym,0,0.00056558015,0
+Czech-English,Eminentní,Renowned,synonym,0,0.0028529586,0
+Czech-English,Hladké,Quick,synonym,0,0.008472179,0
+Czech-English,Blokování,Obstruction,synonym,0,3.568411e-05,0
+Czech-English,Přesně,"Equal ,",synonym,0,6.080545e-05,0
+Czech-English,Racionální,Consistent,synonym,0,0.00013787231,0
+Czech-English,eskalace,unconcealable,hard_negative,0,0.0004051717,0
+Czech-English,mladý,tender,synonym,0,0.00012618378,0
+Czech-English,Ošklivá,Ghastly,synonym,0,0.002595607,0
+Czech-English,web,mango,random,0,0.06296622,0
+Czech-English,poker,prayer,hard_negative,0,0.002844247,0
+Czech-English,Hnusný,Heinous,synonym,0,0.0005784569,0
+Czech-English,Nemorální,Vicious,synonym,0,2.3305462e-05,0
+Czech-English,Upřímně,Trustworthy,synonym,0,6.2296014e-05,0
+Czech-English,Nadměrné,Plethora,synonym,0,0.0004684337,0
+Czech-English,back,pishtaq,hard_negative,0,0.047615133,0
+Czech-English,Jednota,Unison,synonym,0,0.01897406,0
+Czech-English,Ponižování,Repent,synonym,0,2.0851561e-05,0
+Czech-English,Vezmi si to,Apprehend,synonym,0,0.00049260736,0
+Czech-English,Přiznej se,Admit,synonym,0,0.00013814734,0
+Czech-English,Graceful,Exquisite,synonym,0,0.00021237116,0
+Czech-English,Nepřítomné,Careless,synonym,0,0.000100183825,0
+Czech-English,rugby,rock bee,hard_negative,0,0.6371893,1
+Czech-English,Dominance,Attainment,synonym,0,0.00088664,0
+Czech-English,Jistota,Trust,synonym,0,0.0006527092,0
+Czech-English,Grace,favor,synonym,0,0.0001838545,0
+Czech-English,baseball,baseball,loan,1,0.4656533,0
+Czech-English,Získávat,Arrest,synonym,0,0.00012247144,0
+Czech-English,Publikovat,Announce,synonym,0,1.278751e-05,0
+Czech-English,Past,Take,synonym,0,0.0016739451,0
+Czech-English,Matoucí,Abstruse,synonym,0,4.3925847e-05,0
+Czech-English,Zataženo,Dim,synonym,0,1.2362248e-05,0
+Czech-English,Podvod,Deception,synonym,0,0.00015874016,0
+Czech-English,Soutěž,Powerful,synonym,0,0.0012342487,0
+Czech-English,Úlovek,Seize,synonym,0,7.825052e-05,0
+Czech-English,Nemorální,Base,synonym,0,8.519362e-06,0
+Czech-English,Boastful,Proud,synonym,0,0.0014837084,0
+Czech-English,Pod,Underneath,synonym,0,1.432456e-05,0
+Czech-English,Nevýhody,adversity,synonym,0,0.0005075998,0
+Czech-English,ransomware,ransomware,loan,1,0.29663834,0
+Czech-English,Hojnost,Surfeit,synonym,0,0.0065449607,0
+Czech-English,Minecraft,Manchesterdom,hard_negative,0,0.00847173,0
+Czech-English,Vexace,Displeasure,synonym,0,0.0020123504,0
+Czech-English,Matoucí,Doubtful,synonym,0,0.00092464767,0
+Czech-English,Ďábel,Devil,synonym,0,0.009040203,0
+Czech-English,Dav,Swarm,synonym,0,0.0013249984,0
+Czech-English,Tvrdost,Misery,synonym,0,0.0012479401,0
+Czech-English,MeagreCity in California USA,"Small ,",synonym,0,2.129702e-10,0
+Czech-English,Rychle,Fluent,synonym,0,0.0006192957,0
+Czech-English,Úžasné,Terrific,synonym,0,6.869871e-05,0
+Czech-English,Těší mě,Shining,synonym,0,0.00032468681,0
+Czech-English,Yankee,gee and haw,hard_negative,0,0.0013292972,0
+Czech-English,uložit,impose,synonym,0,0.004891251,0
+Czech-English,Depreciát,Abase,synonym,0,2.4397463e-05,0
+Czech-English,nelehká,plight,synonym,0,0.0010499617,0
+Czech-English,Smích,Gaiety,synonym,0,0.0015850391,0
+Czech-English,Rozbitné,Crisp,synonym,0,2.1268388e-05,0
+Czech-English,nejistá,uncertain,synonym,0,0.001400517,0
+Czech-English,Získávat,Possession,synonym,0,0.000584879,0
+Czech-English,Despot,Autocrat,synonym,0,0.002676574,0
+Czech-English,Poškozeno,Corrupt,synonym,0,0.0003820309,0
+Czech-English,QuandaryCity in California USA,Difficulty,synonym,0,7.0499245e-10,0
+Czech-English,Dětinské,Youth,synonym,0,6.3869564e-05,0
+Czech-English,Přiznat,Disclose,synonym,0,0.0074716005,0
+Czech-English,džin,din,hard_negative,0,0.023751188,0
+Czech-English,Ubohé,Mournful,synonym,0,9.293884e-05,0
+Czech-English,kyberpunk,featheredness,hard_negative,0,0.0006625733,0
+Czech-English,Skryté,Vague,synonym,0,0.0002265067,0
+Czech-English,Nemorální,Criminal,synonym,0,0.00022686658,0
+Czech-English,Výhoda,Benefit,synonym,0,0.0004515529,0
+Czech-English,Vytrvalost,Mettle,synonym,0,0.001142214,0
+Czech-English,tenis,donnish,hard_negative,0,0.043266278,0
+Czech-English,Nepřátelství,Adversity,synonym,0,0.0002147032,0
+Czech-English,Nedostatek,insufficient,synonym,0,0.00025743392,0
+Czech-English,Bitva,Encounter,synonym,0,0.00015779184,0
+Czech-English,šok,thuck,hard_negative,0,0.019084064,0
+Czech-English,Luxusní,Fine,synonym,0,6.6188026e-05,0
+Czech-English,povolení,yield,synonym,0,1.7098813e-05,0
+Czech-English,Produktivní,Profitable,synonym,0,0.00038277914,0
+Czech-English,Oddaní,Eager,synonym,0,9.544923e-05,0
+Czech-English,Výmluvné,Smooth,synonym,0,9.4455594e-05,0
+Czech-English,VainCity in California USA,Sterile,synonym,0,5.9220797e-09,0
+Czech-English,Gaiety,Delight,synonym,0,0.004975169,0
+Czech-English,Hnusný,Corrupt,synonym,0,2.4597957e-05,0
+Czech-English,Bez ovoce,Vain,synonym,0,2.55942e-05,0
+Czech-English,Impede,Prohibit,synonym,0,0.00039609763,0
+Czech-English,Uneasy,Agitated,synonym,0,0.0036477612,0
+Czech-English,Povstání,Obnoxious,synonym,0,1.8517281e-05,0
+Czech-English,Harmony,Amity,synonym,0,0.011163293,0
+Czech-English,Měnitelné,Temporal,synonym,0,0.0001096095,0
+Czech-English,Měnitelné,Ephemeral,synonym,0,0.00023527195,0
+Czech-English,Phobos,Bobo,hard_negative,0,0.9723991,1
+Czech-English,hejt,dent,hard_negative,0,0.016565835,0
+Czech-English,Vztek,Swagger,synonym,0,0.0011635986,0
+Czech-English,Impede,Prevent,synonym,0,0.0003737792,0
+Czech-English,Známý,Outstanding,synonym,0,1.403617e-06,0
+Czech-English,vir,virus,loan,1,0.0033629697,0
+Czech-English,ObscureCity in California USA,Uncertain,synonym,0,6.674455e-10,0
+Czech-English,Smůla,Wicked,synonym,0,9.7605414e-05,0
+Czech-English,puk,puck,loan,1,0.29236194,0
+Czech-English,Delikátní,Crisp,synonym,0,1.2140163e-05,0
+Czech-English,Ambiguous,Uncertain,synonym,0,0.00043907357,0
+Czech-English,Fury,Anger,synonym,0,0.0073646572,0
+Czech-English,Úžasné,Horrid,synonym,0,0.0003024473,0
+Czech-English,Pohrdání,Dislike,synonym,0,0.00021529503,0
+Czech-English,Zavazování@ info: whatsthis,Stick,synonym,0,3.3960806e-11,0
+Czech-English,Proti,Resistant,synonym,0,1.5507429e-05,0
+Czech-English,Ubohé,Wretched,synonym,0,0.00011514387,0
+Czech-English,gay,Kough,hard_negative,0,0.01538684,0
+Czech-English,Nečistý,Nasty,synonym,0,0.0033570393,0
+Czech-English,Abuja,hockey,random,0,0.03420081,0
+Czech-English,Připraveni,Fluent,synonym,0,0.00027283578,0
+Czech-English,Audacity,Gallantry,synonym,0,0.0016221175,0
+Czech-English,Víra,Certainty,synonym,0,5.2883846e-05,0
+Czech-English,Matoucí,Confusing,synonym,0,0.00011675901,0
+Czech-English,nevyhnutelné,ascertained,synonym,0,0.00024332332,0
+Czech-English,jaguár,dauer,hard_negative,0,0.08942649,0
+Czech-English,Podpora,Secondary,synonym,0,0.0015151348,0
+Czech-English,poker,poker,loan,1,0.9980379,1
+Czech-English,Špatně vznětlivá,Disagreeable,synonym,0,3.2173548e-06,0
+Czech-English,Připojit,Stick,synonym,0,6.233215e-05,0
+Czech-English,Výstražnost@ info: whatsthis,Glee,synonym,0,7.061413e-11,0
+Czech-English,Očividně,Conspicuous,synonym,0,7.395681e-05,0
+Czech-English,Povolit,Concede,synonym,0,0.0008814999,0
+Czech-English,hrubý,clumsy,synonym,0,0.0018005281,0
+Czech-English,Profesore,Acknowledge,synonym,0,0.00065337296,0
+Czech-English,Kůra,Abbreviate,synonym,0,6.9111925e-06,0
+Czech-English,Proti,Opposed,synonym,0,0.0008622363,0
+Czech-English,Porušení,violate,synonym,0,0.00012447235,0
+Czech-English,Arogantní,Pompous,synonym,0,1.8544388e-05,0
+Czech-English,Hrubé,Sudden,synonym,0,0.00023911713,0
+Czech-English,Hubené,Sad,synonym,0,3.782467e-05,0
+Czech-English,Zázrak,miracle,synonym,0,0.0015806524,0
+Czech-English,Cirkulovat,Announce,synonym,0,8.49747e-06,0
+Czech-English,Očividně,Clear,synonym,0,4.8934844e-06,0
+Czech-English,Zneuctění,Degrade,synonym,0,3.40134e-05,0
+Czech-English,Smůla,Mishap,synonym,0,0.0020968595,0
+Czech-English,Meč,Agitation,synonym,0,0.00012513784,0
+Czech-English,Pravá,Genuine,synonym,0,0.0002237933,0
+Czech-English,Zataženo,Obscure,synonym,0,0.00011114776,0
+Czech-English,Depreciát,Disgrace,synonym,0,0.002053819,0
+Czech-English,rozrušený,agitated,synonym,0,0.00088511343,0
+Czech-English,kimči,gym shoe,hard_negative,0,0.59687936,1
+Czech-English,dioda,Bossi,hard_negative,0,0.004918546,0
+Czech-English,Clutter,Agitation,synonym,0,0.0008599111,0
+Czech-English,Rash,Reckless,synonym,0,0.0022992468,0
+Czech-English,Dim,Vague,synonym,0,0.0044025513,0
+Czech-English,Zatvrzelé,Obdurate,synonym,0,0.0005384217,0
+Czech-English,Galantnost,Gallantry,synonym,0,0.0076167285,0
+Czech-English,Děsivé,Shocking,synonym,0,0.0026387135,0
+Czech-English,Komiks,Playful,synonym,0,0.00015881163,0
+Czech-English,Laskavost,Tenderness,synonym,0,0.00016939928,0
+Czech-English,Hladké,Fluent,synonym,0,0.000813367,0
+Czech-English,Spendthrift,Reckless,synonym,0,0.00016381266,0
+Czech-English,Bláznivý,Senseless,synonym,0,8.1156095e-06,0
+Czech-English,equivocát,equivocate,synonym,0,0.0012520738,0
+Czech-English,Pomalu,Quick,synonym,0,0.00046360455,0
+Czech-English,Hrubé,Curt,synonym,0,0.00024541485,0
+Czech-English,Deceit,Fabrication,synonym,0,6.362835e-05,0
+Czech-English,Neočekávané,Quick,synonym,0,2.251802e-06,0
+Czech-English,Zavazování@ info: whatsthis,Cling,synonym,0,2.8897244e-11,0
+Czech-English,"Malé,",Meagre,synonym,0,0.012886625,0
+Czech-English,Mládí,Immature,synonym,0,0.00051082193,0
+Czech-English,Divné,Curious,synonym,0,0.00036764983,0
+Czech-English,Impotent,Vain,synonym,0,0.0002934853,0
+Czech-English,Záhadné,Abstruse,synonym,0,5.5187757e-05,0
+Czech-English,Čiňte pokání,Sorrow,synonym,0,5.579535e-07,0
+Czech-English,Shriek,shout,synonym,0,0.0067162644,0
+Czech-English,Mišap@ info: whatsthis,Misery,synonym,0,6.195313e-08,0
+Czech-English,Akademický,Educated,synonym,0,0.00019236411,0
+Czech-English,Kompresní,Abbreviate,synonym,0,3.4547265e-05,0
+Czech-English,Slušný,Fair,synonym,0,2.06547e-05,0
+Czech-English,Dim,Gloomy,synonym,0,0.18471842,0
+Czech-English,Nestoudný,Bold,synonym,0,0.00015090921,0
+Czech-English,Méně časté,Exceptional,synonym,0,8.894656e-05,0
+Czech-English,Výmluvné,Simple,synonym,0,0.00048065244,0
+Czech-English,Bezcitný,Irrational,synonym,0,0.0003625102,0
+Czech-English,Odvaha,Boldness,synonym,0,4.908751e-05,0
+Czech-English,Zpověď výčitky svědomí,Grief,synonym,0,1.4391853e-10,0
+Czech-English,Držení,Attainment,synonym,0,2.7721655e-05,0
+Czech-English,Ukončit,Surrender,synonym,0,0.00044662386,0
+Czech-English,Málo,Poor,synonym,0,0.0037800183,0
+Czech-English,Děsí mě to,Ugly,synonym,0,2.4669391e-06,0
+Czech-English,Smůla,Catastrophe,synonym,0,9.056294e-06,0
+Czech-English,Chudák,Narrow,synonym,0,0.0010876082,0
+Czech-English,Zkorumpovaný,Violate,synonym,0,6.951508e-05,0
+Czech-English,Vítězství,Affable,synonym,0,9.600743e-05,0
+Czech-English,Prohlášení,Concede,synonym,0,2.9992947e-05,0
+Czech-English,Nežádoucí,Adverse,synonym,0,0.000113813956,0
+Czech-English,Pokora,humble,synonym,0,0.0006304288,0
+Czech-English,Poušť,Forgo,synonym,0,0.0007146117,0
+Czech-English,Ontario,front ring,hard_negative,0,0.0011075601,0
+Czech-English,Skutečný,Prosperous,synonym,0,1.7897888e-05,0
+Czech-English,středně,decrease,synonym,0,0.0007021604,0
+Czech-English,Cirkulovat,Profess,synonym,0,9.999466e-05,0
+Czech-English,wellness,Falangist,hard_negative,0,0.0034605083,0
+Czech-English,Zkrácení,Abbreviate,synonym,0,4.9774688e-05,0
+Czech-English,Literáty,Enlightened,synonym,0,0.00011667888,0
+Czech-English,Připojit,Cling,synonym,0,0.00012633235,0
+Czech-English,Veselost,Delight,synonym,0,0.020868538,0
+Czech-English,výplata,pay,synonym,0,0.00015792144,0
+Czech-English,Štěstí,Laughter,synonym,0,5.125951e-05,0
+Czech-English,hejt,high-T,hard_negative,0,0.60428846,1
+Czech-English,Louisiana,Rogerian,hard_negative,0,0.013302322,0
+Czech-English,Neočekávané,Hasty,synonym,0,9.54775e-06,0
+Czech-English,Hříšné,Menacing,synonym,0,0.00010160338,0
+Czech-English,Nebezpečné,Perilous,synonym,0,0.00024045963,0
+Czech-English,klaxon,botel,random,0,0.0034145177,0
+Czech-English,prodloužení,delay,synonym,0,3.30343e-05,0
+Czech-English,Vezmi si to,Arrest,synonym,0,0.00011827078,0
+Czech-English,Dobýt,Apprehend,synonym,0,0.00013199037,0
+Czech-English,Chamtivost,Corrupt,synonym,0,0.004377976,0
+Czech-English,Ontario,Albireo,hard_negative,0,0.049966253,0
+Czech-English,Průměr,Base,synonym,0,0.0003111105,0
+Czech-English,Špatné,Criminal,synonym,0,0.00033715347,0
+Czech-English,Obtížnost,Quandary,synonym,0,0.0003618454,0
+Czech-English,Riskantní,Critical,synonym,0,0.00011503918,0
+Czech-English,Benison,favor,synonym,0,0.032992557,0
+Czech-English,Nudné,Childless,synonym,0,0.000849365,0
+Czech-English,bezvědomí,lethargy,synonym,0,0.00038150334,0
+Czech-English,Benison,Grace,synonym,0,0.028659828,0
+Czech-English,bludy,mistake,synonym,0,0.0012263119,0
+Czech-English,Refulgent,Ecstatic,synonym,0,9.3418304e-05,0
+Czech-English,Zisk,Gain,synonym,0,0.0016953123,0
+Czech-English,linoleum,software,random,0,0.0015621344,0
+Czech-English,Škodlivé,Unlucky,synonym,0,0.0026108602,0
+Czech-English,Smůla,Dangerous,synonym,0,0.00017697887,0
+Czech-English,necivilizované,savage,synonym,0,6.2089407e-07,0
+Czech-English,Rozrušený,Uneasy,synonym,0,5.3593296e-05,0
+Czech-English,Málo,Slender,synonym,0,6.573739e-05,0
+Czech-English,Eulogie,Compliment,synonym,0,0.001164712,0
+Czech-English,ChideCity in California USA,Censure,synonym,0,4.1295567e-09,0
+Czech-English,Nedostatečné,Meagre,synonym,0,2.348436e-06,0
+Czech-English,Past,Attain,synonym,0,3.6510242e-05,0
+Czech-English,Obstrukce,Impediment,synonym,0,0.00020149616,0
+Czech-English,Tvrdost,Ill Luck,synonym,0,0.00037939943,0
+Czech-English,Zlo,Bad,synonym,0,3.0550436e-05,0
+Czech-English,Neplodné,Impotent,synonym,0,0.00041122624,0
+Czech-English,Zlo,Immoral,synonym,0,0.00033900316,0
+Czech-English,Časový,Momentary,synonym,0,0.00018745553,0
+Czech-English,Těší mě,Joy,synonym,0,2.6519863e-05,0
+Czech-English,QuarrelCity in California USA,Strife,synonym,0,2.3258519e-10,0
+Czech-English,film,finned,hard_negative,0,0.04424846,0
+Czech-English,PolluteCity in California USA,Degrade,synonym,0,2.4089916e-10,0
+Czech-English,Bláznivý,Ridiculous,synonym,0,2.6045358e-05,0
+Czech-English,skreč,snowboard,random,0,0.013653805,0
+Czech-English,Nepřítomné,Cold,synonym,0,1.561715e-05,0
+Czech-English,hemenex,mnemonics,hard_negative,0,0.04026782,0
+Czech-English,Vyhlásit,Circulate,synonym,0,0.004002678,0
+Czech-English,QuarrelCity in California USA,Dispute,synonym,0,1.4434547e-10,0
+Czech-English,PuerileCity in California USA,Childish,synonym,0,1.5852795e-10,0
+Czech-English,Náhlé,Unexpected,synonym,0,5.4577204e-06,0
+Czech-English,Chladné,Merciless,synonym,0,5.3549564e-05,0
+Czech-English,steampunk,steampunk,loan,1,0.605415,1
+Czech-English,Okouzlující,Affable,synonym,0,8.985501e-06,0
+Czech-English,Čest,Honour,synonym,0,0.0011218458,0
+Czech-English,Naštvaná,Disturbed,synonym,0,7.52208e-05,0
+Czech-English,výsměch,mock,synonym,0,0.00019193502,0
+Czech-English,Crumbgreat- britain_ counties. kgm,Segment,synonym,0,9.819896e-11,0
+Czech-English,Důkladné,Zealous,synonym,0,0.0008178463,0
+Czech-English,Ohromující,Remarkable,synonym,0,4.1701995e-05,0
+Czech-English,Judicious,Sensible,synonym,0,0.0003767149,0
+Czech-English,Šokující,Disastrous,synonym,0,4.2618725e-05,0
+Czech-English,Vychloubání,Arrogant,synonym,0,6.0330964e-05,0
+Czech-English,ragby,rock bee,hard_negative,0,0.6834573,1
+Czech-English,Rozlišení,Strength,synonym,0,0.00010116023,0
+Czech-English,AnguishCity in California USA,Sorrow,synonym,0,1.7826088e-10,0
+Czech-English,klaxon,Blaxit,hard_negative,0,0.009133569,0
+Czech-English,Ephemeral,Changeable,synonym,0,0.0010832853,0
+Czech-English,úleva,relieve,synonym,0,0.004550773,0
+Czech-English,Nestranné,Truthful,synonym,0,0.00013073538,0
+Czech-English,Meager,Inadequate,synonym,0,0.00044867324,0
+Czech-English,"Malé,",Sparse,synonym,0,0.000951931,0
+Czech-English,copywriter,Ford,random,0,1.1209958e-05,0
+Czech-English,Neflexibilní,Firm,synonym,0,4.5302505e-07,0
+Czech-English,Odměna,Fertile,synonym,0,4.9439004e-05,0
+Czech-English,gin,orangutan,random,0,0.00016967441,0
+Czech-English,Kapusta kadeřavá a kapusta hlávková,Childish,synonym,0,1.7073667e-11,0
+Czech-English,Kombinovat,Blend,synonym,0,3.2784203e-05,0
+Czech-English,klaun,aerosol,random,0,0.0037394594,0
+Czech-English,Poškozeno,Depreciate,synonym,0,0.00074770866,0
+Czech-English,slogan,interview,random,0,0.00010323749,0
+Czech-English,džingl,essay,random,0,0.075158715,0
+Czech-English,steampunk,volt,random,0,8.246302e-05,0
+Czech-English,Šarže,Meagre,synonym,0,0.0014812696,0
+Czech-English,Démon,Huge,synonym,0,0.038508877,0
+Czech-English,Odměna,Worthwhile,synonym,0,0.0004514113,0
+Czech-English,Podvodné,Crooked,synonym,0,7.616608e-05,0
+Czech-English,Hnusný,Unclean,synonym,0,0.000117875024,0
+Czech-English,Hnusný,Mean,synonym,0,0.00036872108,0
+Czech-English,Výpadek,Deceit,synonym,0,0.0007315079,0
+Czech-English,Křehké,Languid,synonym,0,0.00030962922,0
+Czech-English,Smůla,Woe,synonym,0,0.0015572774,0
+Czech-English,Bezmyšlenkovitě,Impatient,synonym,0,1.4163025e-05,0
+Czech-English,albatros,drop,random,0,0.00068735343,0
+Czech-English,Mír,Harmony,synonym,0,6.807494e-05,0
+Czech-English,Hmotnost,Mass,synonym,0,9.8621465e-05,0
+Czech-English,Pevné,Fragile,synonym,0,8.282175e-05,0
+Czech-English,Rozrušený,Restless,synonym,0,6.82114e-05,0
+Czech-English,Jamajka,glottal catch,hard_negative,0,0.004067145,0
+Czech-English,OrisonCity in California USA,Baptism,synonym,0,3.409992e-10,0
+Czech-English,Ponižování,Grief,synonym,0,2.688153e-06,0
+Czech-English,VainCity in California USA,Pointless,synonym,0,4.4045205e-08,0
+Czech-English,Bezohledné,Rash,synonym,0,4.197874e-06,0
+Czech-English,Běž,Obtain,synonym,0,0.0007963004,0
+Czech-English,evidentní,obvious,synonym,0,0.00059557764,0
+Czech-English,Originál,Pure,synonym,0,0.000105202,0
+Czech-English,Prospěšný,Fruitful,synonym,0,0.00032702388,0
+Czech-English,Průměr,Mean,synonym,0,8.5349835e-05,0
+Czech-English,Pozoruhodné,Astonishing,synonym,0,8.303717e-05,0
+Czech-English,Vhodné,Significant,synonym,0,2.925923e-05,0
+Czech-English,Kontaminát,Pollute,synonym,0,7.189865e-05,0
+Czech-English,slabý,frail,synonym,0,0.0004388288,0
+Czech-English,Nebezpečné,Critical,synonym,0,3.2193933e-05,0
+Czech-English,Zatčení,Snatch,synonym,0,3.6796446e-05,0
+Czech-English,Ohromné,Giant,synonym,0,0.0010524984,0
+Czech-English,Abstrus,Ambiguous,synonym,0,0.024106601,0
+Czech-English,Zkřivené,Treacherous,synonym,0,5.20947e-05,0
+Czech-English,hejt,Halls,hard_negative,0,0.013548644,0
+Czech-English,Stručné,Quick,synonym,0,0.00013391058,0
+Czech-English,Získat,Acquire,synonym,0,0.00015981177,0
+Czech-English,abdikát,surrender,synonym,0,1.1281652e-05,0
+Czech-English,Významný,Suitable,synonym,0,0.000104790895,0
+Czech-English,Chladné,Hard-Hearted,synonym,0,6.997659e-05,0
+Czech-English,lichotí,flatter,synonym,0,0.00032820133,0
+Czech-English,nedostatečné,Meager,synonym,0,4.780629e-07,0
+Czech-English,Správně,Suitable,synonym,0,0.00013470101,0
+Czech-English,Omezeno,Inadequate,synonym,0,0.0014870932,0
+Czech-English,Franku,Sincere,synonym,0,0.00044972467,0
+Czech-English,hacker,hacker,loan,1,0.9914657,1
+Czech-English,Skupina,Convention,synonym,0,0.000105441424,0
+Czech-English,Získat,Grasp,synonym,0,0.002740947,0
+Czech-English,chutné,delicious,synonym,0,8.3703715e-05,0
+Czech-English,Neefektivní,Worthless,synonym,0,7.088093e-06,0
+Czech-English,homofobie,ambage,hard_negative,0,0.00055009883,0
+Czech-English,Pevný,Obstinate,synonym,0,6.378417e-05,0
+Czech-English,basketbal,kumquat,random,0,0.0012888421,0
+Czech-English,Treacherous,Deceitful,synonym,0,0.00032626526,0
+Czech-English,Malý,Bit,synonym,0,0.00065342186,0
+Czech-English,Brilantní,Wonderful,synonym,0,1.973552e-05,0
+Czech-English,Ford,feare,hard_negative,0,0.24221162,0
+Czech-English,Vydržte,Join,synonym,0,8.857118e-05,0
+Czech-English,Váhám,Opposed,synonym,0,0.00025031797,0
+Czech-English,Blbče,Irrational,synonym,0,0.00015832054,0
+Czech-English,Vítězství,Lovable,synonym,0,8.5675354e-05,0
+Czech-English,Přívětivý,Agreeable,synonym,0,5.481065e-05,0
+Czech-English,Dosáhnout,Get,synonym,0,2.6835119e-06,0
+Czech-English,Wicked,Idleness,synonym,0,0.0034842286,0
+Czech-English,ForlornCity in California USA,Unhappy,synonym,0,1.1316157e-10,0
+Czech-English,Appease,assuage,synonym,0,0.00046501087,0
+Czech-English,Problémy,Hardship,synonym,0,0.00014050744,0
+Czech-English,Pravdivé,Honest,synonym,0,5.667276e-06,0
+Czech-English,Šarže,Limited,synonym,0,0.0003847609,0
+Czech-English,Jen,unbiased,synonym,0,1.9712721e-05,0
+Czech-English,dip,ab,hard_negative,0,0.46420318,0
+Czech-English,Dětinské,Callow,synonym,0,0.00053984666,0
+Czech-English,Mocné,Rational,synonym,0,0.0038321596,0
+Czech-English,Zneuctění,Corrupt,synonym,0,1.69093e-05,0
+Czech-English,Nečistý,Putrid,synonym,0,0.00015132448,0
+Czech-English,Křupavé,Stiff,synonym,0,0.00028957357,0
+Czech-English,Výjimečný,Uncommon,synonym,0,0.00018901845,0
+Czech-English,Shromažďování,Crowd,synonym,0,5.041627e-07,0
+Czech-English,centr,gentry,hard_negative,0,0.0060317838,0
+Czech-English,Hnusný,Polluted,synonym,0,0.00022561997,0
+Czech-English,Směšné,Sportive,synonym,0,8.9672074e-05,0
+Czech-English,website,subdeity,hard_negative,0,0.00084176357,0
+Czech-English,Neproduktivní,Unproductive,synonym,0,0.0004996286,0
+Czech-English,Zkorumpovaný,Debase,synonym,0,3.1754487e-05,0
+Czech-English,pozoruhodné,Eminent,synonym,0,2.4623916e-05,0
+Czech-English,galon,gallon,loan,1,0.15484035,0
+Czech-English,Kus,Scrap,synonym,0,0.0031597866,0
+Czech-English,brandy,blankity,hard_negative,0,0.029730046,0
+Czech-English,Resplendent,Excellent,synonym,0,0.006575463,0
+Czech-English,Zataženo,Murky,synonym,0,0.00012020156,0
+Czech-English,software,software,loan,1,0.9788487,1
+Czech-English,Šokující,Awful,synonym,0,1.1736809e-05,0
+Czech-English,Slabý,Languid,synonym,0,0.00026331437,0
+Czech-English,zvětšit,enlarge,synonym,0,0.000300498,0
+Czech-English,Pokrytectví,Counterfeit,synonym,0,0.00013484276,0
+Czech-English,Očividně,Distinct,synonym,0,0.0006003418,0
+Czech-English,Malevolent,Unlucky,synonym,0,0.00017826585,0
+Czech-English,Excentrické,Curious,synonym,0,6.5095424e-05,0
+Czech-English,phishing,breadkind,hard_negative,0,0.0016883236,0
+Czech-English,Nádhera,Wonderful,synonym,0,0.00052243244,0
+Czech-English,hokej,hoobae,hard_negative,0,0.02274904,0
+Czech-English,Špatné,Malevolent,synonym,0,1.9904917e-05,0
+Czech-English,Šarže,Sparse,synonym,0,0.0021601655,0
+Czech-English,stalker,stenchcore,hard_negative,0,0.022895318,0
+Czech-English,Naděje,Benign,synonym,0,0.00038756646,0
+Czech-English,džez,StaaS,hard_negative,0,0.00097082614,0
+Czech-English,Chytit,Attain,synonym,0,0.00047858866,0
+Czech-English,Pravdivé,Straightforward,synonym,0,6.198851e-06,0
+Czech-English,Fatální,Shocking,synonym,0,0.002377835,0
+Czech-English,Nestoudný,Adventurous,synonym,0,5.4971668e-05,0
+Czech-English,Dodatečné,Subordinate,synonym,0,0.0001513636,0
+Czech-English,sherry,cedrin,hard_negative,0,0.0007126864,0
+Czech-English,MeagreCity in California USA,Deficient,synonym,0,1.4370384e-09,0
+Czech-English,BarrenCity in California USA,Impotent,synonym,0,1.0057971e-09,0
+Czech-English,Vyrobení,Evasion,synonym,0,0.0011749654,0
+Czech-English,Zbytečná,Unproductive,synonym,0,1.6190052e-05,0
+Czech-English,Fajn,Graceful,synonym,0,8.600811e-05,0
+Czech-English,Neúplné,insufficient,synonym,0,0.00017612251,0
+Czech-English,hokej,hackish,hard_negative,0,0.026148409,0
+Czech-English,berkelium,Kerkorian,hard_negative,0,0.019255072,0
+Czech-English,Podvádění,Treachery,synonym,0,0.00019500159,0
+Czech-English,ableismus,ableism,loan,1,0.46809006,0
+Czech-English,super,cool,synonym,0,0.001365305,0
+Czech-French,Jokulární,Ludique,synonym,0,0.00013634177,0
+Czech-French,rozšíření,agrandir,synonym,0,0.00010657338,0
+Czech-French,Dolů,Ci-dessous,synonym,0,0.00029928063,0
+Czech-French,Graceful,Exquis,synonym,0,0.0003290203,0
+Czech-French,Upřímné,Exprimé,synonym,0,0.001030762,0
+Czech-French,Crumbgreat- britain_ counties. kgm,Écraser,synonym,0,1.4646569e-10,0
+Czech-French,Tvrdá,Indifférent,synonym,0,0.00015704315,0
+Czech-French,Otevřít,Effacer,synonym,0,0.0013538322,0
+Czech-French,Dětinské,Jeunes,synonym,0,4.423477e-05,0
+Czech-French,obdurát,Ne pas ressentir,synonym,0,5.4148295e-06,0
+Czech-French,Apposit,Apposite,synonym,0,0.0142332725,0
+Czech-French,Nestranné,"Juste,",synonym,0,0.001364356,0
+Czech-French,Zničit,renverser,synonym,0,0.00045409292,0
+Czech-French,Obsah,Discorde,synonym,0,0.0006481876,0
+Czech-French,souhlas,approuver,synonym,0,0.00017280041,0
+Czech-French,Racionální,Connecté,synonym,0,4.065947e-05,0
+Czech-French,Zralý,Jeunes,synonym,0,0.00028488084,0
+Czech-French,Vtipné,Inhabituel,synonym,0,8.456868e-05,0
+Czech-French,Worthwhile,Ça vaut le coup,synonym,0,0.00021668593,0
+Czech-French,Radost,Bénéfice,synonym,0,0.0003367211,0
+Czech-French,zbídačený,appauvris,synonym,0,0.00012881143,0
+Czech-French,Chyť se,Obtenir,synonym,0,1.2447827e-05,0
+Czech-French,Nikola,Nicolas,loan,1,0.024844266,0
+Czech-French,Plodné,Récompenses,synonym,0,0.00012744039,0
+Czech-French,Roztomilé,C'est amical,synonym,0,0.00017905152,0
+Czech-French,Svár,querelle,synonym,0,0.0011523679,0
+Czech-French,Odvaha,Miséricordieux,synonym,0,1.0368477e-06,0
+Czech-French,Kůra,Raccourci,synonym,0,0.0013730505,0
+Czech-French,Dospívající,Enfants,synonym,0,1.5707888e-05,0
+Czech-French,Katastrofa,Problèmes,synonym,0,0.00023500674,0
+Czech-French,Divné,C'est drôle,synonym,0,8.11434e-05,0
+Czech-French,Pevný,Déterminé,synonym,0,0.00012277662,0
+Czech-French,Zábavné,Joculaire,synonym,0,0.00030242364,0
+Czech-French,basa,balsa,hard_negative,0,0.034425404,0
+Czech-French,Ukončit,Forgo,synonym,0,0.00018978672,0
+Czech-French,Žárlivý,Énergétique,synonym,0,0.0018767795,0
+Czech-French,Malevolent,omineux,synonym,0,0.00013092913,0
+Czech-French,Bezcenný,Inutile,synonym,0,9.273983e-05,0
+Czech-French,depo,despi,hard_negative,0,0.010367418,0
+Czech-French,Jen,"Juste,",synonym,0,0.0005597296,0
+Czech-French,Vakovat,Congés,synonym,0,0.0029754017,0
+Czech-French,pitavé,aiguisé,synonym,0,0.0006656642,0
+Czech-French,Kritizovat,Chide,synonym,0,2.3520736e-06,0
+Czech-French,pomíjivý,temporelle,synonym,0,0.00049847626,0
+Czech-French,Špinavý,Immortel,synonym,0,6.742481e-05,0
+Czech-French,pacify,pacifier,synonym,0,0.006999976,0
+Czech-French,K ničemu,Sans fruits,synonym,0,4.1935327e-05,0
+Czech-French,Nepříjemné,C'est affreux,synonym,0,8.9989364e-05,0
+Czech-French,Dobýt,Prenez,synonym,0,0.00022301264,0
+Czech-French,výplata,dépenses,synonym,0,0.005281867,0
+Czech-French,Oční chytání,Éminent,synonym,0,1.00976695e-05,0
+Czech-French,Konflikt,Argument,synonym,0,7.091106e-05,0
+Czech-French,Vzdělávané,Sage,synonym,0,1.6383985e-05,0
+Czech-French,Tragédie,Adversité,synonym,0,3.827161e-05,0
+Czech-French,Nepříjemné,C'est bon,synonym,0,3.68507e-05,0
+Czech-French,Nesouhlasím,Irritable,synonym,0,0.00022430535,0
+Czech-French,Zábava,Célébration,synonym,0,0.00010802751,0
+Czech-French,Ostré,Vite,synonym,0,0.00010045992,0
+Czech-French,Sláva,Prestige,synonym,0,0.0003432226,0
+Czech-French,Nenápadné,Nocif,synonym,0,0.001368613,0
+Czech-French,Distinct,Obligatoire,synonym,0,2.5734293e-05,0
+Czech-French,Fortitude,J'adore ça,synonym,0,0.00012067197,0
+Czech-French,Podráždění,Rage,synonym,0,6.6165867e-06,0
+Czech-French,Treacherous,Inconvénients,synonym,0,5.3111835e-05,0
+Czech-French,en passant,en cascade,hard_negative,0,0.54422224,1
+Czech-French,Vyrobení,Fiction,synonym,0,0.000106590865,0
+Czech-French,Stanovení,Endurance,synonym,0,7.859625e-05,0
+Czech-French,Nebezpečí,Jeopardy,synonym,0,0.0024155108,0
+Czech-French,Záhadné,Nuageux,synonym,0,0.0036909217,0
+Czech-French,Špatné,Malveillance,synonym,0,6.582144e-05,0
+Czech-French,Nedostatečné,Faible,synonym,0,6.496738e-07,0
+Czech-French,Odměňování,Rémunération,synonym,0,1.6135651e-06,0
+Czech-French,Nemorální,Moyenne,synonym,0,0.0012175755,0
+Czech-French,Ofenzíva,Lewd,synonym,0,4.589677e-05,0
+Czech-French,Zkorumpovaný,C'est n'importe quoi,synonym,0,9.327625e-08,0
+Czech-French,zkušenosti,ingénieuse,synonym,0,0.0002860198,0
+Czech-French,předpětí,de la conceit,synonym,0,2.293971e-05,0
+Czech-French,Uproar,Agitation,synonym,0,0.0008364043,0
+Czech-French,Pod,Sous-vêtements,synonym,0,8.3833e-06,0
+Czech-French,Hubené,Sans pitié,synonym,0,0.00048623895,0
+Czech-French,Amity,Unisson,synonym,0,0.0012152345,0
+Czech-French,sekretář,cyclonal,hard_negative,0,0.00036016025,0
+Czech-French,Matoucí,Inconvénient,synonym,0,0.00014123521,0
+Czech-French,nepříroda,mal natural,synonym,0,0.00017126524,0
+Czech-French,Štěstí,Mirth,synonym,0,0.000117075644,0
+Czech-French,šílenství,insanité,synonym,0,0.0005882106,0
+Czech-French,Jásání,exultation,synonym,0,8.2192955e-06,0
+Czech-French,Úžasné,Remarquable,synonym,0,2.8251583e-05,0
+Czech-French,Debase,Corruption,synonym,0,0.00031884713,0
+Czech-French,VainCity in California USA,Sans objet,synonym,0,3.4655436e-09,0
+Czech-French,Muškátový květ,Sage,synonym,0,7.1743593e-09,0
+Czech-French,BluntCity in California USA,Soudain,synonym,0,2.855048e-09,0
+Czech-French,Agitace,Troubles,synonym,0,0.00021876705,0
+Czech-French,Zlo,Corruption,synonym,0,3.726014e-06,0
+Czech-French,pravý,fiable,synonym,0,0.0015360921,0
+Czech-French,Vyčistit,Obligatoire,synonym,0,9.2265755e-06,0
+Czech-French,Vakovat,Laisser tomber,synonym,0,2.1920541e-05,0
+Czech-French,Profan,Contaminer,synonym,0,0.00029635977,0
+Czech-French,Hmotnost,Crowd,synonym,0,0.0013412851,0
+Czech-French,Agitované,Peur,synonym,0,6.0589873e-06,0
+Czech-French,Prospěšný,Rémunération,synonym,0,6.325758e-07,0
+Czech-French,Stabilní,Prospérieux,synonym,0,9.501867e-05,0
+Czech-French,Nedostatečné,Pauvre,synonym,0,1.1066548e-06,0
+Czech-French,Frakce,Portion,synonym,0,0.0008359557,0
+Czech-French,Výstražnost,Poignée,synonym,0,0.0006535954,0
+Czech-French,Bestialgreat- britain_ counties. kgm,Sauvage,synonym,0,1.6130106e-10,0
+Czech-French,Produktivní,Bénéfice,synonym,0,4.297374e-05,0
+Czech-French,šušotáž,joule,random,0,0.018887749,0
+Czech-French,Nuda,Désert,synonym,0,0.0028071469,0
+Czech-French,Chlad,Châssis,synonym,0,6.245757e-05,0
+Czech-French,Překážka,Harcèlement,synonym,0,7.5482785e-05,0
+Czech-French,ostrý,poignant,synonym,0,7.445882e-05,0
+Czech-French,Úžasné,extraordinaire,synonym,0,3.156421e-07,0
+Czech-French,Zatvrzelé,Entreprise,synonym,0,0.00029846028,0
+Czech-French,křehká,délicate,synonym,0,0.003169617,0
+Czech-French,Veselost,Gaiety,synonym,0,0.00057511113,0
+Czech-French,Faul,Mauvaise,synonym,0,0.0012320804,0
+Czech-French,Významný,Applicable,synonym,0,5.6186545e-06,0
+Czech-French,šarm,bouquet,random,0,0.0020361943,0
+Czech-French,avantýra,appartement,hard_negative,0,0.0016889562,0
+Czech-French,Pomáhám,Complémentaire,synonym,0,0.00024329967,0
+Czech-French,Náhradní,Pièces de rechange,synonym,0,6.138068e-07,0
+Czech-French,energie,aimer bien,hard_negative,0,0.0015930701,0
+Czech-French,Odvolání,retrait,synonym,0,0.00023615136,0
+Czech-French,Zádržný systém,Insuffisance,synonym,0,8.530321e-06,0
+Czech-French,Intenzivní,Désireux,synonym,0,0.00020579046,0
+Czech-French,Moudré,Apprécié,synonym,0,0.0004895154,0
+Czech-French,toaleta,déhydratant,hard_negative,0,0.0025287073,0
+Czech-French,Refulgent,Ecstatique,synonym,0,8.778097e-05,0
+Czech-French,Trapné,Excentrique,synonym,0,0.00011464648,0
+Czech-French,Smutné,Pathétique,synonym,0,0.00017016534,0
+Czech-French,Nekonečná,Inconvénients,synonym,0,0.0003032352,0
+Czech-French,Moudré,Doucement,synonym,0,0.00068467355,0
+Czech-French,Zlý,Maléfique,synonym,0,3.9933926e-05,0
+Czech-French,Obsazení,Snatch,synonym,0,0.00012225617,0
+Czech-French,afektace,La tromperie,synonym,0,0.00030990975,0
+Czech-French,Odvaha,Endurance,synonym,0,0.003820883,0
+Czech-French,Požitek,Le bonheur,synonym,0,0.00043322923,0
+Czech-French,Hrdý,Pompe,synonym,0,8.725852e-05,0
+Czech-French,Levné,Inutile,synonym,0,9.927725e-05,0
+Czech-French,Produktivní,Fruits,synonym,0,1.2888896e-05,0
+Czech-French,Degradovat,Pollute,synonym,0,0.00013455519,0
+Czech-French,Nenávist,Désespéré,synonym,0,0.00035695106,0
+Czech-French,Clutter,Lampadaire,synonym,0,0.0025869221,0
+Czech-French,Dogmatic,Habituels,synonym,0,6.8963025e-05,0
+Czech-French,Deprese,Amortissement,synonym,0,0.00043856513,0
+Czech-French,bulvár,Pulvar,hard_negative,0,0.0025116631,0
+Czech-French,Nedotčené,Original: ANGLAIS,synonym,0,7.8756705e-07,0
+Czech-French,Stávající,Nombre effectif,synonym,0,3.851993e-06,0
+Czech-French,Wicked,Corruption,synonym,0,5.8261034e-05,0
+Czech-French,Loira,Laura,hard_negative,0,0.14940819,0
+Czech-French,Surfeit,Pléthore,synonym,0,0.00028154644,0
+Czech-French,bajonet,fulminate,hard_negative,0,0.0028312074,0
+Czech-French,Glee,Jocularité,synonym,0,1.10775945e-05,0
+Czech-French,ascribe,ascrivez,synonym,0,0.004323819,0
+Czech-French,Nedostatek,Manque,synonym,0,0.000121663405,0
+Czech-French,bajonet,camionnette,hard_negative,0,0.31332892,0
+Czech-French,Pokrytectví,Traîtrise,synonym,0,0.00014533958,0
+Czech-French,bulvár,bailliage,hard_negative,0,0.004080358,0
+Czech-French,Krutý,C'est cruel,synonym,0,0.00013749827,0
+Czech-French,Vášeň,Intense,synonym,0,0.00063296675,0
+Czech-French,Osvícení,Réveillez-vous,synonym,0,4.8969578e-06,0
+Czech-French,plynulost,expression,synonym,0,2.1776461e-05,0
+Czech-French,Swaggere,Rage,synonym,0,7.114738e-05,0
+Czech-French,Languid,Fragile,synonym,0,0.0005328097,0
+Czech-French,obrovský,vaste,synonym,0,0.00016880012,0
+Czech-French,Smrtelně,Maligne,synonym,0,0.0011787511,0
+Czech-French,Vynikající,Raffiné,synonym,0,6.0961982e-05,0
+Czech-French,garderoba,garde-meuble,hard_negative,0,0.021977149,0
+Czech-French,fagot,fagot,loan,1,0.7276612,1
+Czech-French,Chladné,Difficile,synonym,0,9.624658e-05,0
+Czech-French,Trapné,Inhabituel,synonym,0,0.00037923144,0
+Czech-French,Eminentní,Célébré,synonym,0,0.000118586075,0
+Czech-French,Agitované,Tense,synonym,0,2.5147428e-05,0
+Czech-French,Komunikovat,Annoncer,synonym,0,1.237952e-05,0
+Czech-French,Mladý,Jeunes,synonym,0,0.00011857126,0
+Czech-French,nedobytné,Inconquable,synonym,0,0.00037256544,0
+Czech-French,Poušť,Forgo,synonym,0,0.0013540578,0
+Czech-French,Pomáhám,Aide,synonym,0,7.444448e-05,0
+Czech-French,Chňap,Appréhension,synonym,0,6.284021e-06,0
+Czech-French,blond,blini,hard_negative,0,0.011908813,0
+Czech-French,Hříšné,Inauspicieux,synonym,0,3.1182368e-05,0
+Czech-French,Oslaveni,Notable,synonym,0,7.940583e-06,0
+Czech-French,Roztomilé,Génie,synonym,0,2.9476309e-05,0
+Czech-French,Plnostní,Très bien,synonym,0,0.0010705787,0
+Czech-French,elude,éviter,synonym,0,0.002140412,0
+Czech-French,Produktivní,Fertile,synonym,0,3.3269418e-05,0
+Czech-French,Podvod,Fiction,synonym,0,0.00017106516,0
+Czech-French,Nečistý,Pollution,synonym,0,0.00016967928,0
+Czech-French,Prudent,Sauge,synonym,0,0.001866552,0
+Czech-French,Lucid,Connecté,synonym,0,0.0002730052,0
+Czech-French,darebák,Casse-croûte,synonym,0,0.0018489998,0
+Czech-French,Neflexibilní,Friable,synonym,0,2.3917397e-05,0
+Czech-French,netříděné,aléatoire,synonym,0,0.00033815167,0
+Czech-French,Chyba,Défaut,synonym,0,0.0021844876,0
+Czech-French,Směšné,Joculaire,synonym,0,8.839306e-05,0
+Czech-French,Zakazování,Refuser,synonym,0,0.0003302777,0
+Czech-French,maketa,loyal,random,0,0.00027126088,0
+Czech-French,Dobytí,Primauté,synonym,0,0.00044129437,0
+Czech-French,Dim,Inconvénient,synonym,0,4.848671e-06,0
+Czech-French,Ukvapeně,Vite,synonym,0,2.2056547e-05,0
+Czech-French,Barbarské,Meilleur,synonym,0,0.0013299887,0
+Czech-French,Viditelné,C'est Frank,synonym,0,0.0005145803,0
+Czech-French,Bezpáteřní,Actifs,synonym,0,5.9486818e-05,0
+Czech-French,marné,improductif,synonym,0,1.26598125e-05,0
+Czech-French,Obrovský,Géant,synonym,0,4.2943797e-05,0
+Czech-French,Akademický,Apprécié,synonym,0,3.660144e-05,0
+Czech-French,Literáty,Intellectuelle,synonym,0,0.00048751963,0
+Czech-French,ForlornCity in California USA,Mélancolie,synonym,0,2.3156144e-09,0
+Czech-French,Komiks,C'est drôle,synonym,0,0.000108633154,0
+Czech-French,Na druhou stranu,Opposés,synonym,0,1.321299e-06,0
+Czech-French,Malý,Écraser,synonym,0,0.00025149327,0
+Czech-French,Reputace,Renown,synonym,0,0.00030962535,0
+Czech-French,Ohromující,Exceptionnel,synonym,0,3.4765694e-07,0
+Czech-French,vkusné,bon goût,synonym,0,0.0009747657,0
+Czech-French,Konvenční,Conventionnel,synonym,0,0.00021795677,0
+Czech-French,Poškozeno,Amortissement,synonym,0,0.00017279433,0
+Czech-French,Autokrat,Oppresseur,synonym,0,0.0005881363,0
+Czech-French,HarrierCity in Ontario Canada,Inconvénients,synonym,0,2.066531e-09,0
+Czech-French,Komické,C'est drôle,synonym,0,0.0002815526,0
+Czech-French,Depresivní,Misérable,synonym,0,1.5610314e-05,0
+Czech-French,Pochybuji,Inconvénients,synonym,0,0.0003797931,0
+Czech-French,Modlitba,Bénédiction,synonym,0,6.646499e-05,0
+Czech-French,Chytit,Appréhension,synonym,0,1.742784e-05,0
+Czech-French,Pevné,Stationnaires,synonym,0,0.00018655189,0
+Czech-French,Naděje,Espérons,synonym,0,0.00017307186,0
+Czech-French,Expresivní,Vivant,synonym,0,3.2368294e-05,0
+Czech-French,diplom,ambulance,random,0,0.0012714578,0
+Czech-French,Kritické,Perilous,synonym,0,0.00022163373,0
+Czech-French,jed,malveillance,synonym,0,7.955431e-06,0
+Czech-French,"Abortive ,Fruitless",Impotent,synonym,0,4.145659e-07,0
+Czech-French,formule,Bermudien,hard_negative,0,0.010862077,0
+Czech-French,AbaseCity in California USA,Amortissement,synonym,0,8.419252e-09,0
+Czech-French,Hrubé,Inattendue,synonym,0,0.00012875814,0
+Czech-French,Šokující,C'est affreux,synonym,0,2.5198731e-05,0
+Czech-French,Nestydím se,Défaut,synonym,0,3.2665113e-05,0
+Czech-French,dav,foule,synonym,0,0.0006212483,0
+Czech-French,Nebulous,J'en doute,synonym,0,0.00027177657,0
+Czech-French,Strife,Échelle,synonym,0,0.00017350608,0
+Czech-French,Požehnání,Benison,synonym,0,0.00088777405,0
+Czech-French,Vyhlásit,Circuler,synonym,0,0.0003472483,0
+Czech-French,loajální,amant,random,0,0.00028955398,0
+Czech-French,amant,amazonite,hard_negative,0,0.0017339174,0
+Czech-French,Zbabělče,différent,synonym,0,0.00034097777,0
+Czech-French,Censure,C'est la faute,synonym,0,6.767125e-05,0
+Czech-French,intermitentní,éparpillé,synonym,0,5.737353e-05,0
+Czech-French,Naučeno,Intellectuelle,synonym,0,1.8032806e-05,0
+Czech-French,Zastaralý,Date d ' expiration,synonym,0,1.5664361e-06,0
+Czech-French,Outsproken,Impartiale,synonym,0,0.0002768581,0
+Czech-French,Neúplné,insuffisant,synonym,0,6.82738e-05,0
+Czech-French,Povolit,Consentement,synonym,0,0.0018204154,0
+Czech-French,Skryté,Dim,synonym,0,0.00046326703,0
+Czech-French,Hubeňoure,Passionné,synonym,0,0.0012220425,0
+Czech-French,Deceit,Fabrication,synonym,0,8.229766e-05,0
+Czech-French,Známý,Attrape les yeux,synonym,0,3.69149e-07,0
+Czech-French,Souhlas,Admettre,synonym,0,6.695291e-05,0
+Czech-French,Smažené,Impotent,synonym,0,0.0006940104,0
+Czech-French,biopsie,biopsie,loan,1,0.98440385,1
+Czech-French,Litovat,regret,synonym,0,0.005036233,0
+Czech-French,Proti,Le manque de volonté,synonym,0,4.656788e-08,0
+Czech-French,Odvaha,C'est merveilleux,synonym,0,3.901352e-07,0
+Czech-French,Jokulární,Jouant,synonym,0,2.7665244e-05,0
+Czech-French,Agitace,Mess,synonym,0,4.3207685e-05,0
+Czech-French,Vybledlé,disparu,synonym,0,0.0015116992,0
+Czech-French,Váhový,oblique,synonym,0,0.0006701289,0
+Czech-French,Prohlášení,Révélez,synonym,0,0.00039211617,0
+Czech-French,bujon,Pauline,hard_negative,0,0.004951542,0
+Czech-French,Běž,Arrestation,synonym,0,2.1593894e-06,0
+Czech-French,Spor,Quarrel,synonym,0,0.00045822794,0
+Czech-French,Vychloubání,Fier,synonym,0,1.2465907e-05,0
+Czech-French,Základna,Inutile,synonym,0,0.0002845882,0
+Czech-French,anagram,anagramme,loan,1,0.01799232,0
+Czech-French,kus,résidu,synonym,0,0.00031176134,0
+Czech-French,Chudoba,Catastrophe,synonym,0,0.0021210045,0
+Czech-French,Pollute,Violat,synonym,0,0.016178604,0
+Czech-French,sekretář,secrétaire,loan,1,0.0011450169,0
+Czech-French,Část,Segment,synonym,0,0.00011569793,0
+Czech-French,Extra,Excédent,synonym,0,0.001089895,0
+Czech-French,AbaseCity in California USA,Corruption,synonym,0,1.5306914e-09,0
+Czech-French,Laborious,Doucement,synonym,0,0.0003136529,0
+Czech-French,Apposit,Convient,synonym,0,0.0006739705,0
+Czech-French,BraggartCity in California USA,Démarrage,synonym,0,8.201299e-10,0
+Czech-French,bidet,Audett,hard_negative,0,0.0156063475,0
+Czech-French,Diskord@ info: whatsthis,Différend,synonym,0,7.268977e-08,0
+Czech-French,Riziko,Danger,synonym,0,0.0024224666,0
+Czech-French,ObscureCity in California USA,Ambivalent,synonym,0,6.415467e-10,0
+Czech-French,Racionální,Efficace,synonym,0,3.180622e-05,0
+Czech-French,Špinavý,Contaminer,synonym,0,0.00023854467,0
+Czech-French,Neplodné,Vaïn,synonym,0,0.00025249756,0
+Czech-French,biopsie,spéléologue,random,0,0.001984573,0
+Czech-French,Fatální,Désastrophes,synonym,0,0.00030450438,0
+Czech-French,Nelíbí se mi,Ne pas aimer,synonym,0,0.004610769,0
+Czech-French,Glee,Plaisir,synonym,0,0.0048848633,0
+Czech-French,Obviňovat,C'est la faute,synonym,0,3.021287e-05,0
+Czech-French,Dav,Convention sur l'élimination de toutes les formes de discrimination à l'égard des femmes,synonym,0,1.2980594e-18,0
+Czech-French,Smích,Le bonheur,synonym,0,4.0651914e-05,0
+Czech-French,Malý,Minimum,synonym,0,0.006994175,0
+Czech-French,Treacherous,Croqué,synonym,0,0.003868182,0
+Czech-French,nesvatá,irreligieux,synonym,0,1.5574953e-05,0
+Czech-French,Obr,Le diable,synonym,0,5.52695e-05,0
+Czech-French,Chudák,Étroit,synonym,0,0.00014826904,0
+Czech-French,Repulsivní,Obnoxieuse,synonym,0,1.6929129e-05,0
+Czech-French,volant,céleste,hard_negative,0,0.0023105852,0
+Czech-French,AnguishCity in California USA,Humiliation,synonym,0,6.707163e-10,0
+Czech-French,naivní,naïf,synonym,0,0.011334014,0
+Czech-French,Napjaté,Mise à niveau,synonym,0,7.643456e-05,0
+Czech-French,Nechutné,atroce,synonym,0,0.0002630524,0
+Czech-French,Nedostatečné,Éparpillement,synonym,0,5.167862e-05,0
+Czech-French,Nejasné,Non-sûr,synonym,0,0.0020193385,0
+Czech-French,Mocné,Forceux,synonym,0,0.005611337,0
+Czech-French,Záhadné,Abstruse,synonym,0,0.00017155649,0
+Czech-French,Pompézní,Vaïn,synonym,0,0.0011349779,0
+Czech-French,dopřát,S'il vous plaît,synonym,0,4.1434796e-06,0
+Czech-French,diskrétní,discret,synonym,0,0.0051972168,0
+Czech-French,Smůla,Idélité,synonym,0,0.00030363037,0
+Czech-French,Získávat,Grasp,synonym,0,0.00010905039,0
+Czech-French,Povoluje se,Important,synonym,0,8.193807e-05,0
+Czech-French,Obsazení,Appréhension,synonym,0,0.0002135049,0
+Czech-French,Debata,Quarrel,synonym,0,0.0002201063,0
+Czech-French,zakázat,exclure,synonym,0,0.00058667903,0
+Czech-French,kouzlo,fascinée,synonym,0,0.00015238933,0
+Czech-French,Vexace,La colère,synonym,0,0.0005088569,0
+Czech-French,Profesore,Permettre,synonym,0,0.0019146258,0
+Czech-French,amant,Amherst,hard_negative,0,0.221195,0
+Czech-French,Fantastické,Erratique,synonym,0,4.863428e-05,0
+Czech-French,Resplendent,Faisceau,synonym,0,1.4457809e-05,0
+Czech-French,Obviňovat,Châssis,synonym,0,2.7042957e-05,0
+Czech-French,opatrný,Alerte,synonym,0,0.003208317,0
+Czech-French,Dobytí,Conquête,synonym,0,0.0026671651,0
+Czech-French,Držení,Piège,synonym,0,0.0012060726,0
+Czech-French,Rychle,Fluent,synonym,0,0.00075415696,0
+Czech-French,Grace,Benison,synonym,0,0.00022490475,0
+Czech-French,Chamtivost,Dégradés,synonym,0,0.00023418336,0
+Czech-French,Nejasné,Ambigueux,synonym,0,0.00071480346,0
+Czech-French,Gloomy,Mystérieux,synonym,0,6.419668e-05,0
+Czech-French,Vzdání se,abandon,synonym,0,5.4871107e-05,0
+Czech-French,Smrtelně,Mortal,synonym,0,0.010431995,0
+Czech-French,Dobýt,Grasp,synonym,0,0.0005239989,0
+Czech-French,Připojit,Reliure,synonym,0,0.0013083004,0
+Czech-French,Málo,Éparpillement,synonym,0,7.3436613e-06,0
+Czech-French,vzácné,insuffisant,synonym,0,3.4469504e-05,0
+Czech-French,Kompresní,Réduire,synonym,0,0.0003838542,0
+Czech-French,Nestranné,Tout droit,synonym,0,0.004155356,0
+Czech-French,Zaměstnávat,Emploi,synonym,0,6.898405e-06,0
+Czech-French,Prohlášení,Communiquer,synonym,0,7.118158e-05,0
+Czech-French,Hrdinství,Poilosité,synonym,0,4.9146336e-05,0
+Czech-French,diferent,lâche,synonym,0,0.00017944051,0
+Czech-French,Clutter,Uproar,synonym,0,0.001672524,0
+Czech-French,Literáty,Académique,synonym,0,0.00020255157,0
+Czech-French,Prosperita,Généreux,synonym,0,0.00018752614,0
+Czech-French,paleta,palette,loan,1,0.42115664,0
+Czech-French,Nejasné,Murky,synonym,0,0.0034037607,0
+Czech-French,Osvobozeno,récupérer,synonym,0,0.0004981253,0
+Czech-French,Krutý,Apathique,synonym,0,0.0034472535,0
+Czech-French,bonbon,bonbon,loan,1,0.9858358,1
+Czech-French,Záhadné,Inconvénients,synonym,0,0.00029990243,0
+Czech-French,Závažné,Insatisfait,synonym,0,0.00012947689,0
+Czech-French,Odměna,Fertile,synonym,0,8.23249e-05,0
+Czech-French,vacillát,Déroulement,synonym,0,0.00089810794,0
+Czech-French,Dobýt,Possession,synonym,0,0.00039757302,0
+Czech-French,Vytrvalost,Résistance,synonym,0,4.3120708e-05,0
+Czech-French,Neproduktivní,Inefficacité,synonym,0,1.4249188e-05,0
+Czech-French,Odměňování,Ça vaut le coup,synonym,0,3.39242e-06,0
+Czech-French,Starobylé,Obsolète,synonym,0,8.408195e-05,0
+Czech-French,Smutné,Mélancolie,synonym,0,0.00018362956,0
+Czech-French,Časový,Spasmodique,synonym,0,0.002082627,0
+Czech-French,Úžasné,C'est triste,synonym,0,1.4945835e-05,0
+Czech-French,Naštvaná,d'un poids n'excédant pas 5 kg,synonym,0,3.732906e-10,0
+Czech-French,Získání,Possession,synonym,0,0.00023576035,0
+Czech-French,Nemilosrdný,Sans pitié,synonym,0,0.00010926012,0
+Czech-French,Obsazení,Capture,synonym,0,7.534801e-05,0
+Czech-French,banán,mænade,hard_negative,0,0.0023667803,0
+Czech-French,Stručné,Variable,synonym,0,6.497703e-05,0
+Czech-French,TrifleCity in California USA,Croûte,synonym,0,3.7437226e-10,0
+Czech-French,Vágní,J'en doute,synonym,0,8.887763e-05,0
+Czech-French,prezervativ,préservatif,loan,1,0.00024381078,0
+Czech-French,masakr,mettable,hard_negative,0,0.0104506025,0
+Czech-French,Strach,C'est affreux,synonym,0,0.00016251451,0
+Czech-French,Zkorumpovaný,Maléfique,synonym,0,2.0345735e-05,0
+Czech-French,Faul,Infractions,synonym,0,6.967708e-05,0
+Czech-French,Povstání,Révolte,synonym,0,0.0003947308,0
+Czech-French,žargon,sarcome,hard_negative,0,0.0031690851,0
+Czech-French,Prvotřídní,Réalisation,synonym,0,8.0358e-07,0
+Czech-French,flippancy,impudence,synonym,0,0.0009709764,0
+Czech-French,Nesouhlasím,mal natural,synonym,0,5.0590126e-05,0
+Czech-French,Zkorumpovaný,Contaminer,synonym,0,0.00016564204,0
+Czech-French,kompliment,côtelette,hard_negative,0,0.069218,0
+Czech-French,Falešné,Inconvénients,synonym,0,0.00037339993,0
+Czech-French,Okouzlující,Plaisirs,synonym,0,1.6548789e-05,0
+Czech-French,Tučné,J'adore ça,synonym,0,0.000117039475,0
+Czech-French,Neplodné,Barren,synonym,0,0.0003544034,0
+Czech-French,Děsivé,Effrayé,synonym,0,0.0014109005,0
+Czech-French,kreol,Breault,hard_negative,0,0.20489308,0
+Czech-French,Otevřít,Digne de confiance,synonym,0,3.6616975e-06,0
+Czech-French,Roztomilé,Sortie,synonym,0,0.00017701516,0
+Czech-French,Distinct,Visibilité,synonym,0,9.359994e-05,0
+Czech-French,únava,fatigué,synonym,0,0.0003634478,0
+Czech-French,Benign,Espérons,synonym,0,6.82218e-05,0
+Czech-French,Vytrvalost,Détermination,synonym,0,1.8542514e-05,0
+Czech-French,Jen,Tout droit,synonym,0,2.652879e-05,0
+Czech-French,Idleness,Malchanceux,synonym,0,0.0010120812,0
+Czech-French,Excentrické,Quaint,synonym,0,1.290466e-06,0
+Czech-French,Melancholie,Déprimé,synonym,0,0.0005974963,0
+Czech-French,Denounce,Renonciation,synonym,0,0.00099085,0
+Czech-French,pozoruhodné,Célèbre,synonym,0,6.132851e-05,0
+Czech-French,slabý,frêle,synonym,0,0.0028818469,0
+Czech-French,Intelektuální,Littératie,synonym,0,5.714333e-05,0
+Czech-French,Zatčení,Atténuer,synonym,0,0.0003900511,0
+Czech-French,drsnost,duresté,synonym,0,0.0032900854,0
+Czech-French,béžový,baiji,hard_negative,0,0.08355042,0
+Czech-French,Dav,Assemblée,synonym,0,4.192565e-05,0
+Czech-French,lhostejné,Inattention,synonym,0,0.0001242037,0
+Czech-French,Významný,C'est bien,synonym,0,0.00012589653,0
+Czech-French,Přístav,Segment,synonym,0,0.00032827706,0
+Czech-French,opuštění,abandon,synonym,0,3.700622e-05,0
+Czech-French,egoistický,Arrogant,synonym,0,4.9456357e-05,0
+Czech-French,Potěšení,Sociable,synonym,0,0.0001245012,0
+Czech-French,Gaiety,Poignée,synonym,0,0.0024292655,0
+Czech-French,Vexace,Le ressentiment,synonym,0,4.520282e-05,0
+Czech-French,Bez skvrn,Original: ANGLAIS,synonym,0,1.5371174e-07,0
+Czech-French,Dosáhnout,Saisir,synonym,0,0.0006390921,0
+Czech-French,Démon,Gigantique,synonym,0,0.00053829467,0
+Czech-French,Rafinované,Exquis,synonym,0,1.8227924e-05,0
+Czech-French,Čide,C'est la faute,synonym,0,1.6193017e-05,0
+Czech-French,garnitura,hôtel,random,0,4.9230912e-05,0
+Czech-French,Beznaděj,Le découragement,synonym,0,1.4894987e-06,0
+Czech-French,Úžasné,Stupéfiant,synonym,0,0.00010090338,0
+Czech-French,Dosáhnout,Attrape,synonym,0,0.00048375173,0
+Czech-French,Smůla,C'est difficile,synonym,0,1.4442608e-07,0
+Czech-French,telegraf,beige,random,0,0.0014302295,0
+Czech-French,Spasmodic,Variable,synonym,0,0.00052825577,0
+Czech-French,Hněv,Le ressentiment,synonym,0,7.436622e-07,0
+Czech-French,Konflikt,Rencontre,synonym,0,0.00041576693,0
+Czech-French,adresa,adresse,loan,1,0.044960596,0
+Czech-French,tetovat,télévente,hard_negative,0,0.00054209685,0
+Czech-French,Hrdinství,Audacité,synonym,0,0.000167682,0
+Czech-French,povolení,rendement,synonym,0,0.000972688,0
+Czech-French,biftek,affect,hard_negative,0,0.007944873,0
+Czech-French,Chyť se,Snatch,synonym,0,0.000110162655,0
+Czech-French,Znervózňující,hésitant,synonym,0,1.1019138e-06,0
+Czech-French,zákaz,interdire,synonym,0,0.00012910335,0
+Czech-French,Neflexibilní,Délicate,synonym,0,2.9233068e-05,0
+Czech-French,Důležité,Célèbre,synonym,0,0.0017115166,0
+Czech-French,bonbon,Boutboul,hard_negative,0,0.004874814,0
+Czech-French,Hrůza,Menaces,synonym,0,6.890373e-05,0
+Czech-French,Excentrické,C'est drôle,synonym,0,8.426295e-05,0
+Czech-French,Příšerně,Peur,synonym,0,0.0001011638,0
+Czech-French,Ošklivá,Peur,synonym,0,7.3583196e-06,0
+Czech-French,Ambiguous,Obscurcis,synonym,0,0.0012637802,0
+Czech-French,SavageCity in California USA,Sans pitié,synonym,0,1.8693105e-09,0
+Czech-French,croissant,traversable,hard_negative,0,0.0038616494,0
+Czech-French,kompliment,pomologiste,hard_negative,0,0.0021292898,0
+Czech-French,Drsné,Défavorable,synonym,0,1.0948883e-05,0
+Czech-French,Děsí mě to,Horreur,synonym,0,1.8841321e-05,0
+Czech-French,Produktivní,Zélé,synonym,0,2.220306e-06,0
+Czech-French,Zpověď výčitky svědomí,Anguish,synonym,0,1.3948858e-09,0
+Czech-French,zapojit,submerge,synonym,0,0.00046212028,0
+Czech-French,Sympatie,Bienveillance,synonym,0,8.357402e-05,0
+Czech-French,Kling,Attendez,synonym,0,0.00010815635,0
+Czech-French,Podvodné,Malhonnête,synonym,0,0.00047177818,0
+Czech-French,redaktor,fagot,random,0,0.0014722386,0
+Czech-French,Získat,Capture,synonym,0,0.0001572222,0
+Czech-French,značný,considérable,synonym,0,7.3110346e-06,0
+Czech-French,Chyť se,Acquérir,synonym,0,2.946886e-05,0
+Czech-French,Úžasné,Exceptionnel,synonym,0,2.6869077e-06,0
+Czech-French,Excentrické,Curieux,synonym,0,1.352804e-05,0
+Czech-French,Sportovní,Ludique,synonym,0,0.000104353945,0
+Czech-French,kampaň,tricot,random,0,0.0145089375,0
+Czech-French,vyhladit,extermination,synonym,0,3.6078205e-07,0
+Czech-French,Šokující,Opineux,synonym,0,8.034541e-05,0
+Czech-French,Bláznivý,Ludique,synonym,0,0.00021834175,0
+Czech-French,příliš,excessive,synonym,0,4.132988e-05,0
+Czech-French,Vtipné,Excentrique,synonym,0,5.075253e-05,0
+Czech-French,Degradovat,Déprime,synonym,0,0.00077214226,0
+Czech-French,Rash,C'est rapide,synonym,0,4.2244646e-06,0
+Czech-French,Depresivní,Gloomie,synonym,0,0.000119894095,0
+Czech-French,Crumbgreat- britain_ counties. kgm,Pièce,synonym,0,1.8475524e-10,0
+Czech-French,Vděčnost,Prière,synonym,0,9.379204e-05,0
+Czech-French,Zatčení,Prenez,synonym,0,0.00046996033,0
+Czech-French,Velkolepé,Répondeur,synonym,0,0.00067883066,0
+Czech-French,Obstrukce,Blocage,synonym,0,0.00064499886,0
+Czech-French,Abstrus,Dim,synonym,0,0.000818704,0
+Czech-French,karamel,caramel,loan,1,0.82681054,1
+Czech-French,Dosažení,Exécution,synonym,0,6.0366645e-05,0
+Czech-French,Smůla,Pauvreté,synonym,0,0.00013292072,0
+Czech-French,Nešťastné,mal nourris,synonym,0,0.00024346534,0
+Czech-French,BarrenCity in California USA,Impotent,synonym,0,7.157954e-10,0
+Czech-French,Excentrické,Ficelle,synonym,0,2.1906897e-06,0
+Czech-French,Síla,Détermination,synonym,0,3.149496e-07,0
+Czech-French,toaleta,dracéna,hard_negative,0,0.0018292207,0
+Czech-French,Zrada,Hypocrisie,synonym,0,0.0003821143,0
+Czech-French,Proti,Insuffisance,synonym,0,1.0254258e-05,0
+Czech-French,šílenství,délire,synonym,0,0.0002658166,0
+Czech-French,Rezistence,Irritation,synonym,0,0.0003664622,0
+Czech-French,Upřímné,Tout droit,synonym,0,1.2738764e-05,0
+Czech-French,Trest,C'est la faute,synonym,0,9.460766e-05,0
+Czech-French,Tvrdý,Apathique,synonym,0,0.0014969327,0
+Czech-French,Trápení,Problèmes,synonym,0,0.00014873761,0
+Czech-French,arašíd,à la chaude,hard_negative,0,0.0001266166,0
+Czech-French,Nešťastný,Malheureuse,synonym,0,3.6740905e-05,0
+Czech-French,Smažené,Sans fruits,synonym,0,7.156205e-05,0
+Czech-French,Dodatečné,Secondaire,synonym,0,0.0013358104,0
+Czech-French,rekalcitant,insurgés,synonym,0,0.00010787455,0
+Czech-French,Niger,Niger,loan,1,0.59049654,1
+Czech-French,Tvrdost,Tragédie,synonym,0,0.0014106648,0
+Czech-French,Prohlášení,Concéder,synonym,0,0.00013493023,0
+Czech-French,jujuba,millibar,hard_negative,0,0.008615617,0
+Czech-French,Poškozeno,Base,synonym,0,6.6821965e-05,0
+Czech-French,Zbytečná,Barren,synonym,0,0.0003017687,0
+Czech-French,soucitný,compassion,synonym,0,0.00048352167,0
+Czech-French,Neočekávané,Courroie,synonym,0,1.802373e-05,0
+Czech-French,Tučné,Impudent,synonym,0,0.00032756774,0
+Czech-French,Těší mě,Ecstatique,synonym,0,0.000101761325,0
+Czech-French,triko,Dracon,hard_negative,0,0.7197217,1
+Czech-French,nugát,nâga,hard_negative,0,0.23416074,0
+Czech-French,Správně,Apposite,synonym,0,0.0001598389,0
+Czech-French,Esteem,Prestige,synonym,0,0.029404167,0
+Czech-French,Paprsek,Plaisirs,synonym,0,0.0019730483,0
+Czech-French,Vděčnost,Oraison,synonym,0,0.0006065051,0
+Czech-French,Nečestný,Traîtres,synonym,0,0.00019036522,0
+Czech-French,Vakovat,Forgo,synonym,0,0.0022009779,0
+Czech-French,Tradiční,Dogmatique,synonym,0,0.0003167321,0
+Czech-French,malér,secrétaire,random,0,0.00054413395,0
+Czech-French,Porušení předpisů,Dégradation,synonym,0,7.079541e-07,0
+Czech-French,Rezistence,Vexation,synonym,0,0.0009984995,0
+Czech-French,Zapomeň na to,Rejet,synonym,0,2.5658303e-05,0
+Czech-French,následující,en conséquence,synonym,0,4.37983e-06,0
+Czech-French,tupý,ennuyant,synonym,0,0.0003350868,0
+Czech-French,Franku,"Veuillez agréer, Monsieur le Président, l'expression de mes sentiments les plus sincères",synonym,0,1.5169072e-19,0
+Czech-French,Nemilosrdný,Sans cœur,synonym,0,5.9820686e-05,0
+Czech-French,Murky,Murky,synonym,0,0.98946524,1
+Czech-French,Trapné,Curieuse,synonym,0,0.00012869111,0
+Czech-French,Míchat,Combiner,synonym,0,0.00025426326,0
+Czech-French,Mír,Unité,synonym,0,0.00033727402,0
+Czech-French,Chňap,Prenez,synonym,0,0.0018975448,0
+Czech-French,Minimálně,Écraser,synonym,0,0.00029085687,0
+Czech-French,Osvícení,Brillant,synonym,0,0.00011370375,0
+Czech-French,Obstrukce,Contrainte,synonym,0,0.00030626674,0
+Czech-French,Tvrdá práce,Zélé,synonym,0,6.9876533e-06,0
+Czech-French,nedostatečné,Vouloir,synonym,0,5.616276e-06,0
+Czech-French,Gloomy,J'en doute,synonym,0,3.61257e-05,0
+Czech-French,Hravý,Ludique,synonym,0,0.00065641507,0
+Czech-French,sekretář,sectateur,hard_negative,0,0.0017153346,0
+Czech-French,Bestialgreat- britain_ counties. kgm,C'est cruel,synonym,0,3.9260448e-10,0
+Czech-French,Bez ovoce,Inutile,synonym,0,0.00027977824,0
+Czech-French,Zatvrzelé,Tête forte,synonym,0,0.00037090617,0
+Czech-French,Vodítka,Notable,synonym,0,3.4681518e-05,0
+Czech-French,zánět,inciter,synonym,0,0.00030245938,0
+Czech-French,TurmoilCity in Italy,Clutter,synonym,0,2.7960235e-07,0
+Czech-French,Habitual,Conventionnel,synonym,0,0.0005469564,0
+Czech-French,Trest,Censure,synonym,0,0.00020920318,0
+Czech-French,tvrdohlavý,inflexible,synonym,0,2.4306984e-05,0
+Czech-French,Luxusní,Polite,synonym,0,0.000107533466,0
+Czech-French,etapa,éthopée,hard_negative,0,0.16939934,0
+Czech-French,Záhadné,Ambigueux,synonym,0,0.00071862567,0
+Czech-French,Jednota,Unisson,synonym,0,0.0063731233,0
+Czech-French,Volné,Lentille,synonym,0,0.00020900922,0
+Czech-French,Odměna,Rémunération,synonym,0,2.6443164e-05,0
+Czech-French,magické,magique,synonym,0,0.014440067,0
+Czech-French,Na druhou stranu,Contradictoire,synonym,0,2.545481e-06,0
+Czech-French,Throng,Convention sur l'élimination de toutes les formes de discrimination à l'égard des femmes,synonym,0,1.2797204e-18,0
+Czech-French,Neopatrný,Inattention,synonym,0,0.00032531022,0
+Czech-French,Katastrofa,Malheur,synonym,0,0.00072941225,0
+Czech-French,Adamantgreat- britain_ counties. kgm,Obdurate,synonym,0,4.5045714e-11,0
+Czech-French,Neúplné,Manque,synonym,0,0.0003855972,0
+Czech-French,Kůra,Abréviation,synonym,0,2.4447784e-06,0
+Czech-French,Extravagantní,Sans déclic,synonym,0,4.1631785e-05,0
+Czech-French,Těší mě,Rire,synonym,0,0.00017740276,0
+Czech-French,zjištěno,inévitable,synonym,0,4.2097213e-06,0
+Czech-French,Vězení,Emprisonnement,synonym,0,8.891459e-05,0
+Czech-French,Nestranné,"Veuillez agréer, Monsieur le Président, l'expression de mes sentiments les plus sincères",synonym,0,2.8978997e-18,0
+Czech-French,Ubohé,C'est bon,synonym,0,0.0001486585,0
+Czech-French,Puerile,Jeunes,synonym,0,0.0011009418,0
+Czech-French,Štěstí,Rire,synonym,0,5.796665e-05,0
+Czech-French,beton,Fidènes,hard_negative,0,0.003499703,0
+Czech-French,Sobecká,C'est sale,synonym,0,0.0003768367,0
+Czech-French,nuance,Dionysos,hard_negative,0,0.00221224,0
+Czech-French,Ukončit,Rendez-vous,synonym,0,4.3208387e-05,0
+Czech-French,Lež,Mensonges,synonym,0,0.0012908046,0
+Czech-French,"Problémy , Affliction",Miséricordieux,synonym,0,1.1595909e-08,0
+Czech-French,Čisté,Vierge,synonym,0,0.00073507987,0
+Czech-French,Nechtěný,hésitant,synonym,0,7.538934e-05,0
+Czech-French,Mournful,Gloomie,synonym,0,0.00027681244,0
+Czech-French,Připraveni,Doucement,synonym,0,0.00041071518,0
+Czech-French,Dolů,À terre,synonym,0,0.0014710734,0
+Czech-French,hotel,hôtel,loan,1,0.009521568,0
+Czech-French,příklad,précise,synonym,0,0.002070662,0
+Czech-French,Rozlišení,Valoriser,synonym,0,6.615856e-05,0
+Czech-French,Povoluje se,Bien connu,synonym,0,0.00037791178,0
+Czech-French,Vztek,Le déplaisir,synonym,0,3.6009772e-06,0
+Czech-French,Vtipné,Curieux,synonym,0,0.0020377007,0
+Czech-French,Hnusný,C'est n'importe quoi,synonym,0,3.691743e-08,0
+Czech-French,Odvážný,Courageux,synonym,0,0.0019228543,0
+Czech-French,Pevný,Obstiné,synonym,0,0.00020272256,0
+Czech-French,Zkorumpovaný,Déshonneur,synonym,0,9.071482e-06,0
+Czech-French,atribut,ascrivez,synonym,0,0.002129228,0
+Czech-French,Okouzlující,Sortie,synonym,0,2.0017e-05,0
+Czech-French,dragoun,hélicoptère,random,0,0.00271226,0
+Czech-French,Bláznivý,Irrationnel,synonym,0,2.4138264e-05,0
+Czech-French,Přiznej se,Profess,synonym,0,0.00047564253,0
+Czech-French,Okouzlující,Gagner,synonym,0,6.0132984e-06,0
+Czech-French,Hojnost,Excédent,synonym,0,0.00017331676,0
+Czech-French,Souhlasím,d'accord,synonym,0,0.0007823772,0
+Czech-French,Něžnost,Pitié,synonym,0,0.0015041822,0
+Czech-French,Pomáhám,Appui,synonym,0,0.0012628856,0
+Czech-French,Vítězství,Livrable,synonym,0,4.479033e-05,0
+Czech-French,Nestranné,Juste,synonym,0,0.00016877966,0
+Czech-French,PutridCity in California USA,Corruption,synonym,0,2.795728e-09,0
+Czech-French,Deceit,Mensonges,synonym,0,0.006187308,0
+Czech-French,Nepříjemné,Fatal,synonym,0,1.5430232e-05,0
+Czech-French,Stacionární,Stationnaires,synonym,0,0.001996003,0
+Czech-French,Povstání,Obnoxieuse,synonym,0,3.4085388e-05,0
+Czech-French,Jumble,Confusion,synonym,0,0.006660487,0
+Czech-French,šarm,âme,hard_negative,0,0.005110887,0
+Czech-French,Zákaz,Dispositifs de retenue,synonym,0,2.6626747e-09,0
+Czech-French,Glee,Joyeuse,synonym,0,0.005463493,0
+Czech-French,Slabý,Faible,synonym,0,0.0012539147,0
+Czech-French,Esteem,"Monsieur le Président,",synonym,0,7.495572e-08,0
+Czech-French,Dobrodružné,Poêle,synonym,0,9.586644e-06,0
+Czech-French,Pozorné,Laborieuse,synonym,0,0.0012818151,0
+Czech-French,dauphin,babine,hard_negative,0,0.5590299,1
+Czech-French,Ukvapeně,C'est rapide,synonym,0,5.3972315e-05,0
+Czech-French,Potěšení,Gagner,synonym,0,0.00017106415,0
+Czech-French,Okouzlující,Cordiaux,synonym,0,4.5789315e-05,0
+Czech-French,Znečištěná,C'est n'importe quoi,synonym,0,7.3046607e-07,0
+Czech-French,kulisa,étiquette,random,0,0.00056429463,0
+Czech-French,Přívětivý,Plaisirs,synonym,0,0.0004046481,0
+Czech-French,Ukončit,Rejet,synonym,0,0.00017119845,0
+Czech-French,Vynikající,Diriger,synonym,0,0.00014005972,0
+Czech-French,laskavost,Benison,synonym,0,0.00022787291,0
+Czech-French,Nestoudný,J'adore ça,synonym,0,7.401785e-05,0
+Czech-French,Chrabrost,Courage,synonym,0,0.0059258505,0
+Czech-French,Futilní,Base,synonym,0,9.783857e-05,0
+Czech-French,Nebezpečné,Critique,synonym,0,3.3051536e-05,0
+Czech-French,Rychle,Aiguë,synonym,0,0.0008154682,0
+Czech-French,revue,Crépeaux,hard_negative,0,0.0005932093,0
+Czech-French,Zakřič,C'est vrai,synonym,0,5.1507745e-05,0
+Czech-French,chrom,baume,hard_negative,0,0.0075755236,0
+Czech-French,Tíseň,Problèmes,synonym,0,0.00011400948,0
+Czech-French,Váhám,Anxieux,synonym,0,0.00011470716,0
+Czech-French,Chyť se,Atténuer,synonym,0,2.754751e-05,0
+Czech-French,BluntCity in California USA,Inattendue,synonym,0,4.1599297e-09,0
+Czech-French,Chrabrost,Poilosité,synonym,0,0.0012850086,0
+Czech-French,Úžasné,Excellent,synonym,0,0.00015953103,0
+Czech-French,Meager,Échéance,synonym,0,0.0022661812,0
+Czech-French,Úžasné,Horrifiant,synonym,0,0.00028181687,0
+Czech-French,Nešťastný,Forlorn,synonym,0,0.0001327506,0
+Czech-French,peevish,Désagréable,synonym,0,4.099958e-05,0
+Czech-French,Souhlas,C'est amical,synonym,0,2.891163e-05,0
+Czech-French,Hladké,Simple,synonym,0,3.6577087e-05,0
+Czech-French,podrážděnost,Mélèze,synonym,0,5.918248e-06,0
+Czech-French,schválit,d'accord,synonym,0,0.0010209933,0
+Czech-French,SaneCity in California USA,Sage,synonym,0,7.360576e-10,0
+Czech-French,Hrdinství,La galanterie,synonym,0,8.748248e-06,0
+Czech-French,Chyť se,Possession,synonym,0,0.00050774467,0
+Czech-French,Nepřítomné,Froid,synonym,0,3.6933943e-05,0
+Czech-French,Získávat,Snatch,synonym,0,0.00031288387,0
+Czech-French,pitavé,poignant,synonym,0,0.026600601,0
+Czech-French,Timid,Insalubrité,synonym,0,5.7466605e-06,0
+Czech-French,Přijmout,Profess,synonym,0,0.0009847,0
+Czech-French,Tragédie,C'est difficile,synonym,0,1.3886053e-06,0
+Czech-French,Vyčistit,Evident,synonym,0,6.511436e-05,0
+Czech-French,Děsivé,C'est affreux,synonym,0,0.0016354581,0
+Czech-French,Přebytek,Extra,synonym,0,0.00016578486,0
+Czech-French,Bezcenný,Sans objet,synonym,0,0.0002575996,0
+Czech-French,Základna,Égoïste,synonym,0,0.00069147826,0
+Czech-French,Bezdětný,Enfants sans enfants,synonym,0,5.381827e-07,0
+Czech-French,Denounce,Éclate,synonym,0,0.00034859913,0
+Czech-French,Bez roztleskávaček,Sans pitié,synonym,0,1.0724686e-06,0
+Czech-French,Puntičkářský,Effacer,synonym,0,9.495138e-06,0
+Czech-French,Prohlášení,Déclarer,synonym,0,0.0032841798,0
+Czech-French,Zvláštní,Fascinant,synonym,0,0.0006533979,0
+Czech-French,Lítost,Regrettant,synonym,0,0.0006524623,0
+Czech-French,bulvár,boulevard,loan,1,0.003876838,0
+Czech-French,Rozptýlené,intermittent,synonym,0,0.0010855901,0
+Czech-French,Pravdivé,C'est Frank,synonym,0,2.2070351e-05,0
+Czech-French,Nejistá,Perilous,synonym,0,0.0033588072,0
+Czech-French,Brilantní,Ecstatique,synonym,0,3.823283e-05,0
+Czech-French,Prvotřídní,Conquête,synonym,0,8.672421e-05,0
+Czech-French,Falešný,Inconvénients,synonym,0,0.00029279108,0
+Czech-French,HarrierCity in Ontario Canada,Contrainte,synonym,0,3.6788916e-09,0
+Czech-French,Chtít,Déficit,synonym,0,0.00013781998,0
+Czech-French,Nebulous,Abstruse,synonym,0,0.0024049561,0
+Czech-French,Podřízené závazky,Aide,synonym,0,4.0114863e-08,0
+Czech-French,Drsné,Abrupte,synonym,0,6.319617e-05,0
+Czech-French,Třpytivé,Répondeur,synonym,0,0.0022783405,0
+Czech-French,Neshodující se,laïc,synonym,0,1.6076562e-07,0
+Czech-French,Důvěra,Vérité,synonym,0,0.0039376924,0
+Czech-French,Faul,Coeurs,synonym,0,0.0070978533,0
+Czech-French,klam,l'altération,synonym,0,1.6227765e-06,0
+Czech-French,Past,Grasp,synonym,0,0.000826627,0
+Czech-French,Průměr,Base,synonym,0,0.00029317517,0
+Czech-French,Nejasné,Vague,synonym,0,0.00012317169,0
+Czech-French,Hrozba,Création d'entreprise,synonym,0,2.2910797e-08,0
+Czech-French,Přiznat,Révélez,synonym,0,0.00045950315,0
+Czech-French,Poušť,Improductif,synonym,0,3.0732223e-05,0
+Czech-French,bordel,bordure,hard_negative,0,0.36749676,0
+Czech-French,Bezcitný,Sans pitié,synonym,0,0.0002931542,0
+Czech-French,Geniální,Gagner,synonym,0,0.0033593485,0
+Czech-French,zebu,zébu,loan,1,0.39266303,0
+Czech-French,Ohromné,Merveilleux,synonym,0,0.00023643994,0
+Czech-French,Oddaní,Laborieuse,synonym,0,0.00013646221,0
+Czech-French,Chraplavec,Rude,synonym,0,0.00015493922,0
+Czech-French,Renowngreat- britain_ counties. kgm,Esteem,synonym,0,1.043285e-10,0
+Czech-French,Získat,Occupé,synonym,0,0.0003076976,0
+Czech-French,cedrát,tchetnik,hard_negative,0,0.27254355,0
+Czech-French,Ponechat,Stick,synonym,0,0.0007295555,0
+Czech-French,Frakce,Partie,synonym,0,0.008298969,0
+Czech-French,MirthCity in California USA,Jocularité,synonym,0,8.0422874e-10,0
+Czech-French,Běž,Attrape,synonym,0,0.0008135089,0
+Czech-French,Naštvaná,Perturbation,synonym,0,5.1635172e-05,0
+Czech-French,croissant,Christiane,hard_negative,0,0.116514064,0
+Czech-French,molt,irritant,synonym,0,0.0001991406,0
+Czech-French,Zábavné,Ludique,synonym,0,0.00042067023,0
+Czech-French,Efektivní,Puissant,synonym,0,0.00010903969,0
+Czech-French,křehké,frêle,synonym,0,0.00072928506,0
+Czech-French,bidon,auto-stop,random,0,0.000696368,0
+Czech-French,VainCity in California USA,Haughty,synonym,0,2.102139e-09,0
+Czech-French,Bezcitný,Difficile,synonym,0,0.0025314603,0
+Czech-French,Přiznej se,Consentement,synonym,0,3.0381458e-05,0
+Czech-French,AnguishCity in California USA,Repentez-vous,synonym,0,9.39321e-10,0
+Czech-French,Katastrofa,"Ça va, ça va, ça va",synonym,0,1.8558841e-05,0
+Czech-French,Fumble,Défaut,synonym,0,0.0069446373,0
+Czech-French,Síla,Valoriser,synonym,0,5.7489964e-05,0
+Czech-French,Past,Obtenez,synonym,0,1.1957363e-05,0
+Czech-French,Porušení předpisů,Débase,synonym,0,7.5717986e-07,0
+Czech-French,béžový,Pissevin,hard_negative,0,0.00064981496,0
+Czech-French,Concede,Profess,synonym,0,0.00067643437,0
+Czech-French,Chlad,Chide,synonym,0,0.0044131395,0
+Czech-French,Těší mě,Joyeuse,synonym,0,0.00020311418,0
+Czech-French,Konflikt,Contenu,synonym,0,0.0032360943,0
+Czech-French,drsnost,Amertume,synonym,0,5.4526638e-05,0
+Czech-French,laskavost,Baptême,synonym,0,0.0004120059,0
+Czech-French,Osvícené,Éduqué,synonym,0,0.0005193876,0
+Czech-French,Příšerně,C'est dégueulasse,synonym,0,2.3662608e-07,0
+Czech-French,triko,bosco,hard_negative,0,0.007865565,0
+Czech-French,Hrubé,Vite,synonym,0,0.00012921642,0
+Czech-French,Faul,Lewd,synonym,0,0.004705774,0
+Czech-French,Upřímné,Ouvrir,synonym,0,0.0036945902,0
+Czech-French,Rovně,Sans réserve,synonym,0,2.6864058e-05,0
+Czech-French,marmeláda,bordel,random,0,0.08567028,0
+Czech-French,Rozptyl,Rage,synonym,0,0.0061116177,0
+Czech-French,subdue,soumissionné,synonym,0,0.0011338108,0
+Czech-French,Uproar,Turmoil,synonym,0,0.0022705453,0
+Czech-French,Snížit,Comprimer,synonym,0,7.615758e-05,0
+Czech-French,produkty,produit,synonym,0,0.020248216,0
+Czech-French,Sloučit,Combiner,synonym,0,8.461063e-05,0
+Czech-French,Dobrodružné,Impudent,synonym,0,6.985725e-05,0
+Czech-French,Dobýt,Arrestation,synonym,0,4.970128e-06,0
+Czech-French,Klacek,Joignez-vous,synonym,0,0.00079708797,0
+Czech-French,Běda,Détresse,synonym,0,0.00096243224,0
+Czech-French,Špinavý,Pollute,synonym,0,0.0011377193,0
+Czech-French,bidet,binette,hard_negative,0,0.02324246,0
+Czech-French,Slavný,Bien connu,synonym,0,0.0007407357,0
+Czech-French,Nevyhrazeno,Tout droit,synonym,0,0.00047732168,0
+Czech-French,Plodné,Fruits,synonym,0,0.002303312,0
+Czech-French,Nedostatek,Déficit,synonym,0,0.0012814185,0
+Czech-French,Deprese,Déshonneur,synonym,0,0.0020430973,0
+Czech-French,Vyčistit,C'est Frank,synonym,0,0.00021723061,0
+Czech-French,Vodítka,Attrape les yeux,synonym,0,1.8958067e-06,0
+Czech-French,Přátelský,Livrable,synonym,0,0.00014038183,0
+Czech-French,Zapnout,Joignez-vous,synonym,0,0.0012453711,0
+Czech-French,Bezcitný,Sans sens,synonym,0,0.00039789168,0
+Czech-French,Níže,Sous,synonym,0,0.009053638,0
+Czech-French,Čisté,Réel,synonym,0,0.00013655711,0
+Czech-French,Hrubé,Défaut,synonym,0,0.0023358136,0
+Czech-French,joule,joule,loan,1,0.8910718,1
+Czech-French,Profan,Amortissement,synonym,0,6.1100145e-05,0
