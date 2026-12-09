@@ -1,3 +1,9 @@
 .DS_Store
 .ipynb_checkpoints/*
 __pycache__/
+
+# local backups and run logs
+_backup/
+Datasets/_backup_old_split/
+notebooks/*_log.txt
+torch_models/attention/*-old-split*
