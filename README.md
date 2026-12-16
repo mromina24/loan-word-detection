@@ -29,6 +29,11 @@ The notebook is committed with the output of the `"results"` mode, so the number
 GitHub without running anything. `"results"` and `"verify"` need no GPU and no internet: all feature
 files and results are in the repository. Tested from a fresh clone with Python 3.12 and 3.14 on Windows.
 
+**Standalone use** (e.g. Google Colab, or only the `.ipynb` file downloaded): the notebook's
+first code cell notices it is not inside the repository, downloads the tagged release
+(`https://github.com/mromina24/loan-word-detection/archive/refs/tags/v2.2.zip`, ~100 MB) next to
+itself and installs missing packages. No other setup is needed.
+
 ## Task
 
 A word pair (a Czech word, a candidate donor word) is classified as **loan** or **not loan**.
